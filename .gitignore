@@ -1,0 +1,12 @@
+# downloads and scratch
+cache/
+data/
+lr/
+logs/
+results_test/
+*.tmp
+
+# python
+__pycache__/
+*.pyc
+.venv/

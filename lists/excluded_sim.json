@@ -1,0 +1,27 @@
+[
+ {
+  "id": "nurtayev-d/seasondish-shake-ag-1000ep",
+  "why": "README: OmniGibson simulation",
+  "group": "top"
+ },
+ {
+  "id": "elonelonelon/2025-challenge-demos",
+  "why": "copy of BEHAVIOR-1K (simulation) challenge demos",
+  "group": "top"
+ },
+ {
+  "id": "DORLR/VLA_Reach_Spotlight_NewBasicPrompt_v1",
+  "why": "robot_type isaaclab_ur5",
+  "group": "random"
+ },
+ {
+  "id": "otto-95/fr3-isaaclab-pap-v2",
+  "why": "name isaaclab",
+  "group": "random"
+ },
+ {
+  "id": "SteveNguyen/simgen-pilot-p0cam-500-act",
+  "why": "name simgen (looks simulation-generated)",
+  "group": "random"
+ }
+]

@@ -1,0 +1,198 @@
+repo_id,sample,family,fps,episodes_sampled,timestamp_synthetic,state_copies_action,cmd_lag_ms,cmd_lag_frames,cmd_note,cam1,cam1_kind,cam1_video_lag_ms,cam1_ci90_ms,cam1_shift_frames,cam2,cam2_kind,cam2_video_lag_ms,cam2_ci90_ms,cam2_shift_frames,flags
+IPEC-COMMUNITY/berkeley_autolab_ur5_lerobot,random,UR,5.0,24,True,False,,,low correlation,image,fixed,91.2,75.2..109.6,0,hand_image,wrist,86.9,67.2..103.9,0,
+lerobot/xarm_push_medium,random,xArm (guessed from name),15.0,50,True,False,,,episodes too short,observation.image,fixed,,,episodes too short,,,,,,one-frame state spikes
+tlpss/ur5e-put-cb-on-din-joints,random,UR (guessed from name),10.0,24,True,False,256.5,2.56,,wrist_image,wrist,48.8,43.5..59.8,0,scene_image,fixed,38.9,18.6..57.0,0,
+odellus/so100_grasp,random,SO-100/101,30.0,24,True,False,86.8,2.6,,laptop,fixed,76.0,68.9..88.5,2,phone,fixed,71.5,65.8..83.9,2,
+bdharva/so100_long_test,random,SO-100/101,30.0,24,True,False,104.7,3.14,,low,fixed,44.4,4.1..75.3,1,high,fixed,123.7,91.0..157.1,4,repeated video frames while moving
+Batonchegg/bimanual_training_recording1,random,Other,30.0,24,True,False,115.3,3.46,,realsense_top,fixed,45.0,36.9..52.7,1,wrist_right,wrist,17.3,9.1..18.5,1,
+zhaoraning/so100_thefirs,random,SO-100/101,30.0,24,True,False,92.4,2.77,,laptop,fixed,,,low correlation,,,,,,
+luckyrobots/so100_pickandplace_teleop,random,SO-100/101,30.0,36,True,False,97.1,2.91,,laptop,fixed,73.7,62.1..83.0,2,phone,fixed,107.0,94.8..115.4,3,video frames != data rows
+aaron-ser/so101-rover-dataset,random,SO-100/101,30.0,2,True,False,,,fewer than 3 episodes,orbbec,fixed,,,fewer than 3 episodes,gripper,wrist,,,fewer than 3 episodes,repeated video frames while moving
+mimozah/make_sandwhich,random,SO-100/101,30.0,20,True,False,112.0,3.36,,wrist,wrist,3.1,-1.9..9.4,0,front,fixed,23.2,4.2..34.5,1,
+allenai/eval_cosmos_cup_stacking_ood,random,YAM,30.0,15,True,False,37.6,1.13,,right,fixed,22.6,20.3..33.4,1,left,fixed,0.6,-9.5..5.2,0,
+ConnorJiang/qg_act_rm75_to_seal,random,Other,30.0,24,True,True,,,state copies action,cam_high,fixed,45.4,37.7..111.7,1,cam_left_wrist,wrist,-17.7,-82.3..13.0,0,state = action; state dims never move
+rbtrprjkt/L-shape-tracing,random,WidowX,30.0,8,True,False,72.0,2.16,,cam_high,fixed,57.4,-6.7..108.1,0,cam_left_wrist,wrist,83.4,43.0..98.5,3,one-frame state spikes
+juwon777/omx_green_dualcam_20261124_080130_686420406,random,Other,30.0,20,True,False,89.4,2.68,,front,fixed,30.9,10.2..36.9,1,top,fixed,,,low correlation,
+av120/record-test-2-cameras-110-new,random,SO-100/101,30.0,5,True,False,105.5,3.17,,top,fixed,43.6,36.3..62.1,1,wrist,wrist,36.2,19.4..68.6,1,
+dpittsley/record-test,random,SO-100/101,30.0,24,True,False,100.9,3.03,,top,fixed,22.4,20.1..29.6,1,back,fixed,34.2,22.7..60.0,1,
+amais23/so101_cube_pouring_trimmed,random,SO-100/101,30.0,50,True,False,108.8,3.26,,front,fixed,67.5,61.8..74.6,2,wrist,wrist,70.4,64.1..80.1,2,
+Waffle0829/lekiwi_spin_cycle,random,LeKiwi,30.0,1,True,False,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,wrist,wrist,,,fewer than 3 episodes,repeated video frames while moving
+nienhf666/test01,random,Koch,30.0,10,True,False,106.7,3.2,,front,fixed,69.2,59.0..74.7,2,top,fixed,13.2,4.6..17.7,0,state frozen while commanded
+Akshith320/pouring-task,random,SO-100/101,30.0,24,True,False,104.0,3.12,,front,fixed,38.3,34.9..44.5,1,wrist,wrist,85.0,77.6..93.6,3,
+geonmin-kim/SO101-lv4-3color-cube-mat-to-mat-no-human-reset-vertical-approach-clean-1106-v1,random,SO-100/101,30.0,50,True,False,106.9,3.21,,top,fixed,57.5,50.9..77.5,2,wrist,wrist,26.5,16.7..47.5,1,
+alicheraghi/robot-arm,random,SO-100/101,30.0,50,True,False,81.7,2.45,,top,fixed,52.7,44.3..59.7,2,wrist,wrist,122.5,114.4..126.8,4,video frames != data rows
+zhuoyang20/deno_delta_xx,random,SO-100/101,30.0,12,True,False,160.5,4.81,,top,fixed,79.3,61.9..83.7,2,wrist,wrist,,,low correlation,
+AdamMalyshev/eval_bell_ring_put_tape_in_bin_random_init_test,random,SO-100/101,30.0,2,True,False,,,fewer than 3 episodes,top,fixed,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,
+nicolasjjj/desk-cleaning-cap-checkerboard,random,SO-100/101,30.0,50,True,False,105.7,3.17,,wrist,wrist,108.4,96.5..119.8,3,top,fixed,67.2,57.4..77.2,2,repeated video frames while moving
+ChenZhuo1215/grab_red_cube_multi_cam_20260108,random,SO-100/101,30.0,50,True,False,110.4,3.31,,top,fixed,30.1,20.1..39.1,1,front,fixed,36.8,28.0..54.9,1,
+xsatvik/mixer_on_off,random,SO-100/101,30.0,24,True,False,107.1,3.21,,laptop,fixed,65.9,60.4..70.1,2,phone,fixed,66.6,47.7..86.4,2,repeated video frames while moving; state frozen while commanded
+andnetdeboer/Move_The_Pepsi_Box_gripper_measured_lead6_inpainted,random,Other,25.0,30,True,True,,,state copies action,left,fixed,99.5,91.4..108.5,2,right,fixed,57.1,52.9..72.6,1,repeated video frames while moving; state = action; state = action shifted 1-2 frames; video frames != data rows
+devkade/jenga,random,SO-100/101,30.0,50,True,False,118.1,3.54,,top,fixed,38.7,30.0..44.2,1,wrist,wrist,24.2,15.9..30.0,1,
+Lima-WU/bi_so101_towel_fold_20261029_203938,random,Other,30.0,30,True,False,103.1,3.09,,camera1,fixed,63.9,53.6..69.4,2,camera2,fixed,22.1,17.1..25.1,1,repeated video frames while moving
+Leobinus/pickplatedata,random,SO-100/101,30.0,50,True,False,92.8,2.78,,wrist,wrist,32.2,27.5..38.5,1,top,fixed,29.0,17.8..43.6,1,
+fljjoin/so100_test1004,random,SO-100/101,30.0,2,True,False,,,fewer than 3 episodes,laptop,fixed,,,fewer than 3 episodes,phone,fixed,,,fewer than 3 episodes,
+235210zx/nero_grab_all,random,Other,30.0,50,True,False,116.1,3.48,,cam_wrist,wrist,52.5,40.0..59.0,2,,,,,,
+AlexanderBravoWeber/Put_marker_in_box_20261005_123442,random,SO-100/101,30.0,5,True,False,118.2,3.54,,Wrist,wrist,53.4,-285.3..110.6,0,Area,fixed,-40.0,-171.6..144.0,0,repeated video frames while moving
+naosu00roboma/so101_pick_place,random,SO-100/101,30.0,10,True,False,91.1,2.73,,front,fixed,73.0,55.4..86.6,2,,,,,,repeated video frames while moving
+continuallearning/eval_dit_posttrainv2_clare_dit_0_2_real_4_on_real_4_seed1000,random,Franka,15.0,6,True,False,,,low correlation,primary,fixed,,,low correlation,wrist,wrist,-2.9,-4.7..-1.1,0,repeated video frames while moving
+M3thRocks/so101_test_bi99,random,SO-100/101,30.0,2,True,False,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,left_wrist,wrist,,,fewer than 3 episodes,repeated video frames while moving
+omnaathg/trial_so101_6,random,SO-100/101,30.0,40,True,False,117.4,3.52,,gripper_cam,wrist,15.8,10.0..19.1,0,tripod_cam,fixed,43.4,29.3..51.0,1,state frozen while commanded
+Leberkaesweckle/Drop_orange_block_into_green_basket_SO101_NCT_6,random,SO-100/101,30.0,50,True,False,113.0,3.39,,front,fixed,43.7,37.7..51.5,1,side,fixed,3.0,-3.5..15.8,0,state frozen while commanded
+DanqingZ/so100_test_yellow_cuboid_1,random,SO-100/101,30.0,2,True,False,,,fewer than 3 episodes,on_robot,fixed,,,fewer than 3 episodes,phone,fixed,,,fewer than 3 episodes,repeated video frames while moving
+vlasil/eval_pi05_base_Put_the_bowl_on_the_plate_1210,random,SO-100/101,30.0,10,True,False,123.2,3.69,,front,fixed,77.8,73.9..79.2,2,top,fixed,48.9,47.0..51.2,1,repeated video frames while moving
+SryTaisei/record-intel-v1-03,random,SO-100/101,30.0,50,True,False,99.0,2.97,,intel,fixed,46.7,41.0..52.0,1,,,,,,
+kivod/eval_act_pruned50,random,SO-100/101,30.0,15,True,False,169.1,5.07,,laptop,fixed,41.6,34.0..45.6,1,phone,fixed,94.6,57.4..105.4,3,repeated video frames while moving
+nkmurst/rollout_openarm-inference_grootN17_20260726_193130,random,OpenArm,30.0,1,True,False,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,left_wrist,wrist,,,fewer than 3 episodes,one-frame state spikes; repeated video frames while moving
+colin001/record_rewind0,random,SO-100/101,30.0,10,True,False,87.8,2.63,,front,fixed,64.7,59.7..68.8,2,fixed,fixed,68.1,56.1..97.7,2,
+naavox/move_clutter_combined_384_2,random,Other,30.0,50,True,False,,,low correlation,gripper_camera,wrist,,,low correlation,overhead_camera,fixed,,,low correlation,episode stats mismatch; one-frame state spikes; repeated video frames while moving
+rcpeters0/putBlueLegoAwayV2,random,SO-100/101,30.0,50,True,False,103.9,3.12,,top,fixed,60.6,55.1..64.4,2,wrist,wrist,68.2,62.4..76.2,2,
+cupnb/ur10e_real_test,random,Other,30.0,1,True,False,,,action and state in different spaces,camera1,fixed,,,fewer than 3 episodes,camera2,fixed,,,fewer than 3 episodes,
+BuzzBeater/so100_test,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,laptop,fixed,,,fewer than 3 episodes,phone,fixed,,,fewer than 3 episodes,
+zacapa/SO101_chess_test3,random,SO-100/101,30.0,5,True,False,102.4,3.07,,Webcam,fixed,55.7,18.5..74.6,2,,,,,,
+AnonymousMouse404/Red_domino2_20260629_140019,random,SO-100/101,30.0,25,True,False,102.1,3.06,,top,fixed,58.0,27.2..88.5,2,wrist,wrist,44.4,37.7..52.6,1,repeated video frames while moving
+hwi12/so101_dataset_test_20260722_171434,random,SO-100/101,30.0,11,True,False,131.2,3.94,,wrist,wrist,115.9,109.2..155.5,3,side,fixed,59.5,55.2..62.8,2,
+08semi/tika1,random,LeKiwi,30.0,10,True,False,166.1,4.98,,front,fixed,6.8,3.4..9.9,0,wrist,wrist,2.2,-7.0..285.1,0,repeated video frames while moving; state dims never move
+ericmazieres/recording_20260524_193329,random,SO-100/101,30.0,10,True,False,102.2,3.07,,wrist,wrist,60.0,51.2..67.4,2,top,fixed,28.7,23.7..50.8,1,
+software-pathon-ai/moose,random,SO-100/101,30.0,2,True,False,,,fewer than 3 episodes,phone,fixed,,,fewer than 3 episodes,laptop,fixed,,,fewer than 3 episodes,repeated video frames while moving
+Yeshun-weston/eval_so101_50ep_3m,random,SO-100/101,30.0,7,True,False,117.2,3.52,,front,fixed,149.9,126.5..176.9,4,,,,,,repeated video frames while moving
+kd-forge/pick-thread-bolt-2701,random,Other,30.0,5,True,False,150.6,4.52,,up,fixed,41.0,31.0..65.7,1,right,fixed,18.6,17.5..22.9,1,
+radioKale/lerobot_cr_00,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,top,fixed,,,fewer than 3 episodes,side,fixed,,,fewer than 3 episodes,repeated video frames while moving
+lerobot-data-collection/level1_rac2_rtc_s2_1,random,OpenArm,30.0,10,True,False,102.6,3.08,,base,fixed,86.1,79.6..88.4,3,left_wrist,wrist,,,low correlation,repeated video frames while moving
+HongtaiYuan/record-test,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,,,,,,
+Qipei/Task_data_scaling03_06,random,Other,50.0,5,True,True,,,"suspected copy (integer lag, no spread)",cam_high,fixed,,,low correlation,cam_left_wrist,wrist,,,low correlation,repeated video frames while moving
+nkmurst/gorgeous-europe-v3-30hz-terminal-rl,random,Other,30.0,20,True,False,95.0,2.85,,left_top,fixed,77.3,72.3..84.0,2,left_left,fixed,40.7,21.6..51.2,1,state dims never move; state frozen while commanded
+spracklen/record-test,random,SO-100/101,30.0,5,True,False,82.2,2.47,,front,fixed,-3.8,-23.1..-2.4,0,,,,,,
+noDreamer/Grasp_object,random,SO-100/101,30.0,20,True,False,123.3,3.7,,handeye,wrist,48.4,41.9..53.9,1,front,fixed,-6.8,-11.1..-4.6,0,
+ant0nh/test_20260529_025117,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,wrist,wrist,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,repeated video frames while moving
+adrfm/sort_b601_20260827_151452,random,Other,30.0,6,True,False,,,low correlation,side,fixed,,,low correlation,wrist,wrist,-17.5,-46.9..68.2,0,repeated video frames while moving
+martonbodo/pap-final-four-objects-550-cutie-normalized,random,SO-100/101,30.0,50,True,False,141.0,4.23,,eagle,fixed,44.3,36.1..56.1,1,side,fixed,-1.5,-5.1..1.9,0,
+mflorsh/cubes_in_cup_v2,random,SO-100/101,30.0,10,True,False,103.9,3.12,,front,fixed,,,low correlation,wrist,wrist,53.2,36.3..55.5,2,
+ilBiondo06/eval_act_so100_movella_prova,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,side,fixed,,,fewer than 3 episodes,above,fixed,,,fewer than 3 episodes,repeated video frames while moving
+RobotLearningVLA/eval_2_barack_obama_smolvla_v2,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,,,,,,
+sakufff/so100_test_2,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,,,,,,state dims never move
+yinxinyuchen/so101-cyxy-record-v10,random,SO-100/101,30.0,10,True,False,119.9,3.6,,wrist,wrist,34.6,4.8..85.6,1,env,fixed,8.7,-0.8..25.6,0,repeated video frames while moving
+VMuccio/blue_cube_g_20260925_103409,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,gripper,wrist,,,fewer than 3 episodes,
+CarolinePascal/grabette-april-tag-0,random,Other,50.0,15,True,False,313.0,15.65,,right_cam0,fixed,142.8,14.7..321.4,7,,,,,,state frozen while commanded
+frostmoon/lekiwi1752811949,random,LeKiwi,10.0,1,True,False,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,wrist,wrist,,,fewer than 3 episodes,state dims never move
+LennartMnd/first_record,random,LeKiwi,30.0,2,True,False,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,wrist,wrist,,,fewer than 3 episodes,one-frame state spikes
+AriRyo/test-pickplace-v3,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,above,fixed,,,fewer than 3 episodes,side,fixed,,,fewer than 3 episodes,
+bskim92/record-test,random,Other,30.0,5,True,False,80.4,2.41,,front,fixed,73.8,68.4..109.1,2,,,,,,repeated video frames while moving
+JulianRHuggingFace/cube_stacking_3_20260730_173856,random,SO-100/101,30.0,7,True,False,104.9,3.15,,hand cam,wrist,43.2,14.4..52.6,1,overhead view,fixed,105.4,84.4..108.3,3,repeated video frames while moving
+shuohsuan/grasp_data_250_259,random,SO-100/101,30.0,10,True,False,111.8,3.35,,top,fixed,56.1,34.9..75.3,2,wrist,wrist,69.1,50.4..122.8,2,
+hafeezjimoh/eval_act_your_dataset,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,camera1,fixed,,,fewer than 3 episodes,camera2,fixed,,,fewer than 3 episodes,
+Sreevishakh/eval_pi0,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,eye_in_hand,wrist,,,fewer than 3 episodes,,,,,,
+robot-learning-group47/eval_try_step7000_red,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,camera1,fixed,,,fewer than 3 episodes,,,,,,repeated video frames while moving
+MrPsarik/rollout_SortToy_20260527_143413_20260610_150138,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,top,fixed,,,fewer than 3 episodes,repeated video frames while moving
+seriintan/rollout_eval_multi_task_dit_frazier_rotate_orientation_20260908_143040,random,SO-100/101,30.0,30,True,False,188.4,5.65,,front,fixed,38.6,36.4..43.5,1,gripper,wrist,38.0,34.2..41.7,1,
+Qipei/Task_woodjoint_connect_sheet_10,random,Other,50.0,6,True,True,,,"suspected copy (integer lag, no spread)",cam_high,fixed,,,low correlation,cam_left_wrist,wrist,,,low correlation,repeated video frames while moving
+andlyu/bb_whitesoftsim_3,random,SO-100/101,30.0,24,True,False,131.4,3.94,,base,fixed,48.7,33.7..60.0,1,gripper,wrist,41.7,32.5..49.3,1,
+funzin-jskim/Task-1_yellow-ball_20260207_162357_2,random,Other,10.0,5,True,False,166.4,1.66,,left_top,fixed,91.9,65.7..104.0,1,left_wrist,wrist,55.5,11.1..62.9,1,
+AutoRLBench/armnet_c03-dsrl-20261119b_train_200,random,SO-100/101,20.0,8,True,False,242.6,4.85,,front,fixed,8.6,7.3..10.7,0,wrist,wrist,2.7,1.6..5.5,0,repeated video frames while moving; state frozen while commanded
+AutoRLBench/armnet_c01n-rlt5k-20261122_train_92,random,SO-100/101,20.0,8,True,False,225.6,4.51,,front,fixed,37.7,27.9..44.9,1,wrist,wrist,47.8,40.8..49.6,1,repeated video frames while moving; state frozen while commanded
+ranjith3567/pick_Blue_cube_v2_20261009_221040,random,SO-100/101,30.0,9,True,False,146.0,4.38,,Right,fixed,131.2,82.4..242.8,4,Left,fixed,128.1,102.2..171.6,4,repeated video frames while moving
+tristan-o-scott/record-test_20261024_120359,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,,,,,,
+Hailey-5-2026/test3_20ep_20260910_112445,random,SO-100/101,30.0,4,True,False,120.3,3.61,,wrist,wrist,35.7,-99.2..93.8,0,front,fixed,-146.7,-353.6..-86.9,-4,repeated video frames while moving
+salmonHan/record-test_20260528_012035,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,,,,,,repeated video frames while moving
+Jingyi-Z/two_finger_test_20260807_184633,random,Other,30.0,1,True,False,,,fewer than 3 episodes,top,fixed,,,fewer than 3 episodes,wrist,wrist,,,fewer than 3 episodes,repeated video frames while moving
+Jasonstephane/diffusion_of_scissor_to_test_the_cube10,random,SO-100/101,30.0,1,True,False,,,fewer than 3 episodes,tuy,fixed,,,fewer than 3 episodes,,,,,,repeated video frames while moving; state dims never move; state frozen while commanded
+CelerySticks/TracingCurvedTouchingDatatest_20260825_180507,random,Other,30.0,1,True,False,,,fewer than 3 episodes,camera1,fixed,,,fewer than 3 episodes,camera2,fixed,,,fewer than 3 episodes,repeated video frames while moving
+av120/record-3-cameras-5,random,SO-100/101,30.0,4,True,False,106.0,3.18,,front,fixed,46.8,40.8..60.2,1,wrist,wrist,51.5,42.7..62.9,2,
+IPEC-COMMUNITY/droid_lerobot,top,Franka,15.0,24,True,False,498.7,7.48,,exterior_image_1_left,fixed,27.1,17.1..58.8,0,wrist_image_left,wrist,1.2,-0.5..7.8,0,
+cadene/droid,top,Franka,15.0,24,True,False,562.8,8.44,,exterior_image_2_left,fixed,47.0,18.6..61.9,1,wrist_image_left,wrist,5.9,-4.1..11.9,0,state dims never move
+lerobot/FineART,top,ALOHA,30.0,50,True,True,,,state copies previous action,cam_high,fixed,110.0,108.2..111.5,3,cam_left_wrist,wrist,44.0,39.4..57.0,1,black frames; state = action shifted 1-2 frames
+IPEC-COMMUNITY/language_table_lerobot,top,xArm,10.0,24,True,False,,,episodes too short,rgb,fixed,,,episodes too short,,,,,,state dims never move
+IPEC-COMMUNITY/bridge_orig_lerobot,top,WidowX,5.0,24,True,False,291.3,1.46,,image_3,fixed,,,static video,image_2,fixed,80.5,16.2..440.0,0,black frames; repeated video frames while moving
+IPEC-COMMUNITY/fractal20220817_data_lerobot,top,Google Robot,3.0,24,True,False,,,peak at search edge,image,fixed,-0.5,-32.7..10.0,0,,,,,,quaternion sign flips
+cadene/droid_1.0.1,top,Franka,15.0,24,True,False,229.1,3.44,,exterior_1_left,fixed,25.0,6.9..64.6,0,wrist_left,wrist,-14.6,-26.9..-2.3,0,state frozen while commanded
+adityx23/Pi-Atlas-Full,top,Other,30.0,24,True,False,125.0,3.75,,zed_left,fixed,,,low correlation,left_gripper,wrist,-7.0,-56.3..25.1,0,black frames; one-frame state spikes; repeated video frames while moving
+lerobot/droid_1.0.1,top,Franka,15.0,50,True,False,226.8,3.4,,exterior_1_left,fixed,16.4,3.7..25.8,0,wrist_left,wrist,-3.2,-18.7..3.8,0,
+IPEC-COMMUNITY/kuka_lerobot,top,KUKA,10.0,24,True,False,,,episodes too short,image,fixed,,,episodes too short,,,,,,
+jesbu1/bridge_v2_lerobot,top,WidowX,5.0,24,True,False,592.6,2.96,,image_0,fixed,50.8,14.0..70.4,0,image_1,fixed,16.8,-7.0..66.2,0,black frames; repeated video frames while moving
+periphanes/droid_filter_lerobot,top,Franka,15.0,24,False,False,502.2,7.53,,secondary,fixed,65.2,34.5..86.9,1,wrist,wrist,0.4,-10.0..4.5,0,dropped timestamps; rows without a video frame; video frames != data rows
+allenai/MolmoAct2-BimanualYAM-Dataset,top,YAM,30.0,6,True,False,101.3,3.04,,right,fixed,19.1,13.1..44.2,1,left,fixed,22.4,20.1..34.4,1,
+BitRobot/HIW-500-LeRobot,top,Unitree,30.0,50,True,False,,,action/state do not match,head,fixed,,,fewer than 3 episodes,left_wrist,wrist,,,fewer than 3 episodes,one-frame state spikes; repeated video frames while moving
+lerobot/abc_130k_v3_train,top,YAM,30.0,50,True,False,56.3,1.69,,top,fixed,-55.0,-96.8..65.8,0,left_wrist,wrist,-30.5,-100.8..39.3,0,repeated video frames while moving
+cadene/agibot_alpha_v30,top,AgiBot,30.0,6,True,True,,,state copies action,top_head,fixed,,,low correlation,hand_left,wrist,,,low correlation,state = action
+zekaiwang/trex_dataset,top,Other,30.0,50,True,False,,,low correlation,head_left,fixed,-208.2,-228.1..233.5,0,left_wrist,wrist,137.7,130.4..170.3,4,
+lerobot/svla_so101_pickplace,top,SO-100/101,30.0,50,True,False,120.4,3.61,,up,fixed,-1.8,-7.0..3.5,0,side,fixed,7.2,1.2..13.0,0,
+IPEC-COMMUNITY/bc_z_lerobot,top,Google Robot,10.0,24,True,False,,,low correlation,image,fixed,111.6,97.6..114.7,1,,,,,,
+JongwonP/so101_test2,top,SO-100/101,25.0,24,True,False,93.5,2.34,,wrist,wrist,53.8,45.7..59.7,1,,,,,,state frozen while commanded
+IPEC-COMMUNITY/fmb_dataset_lerobot,top,Franka,10.0,24,True,False,,,low correlation,image_side_2,fixed,,,low correlation,image_wrist_2,wrist,4.4,-3.7..8.4,0,
+lerobot/stanford_robocook,top,Unknown,5.0,50,True,False,250.4,1.25,,image_1,fixed,462.1,177.0..702.0,2,image_2,fixed,456.2,251.0..598.4,2,state dims never move
+sii-rhos-ai/vifailback-dataset-lerobot,top,ALOHA,25.0,24,True,True,,,"suspected copy (integer lag, no spread)",cam_high,fixed,45.6,36.9..137.6,1,cam_left_wrist,wrist,1.6,-7.5..51.1,0,
+IPEC-COMMUNITY/furniture_bench_dataset_lerobot,top,Franka,10.0,24,True,False,464.2,4.64,,image,fixed,115.1,111.1..121.0,1,wrist_image,wrist,110.4,99.9..113.9,1,quaternion sign flips; repeated video frames while moving
+campa-rabb/so100_50ep,top,SO-100/101,30.0,24,True,False,125.2,3.76,,laptop,fixed,30.4,23.6..40.5,1,phone,fixed,53.4,36.4..65.8,2,state frozen while commanded
+lerobot/high_quality_folding,top,OpenArm,30.0,50,True,False,86.1,2.58,,base,fixed,58.8,53.8..67.2,2,left_wrist,wrist,37.2,28.5..42.6,1,repeated video frames while moving
+masato-ka/so100_cutlery_handling,top,SO-100/101,30.0,24,True,False,107.4,3.22,,laptop,fixed,105.8,96.0..112.5,3,,,,,,
+lerobot/abc_130k_v3_smoke,top,YAM,30.0,50,True,False,76.9,2.31,,top,fixed,-52.2,-57.6..-30.0,-2,left_wrist,wrist,-73.8,-75.0..-66.1,-2,repeated video frames while moving
+yingliu-data/so101_Da_Pinchi_draw,top,SO-100/101,30.0,16,True,False,94.5,2.83,,wrist,wrist,89.7,81.5..95.4,3,phone,fixed,99.3,91.0..100.1,3,repeated video frames while moving
+Qu3tzal/bridgev2,top,WidowX,5.0,24,True,False,592.6,2.96,,image_0,fixed,52.6,16.8..69.6,0,image_1,fixed,23.2,-6.6..68.0,0,black frames; repeated video frames while moving
+RoboCOIN/AI2_Alphabot_2_arrange_teaset,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,,,low correlation,cam_left_wrist_rgb,wrist,-35.5,-41.7..-17.8,-1,state = action shifted 1-2 frames
+RoboCOIN/Agilex_Cobot_Magic_place_towel_flat,top,ALOHA,30.0,24,True,True,,,state copies action,cam_head_rgb,fixed,12.9,2.3..18.6,0,cam_right_wrist_rgb,wrist,12.9,9.2..21.7,0,episode stats mismatch; state = action
+RoboCOIN/Agilex_Cobot_Magic_heat_burger,top,ALOHA,30.0,24,True,True,,,state copies action,cam_head_rgb,fixed,,,low correlation,cam_right_wrist_rgb,wrist,,,low correlation,episode stats mismatch; state = action
+brandonyang/umi-live-dataset,top,Unknown,30.0,1,True,True,,,state copies action,umi1,fixed,,,fewer than 3 episodes,umi2,fixed,,,fewer than 3 episodes,state = action
+saaduddinM/rbo_oxe_base_droid_lerobot,top,Franka,15.0,24,True,False,526.9,7.9,,image,fixed,0.2,-18.4..15.6,0,,,,,,
+RoboCOIN/Agilex_Cobot_Magic_storage_towel,top,ALOHA,30.0,24,True,True,,,state copies action,cam_head_rgb,fixed,-14.8,-71.4..-7.7,0,cam_right_wrist_rgb,wrist,1.5,-1.5..7.2,0,episode stats mismatch; state = action
+saaduddinM/rbo_oxe_base_language_table_lerobot,top,xArm,10.0,24,True,False,,,episodes too short,image,fixed,,,episodes too short,,,,,,state dims never move
+RoboCOIN/Unitree_G1edu_u3_place_bread,top,Unitree,30.0,24,True,False,,,low correlation,cam_high_rgb,fixed,58.0,52.6..69.9,2,cam_left_wrist_rgb,wrist,75.6,61.5..82.8,2,
+brandonyang/artem-pour-water,top,Unknown,30.0,1,True,False,,,action/state do not match,umi1,fixed,,,fewer than 3 episodes,umi2,fixed,,,fewer than 3 episodes,
+allenai/MolmoAct2-DROID-Dataset,top,Franka,15.0,50,True,False,221.4,3.32,,exterior_1_left,fixed,1.7,-1.4..9.1,0,wrist_left,wrist,-2.2,-5.9..2.7,0,
+IPEC-COMMUNITY/taco_play_lerobot,top,Franka,15.0,24,True,False,,,low correlation,rgb_static,fixed,328.6,307.6..334.9,5,rgb_gripper,wrist,5.9,3.1..70.0,0,
+BitRobot/berkeley-frodobots-lerobot-7k,top,Other,10.0,50,True,False,,,action/state do not match,front,fixed,329.7,101.2..379.3,3,rear,fixed,,,low correlation,one-frame state spikes
+lerobot/aloha_static_coffee,top,ALOHA,50.0,50,True,False,76.6,3.83,,cam_high,fixed,76.4,67.2..93.9,4,cam_left_wrist,wrist,64.8,52.5..73.1,3,repeated video frames while moving
+lerobot/aloha_mobile_cabinet,top,ALOHA,50.0,50,True,False,97.2,4.86,,cam_high,fixed,,,low correlation,cam_left_wrist,wrist,54.0,34.7..62.8,3,repeated video frames while moving
+RoboCOIN/Agilex_Cobot_Magic_move_object,top,Agilex Cobot Magic (ALOHA-type),30.0,24,True,True,,,state copies previous action,cam_head_rgb,fixed,-7.8,-62.5..35.5,0,cam_left_wrist_rgb,wrist,29.1,18.0..66.4,1,repeated video frames while moving; state = action shifted 1-2 frames
+brandonyang/robot-umi-lidar3d-e2e,top,Unknown,30.0,1,True,False,,,fewer than 3 episodes,front,fixed,,,fewer than 3 episodes,,,,,,
+RoboCOIN/AI2_Alphabot_2_insert_hose_into_hole,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,-1.0,-49.4..42.5,0,cam_left_wrist_rgb,wrist,34.4,-24.7..93.1,0,state = action shifted 1-2 frames
+RoboCOIN/Agilex_Cobot_Magic_make_sandwiche,top,ALOHA,30.0,24,True,True,,,state copies action,cam_head_rgb,fixed,4.1,3.6..5.8,0,cam_right_wrist_rgb,wrist,3.1,1.5..5.4,0,episode stats mismatch; state = action
+lerobot/svla_so100_pickplace,top,SO-100/101,30.0,50,True,False,84.6,2.54,,top,fixed,105.5,98.7..107.4,3,wrist,wrist,64.2,59.6..67.4,2,repeated video frames while moving
+lerobot/droid_100,top,Unknown,15.0,50,True,False,622.2,9.33,,exterior_image_1_left,fixed,32.8,14.7..52.0,0,wrist_image_left,wrist,-0.2,-4.1..5.4,0,state frozen while commanded
+RoboCOIN/AI2_Alphabot_2_sort_garbage_bag_and_box,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,-36.2,-100.8..-20.9,-1,cam_left_wrist_rgb,wrist,-75.8,-190.1..-55.8,-2,state = action shifted 1-2 frames
+GT-111/agibotworld_alpha_v3_eef,top,AgiBot,30.0,50,True,True,,,state copies previous action,head,fixed,-1.1,-5.3..25.6,0,wrist_left,wrist,22.5,-2.8..58.2,0,state = action shifted 1-2 frames; state dims never move
+RoboCOIN/Galbot_G1_load_floor_trash_3,top,Unitree (guessed from name),30.0,24,True,True,,,"suspected copy (integer lag, no spread)",cam_right_head_rgb,fixed,0.4,-2.3..6.9,0,cam_right_wrist_rgb,wrist,,,low correlation,one-frame state spikes
+dunnolab/so-combined-eng,top,SO-100/101,30.0,24,True,False,104.9,3.15,,top,fixed,63.8,56.6..72.2,2,gripper,wrist,51.2,41.4..62.3,2,
+IPEC-COMMUNITY/utaustin_mutex_lerobot,top,Franka,20.0,24,True,False,,,action/state do not match,image,fixed,104.6,91.6..119.1,2,wrist_image,wrist,,,low correlation,repeated video frames while moving
+IPEC-COMMUNITY/roboturk_lerobot,top,Sawyer,10.0,24,True,False,,,action/state do not match,front_rgb,fixed,,,no motion,,,,,,state dims never move
+RoboCOIN/Galbot_G1_use_dryer,top,Unitree,30.0,24,True,False,77.7,2.33,,cam_front_head_rgb,fixed,51.8,27.4..95.7,2,cam_left_wrist_rgb,wrist,93.3,36.6..166.3,3,state dims never move
+RoboCOIN/AI2_Alphabot_2_test_data_cable,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,-71.8,-160.2..-15.3,-2,cam_left_wrist_rgb,wrist,-22.7,-50.9..11.6,0,state = action shifted 1-2 frames
+RoboCOIN/AI2_Alphabot_2_stamp_document,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,305.2,252.2..343.5,9,cam_left_wrist_rgb,wrist,186.5,-21.1..403.1,0,state = action shifted 1-2 frames
+RoboCOIN/AI2_Alphabot_2_pick_stirring_rod,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,-46.5,-77.7..-22.6,-1,cam_left_wrist_rgb,wrist,-20.3,-33.2..17.6,0,one-frame state spikes; state = action shifted 1-2 frames
+se3labs/real-robodojo-teleop-500,top,YAM,30.0,50,True,False,116.1,3.48,,topdown_left,fixed,25.6,19.6..63.1,1,wrist_left_left,wrist,11.9,4.8..44.1,0,
+RoboCOIN/Galbot_G1_bag_table_trash_1,top,Unitree (guessed from name),30.0,24,True,False,2.2,0.07,,cam_right_head_rgb,fixed,131.2,2.9..139.5,4,cam_right_wrist_rgb,wrist,,,low correlation,one-frame state spikes
+RoboCOIN/Galbot_G1_fold_clothes,top,Unitree,30.0,24,True,False,222.3,6.67,,cam_front_head_rgb,fixed,,,low correlation,cam_left_wrist_rgb,wrist,,,low correlation,
+RoboCOIN/Agilex_Cobot_Magic_pick_duck_0,top,Agilex Cobot Magic (ALOHA-type) (guessed from name),30.0,24,True,False,-30.7,-0.92,,cam_high_rgb,fixed,1.2,-0.9..4.6,0,cam_right_wrist_rgb,wrist,6.7,3.9..10.6,0,state frozen while commanded
+RoboCOIN/Unitree_G1edu_u3_place_bread_1,top,Unitree,30.0,24,True,False,,,low correlation,cam_high_rgb,fixed,45.1,37.6..58.6,1,cam_left_wrist_rgb,wrist,71.9,41.4..79.7,2,
+RoboCOIN/Airbot_MMK2_organize_plate,top,Airbot,30.0,24,True,True,,,state copies action,cam_head_rgb,fixed,,,peak at search edge,cam_left_wrist_rgb,wrist,272.0,163.3..423.7,8,state = action
+RoboCOIN/Agilex_Cobot_Magic_sweep_coffee_beans,top,ALOHA,30.0,24,True,True,,,state copies action,cam_head_rgb,fixed,2.2,-2.4..7.2,0,cam_right_wrist_rgb,wrist,8.3,6.3..9.5,0,state = action
+lerobot/svla_so100_stacking,top,SO-100/101,30.0,50,True,False,94.4,2.83,,top,fixed,74.5,71.3..80.2,2,wrist,wrist,60.5,56.0..62.4,2,repeated video frames while moving
+IPEC-COMMUNITY/dobbe_lerobot,top,Stretch,3.75,24,True,False,,,low correlation,wrist_image,wrist,-7.1,-46.9..21.1,0,,,,,,
+RoboCOIN/Leju_Kuavo_4_sensor_card_swiping,top,Leju Kuavo,30.0,24,True,True,,,"suspected copy (integer lag, no spread)",cam_front_head_rgb,fixed,60.4,27.1..81.8,2,cam_left_wrist_rgb,wrist,46.1,10.6..74.2,1,
+RoboCOIN/AI2_Alphabot_2_stack_cups,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,,,low correlation,cam_left_wrist_rgb,wrist,-22.0,-56.5..0.9,0,state = action shifted 1-2 frames
+RoboCOIN/AI2_Alphabot_2_organize_cosmetics,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,,,low correlation,cam_left_wrist_rgb,wrist,,,low correlation,state = action shifted 1-2 frames
+unitreerobotics/G1_Dex3_ToastedBread_Dataset,top,Unitree,30.0,50,True,False,82.0,2.46,,cam_left_high,fixed,142.6,101.8..158.9,4,cam_left_wrist,wrist,107.5,82.2..278.8,3,repeated video frames while moving
+RoboCOIN/AI2_Alphabot_2_package_fruit,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,,,low correlation,cam_left_wrist_rgb,wrist,,,low correlation,state = action shifted 1-2 frames
+robot-lev/reassemble,top,Franka,30.0,15,True,False,,,action/state do not match,hama1,fixed,,,fewer than 3 episodes,hand,wrist,,,fewer than 3 episodes,one-frame state spikes; repeated video frames while moving
+RoboCOIN/AI2_Alphabot_2_clink_glasses,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,-19.5,-36.6..11.4,0,cam_left_wrist_rgb,wrist,-51.2,-62.0..-39.5,-2,state = action shifted 1-2 frames; state dims never move
+RoboCOIN/Agilex_Cobot_Magic_classify_objects_eight,top,Agilex Cobot Magic (ALOHA-type),30.0,24,True,True,,,state copies previous action,cam_head_rgb,fixed,-0.6,-2.6..13.7,0,cam_left_wrist_rgb,wrist,27.0,24.1..44.1,1,state = action shifted 1-2 frames
+unitreerobotics/G1_Dex1_Assemble_Stool,top,Unitree,30.0,50,True,False,91.3,2.74,,cam_left_high,fixed,57.3,49.2..60.1,2,cam_left_wrist,wrist,45.4,37.5..53.3,1,
+RoboCOIN/AI2_Alphabot_2_place_pen,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,-25.6,-73.0..53.0,0,cam_left_wrist_rgb,wrist,-23.3,-42.0..-6.1,-1,state = action shifted 1-2 frames
+RoboCOIN/Agilex_Cobot_Magic_fold_towel_brown,top,ALOHA,30.0,24,True,True,,,state copies action,cam_head_rgb,fixed,5.4,2.5..6.7,0,cam_right_wrist_rgb,wrist,9.6,6.4..13.4,0,episode stats mismatch; repeated video frames while moving; state = action
+RoboCOIN/Galbot_G1_line_trash_can,top,Unitree (guessed from name),30.0,24,True,False,1.7,0.05,,cam_right_head_rgb,fixed,137.0,1.5..144.2,4,cam_right_wrist_rgb,wrist,-0.7,-4.7..1.7,0,one-frame state spikes
+RoboCOIN/AI2_Alphabot_2_store_toys_5,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,-15.1,-91.2..29.2,0,cam_left_wrist_rgb,wrist,-2.8,-50.0..25.6,0,state = action shifted 1-2 frames
+RoboCOIN/Unitree_G1edu_u3_pour_drink,top,Unitree,30.0,24,True,False,130.0,3.9,,cam_high_rgb,fixed,18.2,14.2..25.4,1,,,,,,one-frame state spikes
+RoboCOIN/AI2_Alphabot_2_insert_water_pipe,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,-47.9,-154.8..65.1,0,cam_left_wrist_rgb,wrist,-60.6,-103.0..13.7,0,state = action shifted 1-2 frames
+RoboCOIN/AI2_Alphabot_2_insert_straw,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,36.8,-20.9..63.6,0,cam_left_wrist_rgb,wrist,-10.4,-94.8..28.7,0,state = action shifted 1-2 frames
+RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_15,top,Leju Kuavo,30.0,24,True,True,,,"suspected copy (integer lag, no spread)",cam_front_head_rgb,fixed,39.8,28.2..46.0,1,cam_left_wrist_rgb,wrist,41.8,16.6..56.6,1,one-frame state spikes
+RoboCOIN/Leju_Kuavo_4_moving_parts_1,top,Leju Kuavo,30.0,24,True,True,,,"suspected copy (integer lag, no spread)",cam_front_head_rgb,fixed,,,low correlation,cam_left_wrist_rgb,wrist,66.1,-35.3..120.3,0,one-frame state spikes
+lerobot/aloha_static_cups_open,top,ALOHA,50.0,50,True,False,80.2,4.01,,cam_high,fixed,94.7,91.1..98.1,5,cam_left_wrist,wrist,40.2,34.8..48.0,2,repeated video frames while moving
+RoboCOIN/Galbot_G1_fold_clothes_1,top,Unitree,30.0,24,True,False,221.6,6.65,,cam_front_head_rgb,fixed,99.7,64.3..122.1,3,cam_left_wrist_rgb,wrist,197.1,96.6..242.0,6,
+RoboCOIN/Leju_Kuavo_4_moving_parts_3,top,Leju Kuavo,30.0,24,True,True,,,"suspected copy (integer lag, no spread)",cam_front_head_rgb,fixed,97.2,70.7..216.7,3,cam_left_wrist_rgb,wrist,66.8,9.4..77.8,2,one-frame state spikes
+RoboCOIN/AI2_Alphabot_2_heat_test_tube,top,AI2 Alphabot,30.0,24,True,True,,,state copies previous action,cam_front_chest_rgb,fixed,,,low correlation,cam_left_wrist_rgb,wrist,-24.0,-30.9..-7.7,-1,state = action shifted 1-2 frames; state dims never move
+lerobot/berkeley_autolab_ur5,top,UR (guessed from name),5.0,50,True,False,,,low correlation,image,fixed,95.7,75.8..110.4,0,hand_image,wrist,89.3,79.6..98.7,0,
+brandonyang/dual-lidar-umi-relative,top,Unknown,30.0,1,True,False,,,fewer than 3 episodes,umi1,fixed,,,fewer than 3 episodes,umi2,fixed,,,fewer than 3 episodes,
+lerobot/aloha_static_battery,top,ALOHA (guessed from name),50.0,49,True,False,62.6,3.13,,cam_high,fixed,108.0,101.2..117.2,5,cam_left_wrist,wrist,-91.5,-100.3..-84.2,-5,repeated video frames while moving
+RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_13,top,Leju Kuavo,30.0,24,True,True,,,"suspected copy (integer lag, no spread)",cam_front_head_rgb,fixed,54.3,39.0..74.8,2,cam_left_wrist_rgb,wrist,39.3,31.5..50.3,1,one-frame state spikes
+RoboCOIN/Agilex_Cobot_Magic_heat_sandwich,top,ALOHA,30.0,24,True,True,,,state copies action,cam_head_rgb,fixed,,,low correlation,cam_right_wrist_rgb,wrist,,,low correlation,episode stats mismatch; state = action
+RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_12,top,Leju Kuavo,30.0,24,True,True,,,"suspected copy (integer lag, no spread)",cam_front_head_rgb,fixed,61.3,29.7..68.8,2,cam_left_wrist_rgb,wrist,45.4,14.4..57.0,1,one-frame state spikes
+RoboCOIN/Leju_Kuavo_4_moving_parts_2,top,Leju Kuavo,30.0,24,True,True,,,"suspected copy (integer lag, no spread)",cam_front_head_rgb,fixed,89.3,81.7..99.2,3,cam_left_wrist_rgb,wrist,90.7,51.0..112.5,3,one-frame state spikes
+cadene/droid_1.0.1_v30,top,Franka,15.0,47,True,False,226.3,3.4,,exterior_1_left,fixed,18.3,0.3..26.3,0,wrist_left,wrist,-4.3,-19.4..4.1,0,

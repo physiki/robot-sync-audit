@@ -1,0 +1,261 @@
+{
+ "repo_id": "sakufff/so100_test_2",
+ "auditor_version": "0.1.0",
+ "audited_at": "2026-12-29T03:35:57+0900",
+ "status": "ok",
+ "hub": {
+  "downloads": 84,
+  "likes": 0,
+  "gated": false,
+  "license": "apache-2.0",
+  "tags": [
+   "task_categories:robotics",
+   "license:apache-2.0",
+   "size_categories:n<1K",
+   "modality:tabular",
+   "modality:timeseries",
+   "modality:video",
+   "LeRobot"
+  ],
+  "n_files": 8,
+  "last_modified": "2025-09-15 07:57:25+00:00"
+ },
+ "meta": {
+  "codebase_version": "v2.1",
+  "robot_type": "so101_follower",
+  "fps": 30.0,
+  "total_episodes": 1,
+  "total_frames": 124,
+  "calibration_files": [],
+  "calibration_in_info": [],
+  "action_key": "action",
+  "state_key": "observation.state",
+  "cameras": {
+   "observation.images.front": {
+    "kind": "fixed",
+    "codec": "av1",
+    "height": 480,
+    "width": 640,
+    "fps": 30,
+    "pix_fmt": "yuv420p"
+   }
+  },
+  "n_cameras": 1,
+  "image_features_in_parquet": [],
+  "action_dim": 6,
+  "state_dim": 6,
+  "action_names": [
+   "shoulder_pan.pos",
+   "shoulder_lift.pos",
+   "elbow_flex.pos",
+   "wrist_flex.pos",
+   "wrist_roll.pos",
+   "gripper.pos"
+  ],
+  "state_names": [
+   "shoulder_pan.pos",
+   "shoulder_lift.pos",
+   "elbow_flex.pos",
+   "wrist_flex.pos",
+   "wrist_roll.pos",
+   "gripper.pos"
+  ],
+  "units_in_names": false,
+  "frame_in_names": false,
+  "action_kind": "joint",
+  "state_kind": "joint",
+  "sim_suspect": false,
+  "readme": {
+   "chars": 2940,
+   "template_only": true,
+   "units": false,
+   "frame": false,
+   "calibration": false,
+   "sim": false,
+   "human_video": false
+  },
+  "calibration_declared": false
+ },
+ "sample": {
+  "data_files": [
+   "data/chunk-000/episode_000000.parquet"
+  ],
+  "video_files": {},
+  "skipped_cams": {},
+  "episodes": 1,
+  "frames": 124,
+  "episode_ids": [
+   0
+  ],
+  "cameras_measured": [
+   "observation.images.front"
+  ]
+ },
+ "time": {
+  "max_dev_from_index_over_fps_s": 1e-07,
+  "synthetic": true,
+  "dt_on_fps_grid_frac": 1.0,
+  "ts_class": "computed",
+  "starts_at_zero": true,
+  "dt": {
+   "median_ms": 33.333,
+   "mean_ms": 33.333,
+   "std_ms": 0.0,
+   "p1_ms": 33.333,
+   "p99_ms": 33.334,
+   "max_ms": 33.334,
+   "dropped_gt_1p5": 0,
+   "dup_lt_0p5": 0,
+   "n": 123
+  },
+  "fps_mismatch": false,
+  "frame_index_gaps": 0,
+  "nonmonotonic": 0,
+  "episode_length_mismatch": 0,
+  "video": {
+   "observation.images.front": {
+    "episodes": 1,
+    "episodes_truncated": 0,
+    "frame_count_equal": 1,
+    "frame_count_diff_max": 0,
+    "rows_off_1e-4s": 0,
+    "rows_no_frame": 0,
+    "rows": 124,
+    "pts_constant": true,
+    "pts_gaps": 0,
+    "pts_dups": 0,
+    "pts_std_ms_max": 0.0,
+    "pts_median_s": 0.033333,
+    "duration_mismatch_eps": []
+   }
+  }
+ },
+ "lag_cmd_state": {
+  "match": "same names",
+  "joints_used": [
+   "shoulder_pan.pos",
+   "shoulder_lift.pos",
+   "elbow_flex.pos",
+   "wrist_flex.pos",
+   "wrist_roll.pos"
+  ],
+  "n_episodes": 1,
+  "n_ok": 0,
+  "undetermined_reasons": {
+   "no motion": 1
+  },
+  "status": "undetermined",
+  "reason": "determined episodes 0/1, main reason: no motion",
+  "state_equals_action_frac": 0.0,
+  "state_equals_prev_action_frac": 0.0,
+  "state_equals_action_2back_frac": 0.0,
+  "copied_dims": {},
+  "per_episode": [
+   {
+    "status": "undetermined",
+    "reason": "no motion",
+    "ep": 0
+   }
+  ]
+ },
+ "video_sync": {
+  "observation.images.front": {
+   "n_episodes": 1,
+   "n_ok": 1,
+   "undetermined_reasons": {},
+   "pooled": {
+    "lag_frames": 1.294,
+    "lag_ms": 43.1,
+    "corr": 0.901,
+    "edge": false
+   },
+   "status": "undetermined",
+   "reason": "determined episodes 1/1",
+   "kind": "fixed",
+   "codec": "libdav1d",
+   "resolution": "640x480",
+   "per_episode": [
+    {
+     "status": "ok",
+     "lag": 1.294,
+     "corr": 0.901,
+     "ep": 0
+    }
+   ]
+  }
+ },
+ "anomalies": {
+  "nan_inf": {
+   "action": 0,
+   "state": 0
+  },
+  "state_repeat_frac": 0.8862,
+  "state_repeat_runlen_hist": {
+   "1": 2,
+   "10": 1
+  },
+  "state_frozen_while_commanded": {
+   "runs": 0,
+   "frames": 0,
+   "episodes": 0,
+   "min_run_frames": 9
+  },
+  "state_dims_never_move": [
+   "shoulder_lift.pos",
+   "elbow_flex.pos",
+   "gripper.pos"
+  ],
+  "action_dims_never_move": [
+   "shoulder_pan.pos",
+   "shoulder_lift.pos",
+   "elbow_flex.pos",
+   "wrist_flex.pos",
+   "wrist_roll.pos",
+   "gripper.pos"
+  ],
+  "state_spikes": 0,
+  "state_spikes_detail": {
+   "count": 0,
+   "by_dim": {},
+   "examples": {},
+   "quat_flips": 0,
+   "dims_checked": 1
+  },
+  "outside_meta_minmax": {},
+  "episode_stats_mismatch": {
+   "episodes_checked": 1,
+   "episodes_mismatch": 0,
+   "worst_rel": 0.0015
+  },
+  "video": {
+   "observation.images.front": {
+    "frames": 124,
+    "dup_frames": 0,
+    "dup_frac": 0.0,
+    "dup_while_moving": 0,
+    "moving_rows": 14,
+    "black_frames": 0
+   }
+  },
+  "flags": [
+   "state dims never move"
+  ]
+ },
+ "timing_s": {
+  "meta": 0.9,
+  "data": 4.1,
+  "video": 2.5,
+  "lag": 0.0,
+  "analyze": 0.3,
+  "total": 7.8
+ },
+ "download": {
+  "bytes": 1022295,
+  "requests": 9
+ },
+ "target": {
+  "group": "random",
+  "rank": 60497,
+  "downloads": 84
+ }
+}

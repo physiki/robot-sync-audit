@@ -1,0 +1,134 @@
+{
+ "repo_id": "lance-format/agibotworld-beta-rgb-lance",
+ "auditor_version": "0.1.0",
+ "audited_at": "2026-12-29T02:29:57+0900",
+ "status": "failed",
+ "hub": {
+  "downloads": 12618,
+  "likes": 0,
+  "gated": false,
+  "license": "cc-by-nc-sa-4.0",
+  "tags": [
+   "task_categories:robotics",
+   "license:cc-by-nc-sa-4.0",
+   "LeRobot",
+   "lance",
+   "lancedb"
+  ],
+  "n_files": 31989,
+  "last_modified": "2026-09-03 09:53:56+00:00"
+ },
+ "meta": {
+  "codebase_version": "v3.0",
+  "robot_type": "a2d",
+  "fps": 30.0,
+  "total_episodes": 160454,
+  "total_frames": 286556463,
+  "calibration_files": [],
+  "calibration_in_info": [],
+  "action_key": "action",
+  "state_key": "observation.state",
+  "cameras": {
+   "observation.images.top_head": {
+    "kind": "fixed",
+    "codec": "av1",
+    "height": 480,
+    "width": 640,
+    "fps": 30.0,
+    "pix_fmt": "yuv420p"
+   },
+   "observation.images.hand_left": {
+    "kind": "wrist",
+    "codec": "av1",
+    "height": 480,
+    "width": 640,
+    "fps": 30.0,
+    "pix_fmt": "yuv420p"
+   },
+   "observation.images.hand_right": {
+    "kind": "wrist",
+    "codec": "av1",
+    "height": 480,
+    "width": 640,
+    "fps": 30.0,
+    "pix_fmt": "yuv420p"
+   },
+   "observation.images.head_center_fisheye": {
+    "kind": "fixed",
+    "codec": "av1",
+    "height": 768,
+    "width": 960,
+    "fps": 30.0,
+    "pix_fmt": "yuv420p"
+   },
+   "observation.images.head_left_fisheye": {
+    "kind": "fixed",
+    "codec": "av1",
+    "height": 768,
+    "width": 960,
+    "fps": 30.0,
+    "pix_fmt": "yuv420p"
+   },
+   "observation.images.head_right_fisheye": {
+    "kind": "fixed",
+    "codec": "av1",
+    "height": 768,
+    "width": 960,
+    "fps": 30.0,
+    "pix_fmt": "yuv420p"
+   },
+   "observation.images.back_left_fisheye": {
+    "kind": "fixed",
+    "codec": "av1",
+    "height": 768,
+    "width": 960,
+    "fps": 30.0,
+    "pix_fmt": "yuv420p"
+   },
+   "observation.images.back_right_fisheye": {
+    "kind": "fixed",
+    "codec": "av1",
+    "height": 768,
+    "width": 960,
+    "fps": 30.0,
+    "pix_fmt": "yuv420p"
+   }
+  },
+  "n_cameras": 8,
+  "image_features_in_parquet": [],
+  "action_dim": 22,
+  "state_dim": 20,
+  "action_names": null,
+  "state_names": null,
+  "units_in_names": false,
+  "frame_in_names": false,
+  "action_kind": "unknown",
+  "state_kind": "unknown",
+  "sim_suspect": false,
+  "readme": {
+   "chars": 974,
+   "template_only": false,
+   "units": false,
+   "frame": false,
+   "calibration": false,
+   "sim": false,
+   "human_video": false
+  },
+  "calibration_declared": false
+ },
+ "error": "RemoteEntryNotFoundError: 404 Client Error. (Request ID: Root=1-6b329ca2-306d8db930648e5e04a825be;cf2972c7-d82a-4da8-8dfe-50117680c646)\n\nEntry Not Found for url: https://huggingface.co/datasets/lance-format/agibotworld-beta-rgb-lance/resolve/main/data/chunk-000/file-000.parquet.",
+ "traceback": "Entry Not Found for url: https://huggingface.co/datasets/lance-format/agibotworld-beta-rgb-lance/resolve/main/data/chunk-000/file-000.parquet.",
+ "timing_s": {
+  "meta": 2.4,
+  "total": 14.3
+ },
+ "download": {
+  "bytes": 41133765,
+  "requests": 5
+ },
+ "target": {
+  "group": "top",
+  "rank": 71,
+  "downloads": 12618
+ }
+}

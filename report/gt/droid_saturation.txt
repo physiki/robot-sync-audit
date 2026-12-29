@@ -1,0 +1,14 @@
+wrist w160 n=47 med -1.9 IQR -16.2~5.9
+wrist w40 n=46 med -0.8 IQR -19.2~7.1
+wrist w16 n=45 med -2.3 IQR -19.5~7.9
+wrist spd^0.5 n=47 med 1.5 IQR -11.5~7.3
+wrist spd^2 n=45 med -8.2 IQR -26.3~3.9
+wrist log_me n=47 med -3.5 IQR -12.1~7.1
+ext w160 n=83 med 32.8 IQR 4.4~63.3
+ext w40 n=83 med 22.3 IQR 2.6~54.5
+ext w16 n=83 med 22.7 IQR 3.0~59.5
+ext spd^0.5 n=88 med 31.6 IQR 7.5~56.9
+ext spd^2 n=78 med 41.0 IQR -10.8~90.5
+ext log_me n=85 med 32.9 IQR 12.8~67.6
+
+[exited with code 0]

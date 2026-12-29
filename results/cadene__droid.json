@@ -1,0 +1,913 @@
+{
+ "repo_id": "cadene/droid",
+ "auditor_version": "0.1.0",
+ "audited_at": "2026-12-29T03:07:53+0900",
+ "status": "ok",
+ "hub": {
+  "downloads": 334527,
+  "likes": 19,
+  "gated": false,
+  "license": "apache-2.0",
+  "tags": [
+   "task_categories:robotics",
+   "language:en",
+   "license:apache-2.0",
+   "size_categories:10M<n<100M",
+   "arxiv:2403.12945",
+   "LeRobot",
+   "openx"
+  ],
+  "n_files": 100000,
+  "last_modified": "2025-02-27 14:00:10+00:00"
+ },
+ "meta": {
+  "codebase_version": "v2.1",
+  "robot_type": "franka",
+  "fps": 15.0,
+  "total_episodes": 92233,
+  "total_frames": 27044326,
+  "calibration_files": [],
+  "calibration_in_info": [],
+  "action_key": "action",
+  "state_key": "observation.state",
+  "cameras": {
+   "observation.images.exterior_image_2_left": {
+    "kind": "fixed",
+    "codec": "av1",
+    "height": 180,
+    "width": 320,
+    "fps": 15.0,
+    "pix_fmt": "yuv420p"
+   },
+   "observation.images.exterior_image_1_left": {
+    "kind": "fixed",
+    "codec": "av1",
+    "height": 180,
+    "width": 320,
+    "fps": 15.0,
+    "pix_fmt": "yuv420p"
+   },
+   "observation.images.wrist_image_left": {
+    "kind": "wrist",
+    "codec": "av1",
+    "height": 180,
+    "width": 320,
+    "fps": 15.0,
+    "pix_fmt": "yuv420p"
+   }
+  },
+  "n_cameras": 3,
+  "image_features_in_parquet": [],
+  "action_dim": 7,
+  "state_dim": 8,
+  "action_names": [
+   "x",
+   "y",
+   "z",
+   "roll",
+   "pitch",
+   "yaw",
+   "gripper"
+  ],
+  "state_names": [
+   "x",
+   "y",
+   "z",
+   "rx",
+   "ry",
+   "rz",
+   "rw",
+   "gripper"
+  ],
+  "units_in_names": false,
+  "frame_in_names": false,
+  "action_kind": "cartesian",
+  "state_kind": "cartesian",
+  "sim_suspect": false,
+  "readme": {
+   "chars": 5197,
+   "template_only": true,
+   "units": false,
+   "frame": false,
+   "calibration": false,
+   "sim": false,
+   "human_video": false
+  },
+  "calibration_declared": false
+ },
+ "sample": {
+  "data_files": [
+   "data/chunk-000/episode_000000.parquet",
+   "data/chunk-004/episode_004010.parquet",
+   "data/chunk-008/episode_008020.parquet",
+   "data/chunk-012/episode_012030.parquet",
+   "data/chunk-016/episode_016040.parquet",
+   "data/chunk-020/episode_020050.parquet",
+   "data/chunk-024/episode_024061.parquet",
+   "data/chunk-028/episode_028071.parquet",
+   "data/chunk-032/episode_032081.parquet",
+   "data/chunk-036/episode_036091.parquet",
+   "data/chunk-040/episode_040101.parquet",
+   "data/chunk-044/episode_044111.parquet",
+   "data/chunk-048/episode_048121.parquet",
+   "data/chunk-052/episode_052131.parquet",
+   "data/chunk-056/episode_056141.parquet",
+   "data/chunk-060/episode_060151.parquet",
+   "data/chunk-064/episode_064161.parquet",
+   "data/chunk-068/episode_068171.parquet",
+   "data/chunk-072/episode_072182.parquet",
+   "data/chunk-076/episode_076192.parquet",
+   "data/chunk-080/episode_080202.parquet",
+   "data/chunk-084/episode_084212.parquet",
+   "data/chunk-088/episode_088222.parquet",
+   "data/chunk-092/episode_092232.parquet"
+  ],
+  "video_files": {},
+  "skipped_cams": {},
+  "episodes": 24,
+  "frames": 5880,
+  "episode_ids": [
+   0,
+   4010,
+   8020,
+   12030,
+   16040,
+   20050,
+   24061,
+   28071,
+   32081,
+   36091,
+   40101,
+   44111,
+   48121,
+   52131,
+   56141,
+   60151,
+   64161,
+   68171,
+   72182,
+   76192,
+   80202,
+   84212,
+   88222,
+   92232
+  ],
+  "cameras_measured": [
+   "observation.images.exterior_image_2_left",
+   "observation.images.wrist_image_left"
+  ]
+ },
+ "time": {
+  "max_dev_from_index_over_fps_s": 1.8e-06,
+  "synthetic": true,
+  "dt_on_fps_grid_frac": 1.0,
+  "ts_class": "computed",
+  "starts_at_zero": true,
+  "dt": {
+   "median_ms": 66.667,
+   "mean_ms": 66.667,
+   "std_ms": 0.0,
+   "p1_ms": 66.666,
+   "p99_ms": 66.668,
+   "max_ms": 66.669,
+   "dropped_gt_1p5": 0,
+   "dup_lt_0p5": 0,
+   "n": 5856
+  },
+  "fps_mismatch": false,
+  "frame_index_gaps": 0,
+  "nonmonotonic": 0,
+  "episode_length_mismatch": 0,
+  "video": {
+   "observation.images.exterior_image_2_left": {
+    "episodes": 24,
+    "episodes_truncated": 0,
+    "frame_count_equal": 24,
+    "frame_count_diff_max": 0,
+    "rows_off_1e-4s": 0,
+    "rows_no_frame": 0,
+    "rows": 5880,
+    "pts_constant": true,
+    "pts_gaps": 0,
+    "pts_dups": 0,
+    "pts_std_ms_max": 0.0,
+    "pts_median_s": 0.066667,
+    "duration_mismatch_eps": []
+   },
+   "observation.images.wrist_image_left": {
+    "episodes": 24,
+    "episodes_truncated": 0,
+    "frame_count_equal": 24,
+    "frame_count_diff_max": 0,
+    "rows_off_1e-4s": 0,
+    "rows_no_frame": 0,
+    "rows": 5880,
+    "pts_constant": true,
+    "pts_gaps": 0,
+    "pts_dups": 0,
+    "pts_std_ms_max": 0.0,
+    "pts_median_s": 0.066667,
+    "duration_mismatch_eps": []
+   }
+  }
+ },
+ "lag_cmd_state": {
+  "match": "partial name match (4)",
+  "joints_used": [
+   "x",
+   "y",
+   "z"
+  ],
+  "n_episodes": 24,
+  "n_ok": 21,
+  "undetermined_reasons": {
+   "low correlation": 3
+  },
+  "pooled": {
+   "lag_frames": 8.249,
+   "lag_ms": 549.9,
+   "corr": 0.41,
+   "edge": false
+  },
+  "status": "ok",
+  "lag_frames": {
+   "n": 21,
+   "min": 6.253,
+   "p10": 7.061,
+   "p25": 7.437,
+   "median": 8.443,
+   "p75": 9.256,
+   "p90": 9.792,
+   "max": 11.359,
+   "mean": 8.5,
+   "std": 1.257
+  },
+  "lag_ms": {
+   "n": 21,
+   "min": 416.8,
+   "p10": 470.7,
+   "p25": 495.8,
+   "median": 562.8,
+   "p75": 617.1,
+   "p90": 652.8,
+   "max": 757.2,
+   "mean": 566.7,
+   "std": 83.8
+  },
+  "corr": {
+   "n": 21,
+   "min": 0.31,
+   "p10": 0.337,
+   "p25": 0.388,
+   "median": 0.411,
+   "p75": 0.462,
+   "p90": 0.553,
+   "max": 0.628,
+   "mean": 0.429,
+   "std": 0.08
+  },
+  "state_equals_action_frac": 0.0,
+  "state_equals_prev_action_frac": 0.0,
+  "state_equals_action_2back_frac": 0.0,
+  "copied_dims": {},
+  "per_episode": [
+   {
+    "status": "ok",
+    "lag": 9.256,
+    "corr": 0.388,
+    "joints": 3,
+    "ep": 0
+   },
+   {
+    "status": "undetermined",
+    "reason": "low correlation",
+    "corr": 0.265,
+    "lag": 8.348,
+    "ep": 4010
+   },
+   {
+    "status": "ok",
+    "lag": 9.127,
+    "corr": 0.398,
+    "joints": 3,
+    "ep": 8020
+   },
+   {
+    "status": "ok",
+    "lag": 11.359,
+    "corr": 0.442,
+    "joints": 3,
+    "ep": 12030
+   },
+   {
+    "status": "ok",
+    "lag": 8.775,
+    "corr": 0.337,
+    "joints": 3,
+    "ep": 16040
+   },
+   {
+    "status": "ok",
+    "lag": 7.438,
+    "corr": 0.394,
+    "joints": 3,
+    "ep": 20050
+   },
+   {
+    "status": "ok",
+    "lag": 9.45,
+    "corr": 0.492,
+    "joints": 3,
+    "ep": 24061
+   },
+   {
+    "status": "ok",
+    "lag": 7.437,
+    "corr": 0.34,
+    "joints": 3,
+    "ep": 28071
+   },
+   {
+    "status": "ok",
+    "lag": 6.253,
+    "corr": 0.4,
+    "joints": 3,
+    "ep": 32081
+   },
+   {
+    "status": "ok",
+    "lag": 7.402,
+    "corr": 0.413,
+    "joints": 3,
+    "ep": 36091
+   },
+   {
+    "status": "ok",
+    "lag": 8.439,
+    "corr": 0.392,
+    "joints": 3,
+    "ep": 40101
+   },
+   {
+    "status": "ok",
+    "lag": 9.2,
+    "corr": 0.411,
+    "joints": 3,
+    "ep": 44111
+   },
+   {
+    "status": "ok",
+    "lag": 7.187,
+    "corr": 0.444,
+    "joints": 3,
+    "ep": 48121
+   },
+   {
+    "status": "ok",
+    "lag": 9.783,
+    "corr": 0.372,
+    "joints": 3,
+    "ep": 52131
+   },
+   {
+    "status": "ok",
+    "lag": 9.792,
+    "corr": 0.628,
+    "joints": 3,
+    "ep": 56141
+   },
+   {
+    "status": "undetermined",
+    "reason": "low correlation",
+    "corr": 0.224,
+    "lag": 13.196,
+    "ep": 60151
+   },
+   {
+    "status": "ok",
+    "lag": 7.636,
+    "corr": 0.5,
+    "joints": 3,
+    "ep": 64161
+   },
+   {
+    "status": "ok",
+    "lag": 8.418,
+    "corr": 0.462,
+    "joints": 3,
+    "ep": 68171
+   },
+   {
+    "status": "ok",
+    "lag": 7.061,
+    "corr": 0.443,
+    "joints": 3,
+    "ep": 72182
+   },
+   {
+    "status": "ok",
+    "lag": 7.0,
+    "corr": 0.333,
+    "joints": 3,
+    "ep": 76192
+   },
+   {
+    "status": "ok",
+    "lag": 10.491,
+    "corr": 0.553,
+    "joints": 3,
+    "ep": 80202
+   },
+   {
+    "status": "ok",
+    "lag": 8.443,
+    "corr": 0.562,
+    "joints": 3,
+    "ep": 84212
+   },
+   {
+    "status": "undetermined",
+    "reason": "low correlation",
+    "corr": 0.227,
+    "lag": 4.989,
+    "ep": 88222
+   },
+   {
+    "status": "ok",
+    "lag": 8.56,
+    "corr": 0.31,
+    "joints": 3,
+    "ep": 92232
+   }
+  ]
+ },
+ "video_sync": {
+  "observation.images.exterior_image_2_left": {
+   "n_episodes": 24,
+   "n_ok": 23,
+   "undetermined_reasons": {
+    "peak at search edge": 1
+   },
+   "pooled": {
+    "lag_frames": 0.559,
+    "lag_ms": 37.3,
+    "corr": 0.566,
+    "edge": false
+   },
+   "status": "ok",
+   "lag_frames": {
+    "n": 23,
+    "min": -0.536,
+    "p10": -0.173,
+    "p25": 0.216,
+    "median": 0.705,
+    "p75": 1.069,
+    "p90": 3.684,
+    "max": 4.863,
+    "mean": 1.112,
+    "std": 1.522
+   },
+   "lag_ms": {
+    "n": 23,
+    "min": -35.7,
+    "p10": -11.5,
+    "p25": 14.4,
+    "median": 47.0,
+    "p75": 71.3,
+    "p90": 245.6,
+    "max": 324.2,
+    "mean": 74.2,
+    "std": 101.4
+   },
+   "corr": {
+    "n": 23,
+    "min": 0.315,
+    "p10": 0.377,
+    "p25": 0.474,
+    "median": 0.597,
+    "p75": 0.691,
+    "p90": 0.747,
+    "max": 0.827,
+    "mean": 0.579,
+    "std": 0.145
+   },
+   "kind": "fixed",
+   "codec": "libdav1d",
+   "resolution": "320x180",
+   "per_episode": [
+    {
+     "status": "ok",
+     "lag": 0.917,
+     "corr": 0.693,
+     "ep": 0
+    },
+    {
+     "status": "ok",
+     "lag": 0.01,
+     "corr": 0.475,
+     "ep": 4010
+    },
+    {
+     "status": "ok",
+     "lag": -0.17,
+     "corr": 0.754,
+     "ep": 8020
+    },
+    {
+     "status": "ok",
+     "lag": 3.808,
+     "corr": 0.631,
+     "ep": 12030
+    },
+    {
+     "status": "ok",
+     "lag": 0.748,
+     "corr": 0.689,
+     "ep": 16040
+    },
+    {
+     "status": "ok",
+     "lag": 0.279,
+     "corr": 0.686,
+     "ep": 20050
+    },
+    {
+     "status": "ok",
+     "lag": 0.206,
+     "corr": 0.582,
+     "ep": 24061
+    },
+    {
+     "status": "ok",
+     "lag": 0.305,
+     "corr": 0.75,
+     "ep": 28071
+    },
+    {
+     "status": "ok",
+     "lag": -0.174,
+     "corr": 0.315,
+     "ep": 32081
+    },
+    {
+     "status": "ok",
+     "lag": 0.39,
+     "corr": 0.698,
+     "ep": 36091
+    },
+    {
+     "status": "ok",
+     "lag": 1.719,
+     "corr": 0.415,
+     "ep": 40101
+    },
+    {
+     "status": "ok",
+     "lag": 0.966,
+     "corr": 0.597,
+     "ep": 44111
+    },
+    {
+     "status": "ok",
+     "lag": -0.536,
+     "corr": 0.827,
+     "ep": 48121
+    },
+    {
+     "status": "ok",
+     "lag": 0.929,
+     "corr": 0.736,
+     "ep": 52131
+    },
+    {
+     "status": "ok",
+     "lag": 3.187,
+     "corr": 0.516,
+     "ep": 56141
+    },
+    {
+     "status": "ok",
+     "lag": 1.172,
+     "corr": 0.329,
+     "ep": 60151
+    },
+    {
+     "status": "ok",
+     "lag": 0.705,
+     "corr": 0.531,
+     "ep": 64161
+    },
+    {
+     "status": "ok",
+     "lag": 4.817,
+     "corr": 0.374,
+     "ep": 68171
+    },
+    {
+     "status": "undetermined",
+     "reason": "peak at search edge",
+     "corr": 0.49,
+     "lag": 8.0,
+     "ep": 72182
+    },
+    {
+     "status": "ok",
+     "lag": -0.363,
+     "corr": 0.391,
+     "ep": 76192
+    },
+    {
+     "status": "ok",
+     "lag": 0.662,
+     "corr": 0.655,
+     "ep": 80202
+    },
+    {
+     "status": "ok",
+     "lag": 0.919,
+     "corr": 0.474,
+     "ep": 84212
+    },
+    {
+     "status": "ok",
+     "lag": 4.863,
+     "corr": 0.536,
+     "ep": 88222
+    },
+    {
+     "status": "ok",
+     "lag": 0.226,
+     "corr": 0.67,
+     "ep": 92232
+    }
+   ]
+  },
+  "observation.images.wrist_image_left": {
+   "n_episodes": 24,
+   "n_ok": 24,
+   "undetermined_reasons": {},
+   "pooled": {
+    "lag_frames": 0.005,
+    "lag_ms": 0.3,
+    "corr": 0.735,
+    "edge": false
+   },
+   "status": "ok",
+   "lag_frames": {
+    "n": 24,
+    "min": -0.659,
+    "p10": -0.375,
+    "p25": -0.168,
+    "median": 0.088,
+    "p75": 0.239,
+    "p90": 0.53,
+    "max": 6.984,
+    "mean": 0.331,
+    "std": 1.427
+   },
+   "lag_ms": {
+    "n": 24,
+    "min": -43.9,
+    "p10": -25.0,
+    "p25": -11.2,
+    "median": 5.9,
+    "p75": 15.9,
+    "p90": 35.4,
+    "max": 465.6,
+    "mean": 22.1,
+    "std": 95.1
+   },
+   "corr": {
+    "n": 24,
+    "min": 0.309,
+    "p10": 0.611,
+    "p25": 0.69,
+    "median": 0.752,
+    "p75": 0.815,
+    "p90": 0.847,
+    "max": 0.912,
+    "mean": 0.739,
+    "std": 0.122
+   },
+   "kind": "wrist",
+   "codec": "libdav1d",
+   "resolution": "320x180",
+   "per_episode": [
+    {
+     "status": "ok",
+     "lag": 0.014,
+     "corr": 0.753,
+     "ep": 0
+    },
+    {
+     "status": "ok",
+     "lag": 0.087,
+     "corr": 0.735,
+     "ep": 4010
+    },
+    {
+     "status": "ok",
+     "lag": -0.541,
+     "corr": 0.77,
+     "ep": 8020
+    },
+    {
+     "status": "ok",
+     "lag": 0.09,
+     "corr": 0.806,
+     "ep": 12030
+    },
+    {
+     "status": "ok",
+     "lag": 0.327,
+     "corr": 0.834,
+     "ep": 16040
+    },
+    {
+     "status": "ok",
+     "lag": 0.361,
+     "corr": 0.82,
+     "ep": 20050
+    },
+    {
+     "status": "ok",
+     "lag": 0.12,
+     "corr": 0.676,
+     "ep": 24061
+    },
+    {
+     "status": "ok",
+     "lag": -0.081,
+     "corr": 0.749,
+     "ep": 28071
+    },
+    {
+     "status": "ok",
+     "lag": 0.219,
+     "corr": 0.751,
+     "ep": 32081
+    },
+    {
+     "status": "ok",
+     "lag": 0.301,
+     "corr": 0.893,
+     "ep": 36091
+    },
+    {
+     "status": "ok",
+     "lag": -0.174,
+     "corr": 0.584,
+     "ep": 40101
+    },
+    {
+     "status": "ok",
+     "lag": 0.178,
+     "corr": 0.837,
+     "ep": 44111
+    },
+    {
+     "status": "ok",
+     "lag": 0.87,
+     "corr": 0.732,
+     "ep": 48121
+    },
+    {
+     "status": "ok",
+     "lag": 0.2,
+     "corr": 0.694,
+     "ep": 52131
+    },
+    {
+     "status": "ok",
+     "lag": -0.167,
+     "corr": 0.912,
+     "ep": 56141
+    },
+    {
+     "status": "ok",
+     "lag": 6.984,
+     "corr": 0.309,
+     "ep": 60151
+    },
+    {
+     "status": "ok",
+     "lag": 0.025,
+     "corr": 0.59,
+     "ep": 64161
+    },
+    {
+     "status": "ok",
+     "lag": -0.289,
+     "corr": 0.814,
+     "ep": 68171
+    },
+    {
+     "status": "ok",
+     "lag": -0.659,
+     "corr": 0.714,
+     "ep": 72182
+    },
+    {
+     "status": "ok",
+     "lag": 0.144,
+     "corr": 0.662,
+     "ep": 76192
+    },
+    {
+     "status": "ok",
+     "lag": -0.411,
+     "corr": 0.668,
+     "ep": 80202
+    },
+    {
+     "status": "ok",
+     "lag": -0.216,
+     "corr": 0.77,
+     "ep": 84212
+    },
+    {
+     "status": "ok",
+     "lag": 0.603,
+     "corr": 0.852,
+     "ep": 88222
+    },
+    {
+     "status": "ok",
+     "lag": -0.042,
+     "corr": 0.81,
+     "ep": 92232
+    }
+   ]
+  }
+ },
+ "anomalies": {
+  "nan_inf": {
+   "action": 0,
+   "state": 0
+  },
+  "state_repeat_frac": 0.0,
+  "state_repeat_runlen_hist": {},
+  "state_frozen_while_commanded": {
+   "runs": 0,
+   "frames": 0,
+   "episodes": 0,
+   "min_run_frames": 5
+  },
+  "state_dims_never_move": [
+   "rw"
+  ],
+  "action_dims_never_move": [],
+  "state_spikes": 0,
+  "state_spikes_detail": {
+   "count": 0,
+   "by_dim": {},
+   "examples": {},
+   "quat_flips": 0,
+   "dims_checked": 7
+  },
+  "outside_meta_minmax": {},
+  "episode_stats_mismatch": {
+   "episodes_checked": 24,
+   "episodes_mismatch": 0,
+   "worst_rel": 0.0004
+  },
+  "video": {
+   "observation.images.exterior_image_2_left": {
+    "frames": 5880,
+    "dup_frames": 181,
+    "dup_frac": 0.0308,
+    "dup_while_moving": 3,
+    "moving_rows": 1759,
+    "black_frames": 0
+   },
+   "observation.images.wrist_image_left": {
+    "frames": 5880,
+    "dup_frames": 209,
+    "dup_frac": 0.0355,
+    "dup_while_moving": 1,
+    "moving_rows": 1759,
+    "black_frames": 0
+   }
+  },
+  "flags": [
+   "state dims never move"
+  ]
+ },
+ "timing_s": {
+  "meta": 1.7,
+  "data": 25.9,
+  "video": 51.5,
+  "lag": 0.1,
+  "analyze": 0.2,
+  "total": 79.5
+ },
+ "download": {
+  "bytes": 313912618,
+  "requests": 81
+ },
+ "target": {
+  "group": "top",
+  "rank": 3,
+  "downloads": 334527
+ }
+}

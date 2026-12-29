@@ -1,0 +1,82 @@
+episodes 52 labs 13 success 26
+GT ec n=156 med 57.0 mean 56.9 IQR 56.2~57.5 p10~p90 55.5~58.0 MAE 56.9 medAE 57.0
+GT fr n=156 med 16.0 mean 15.9 IQR 15.2~16.5 p10~p90 14.5~17.0 MAE 15.9 medAE 16.0
+GT rc n=156 med 54.4 mean 1517.3 IQR -2.5~83.3 p10~p90 -161.9~3788.2 MAE 1991.7 medAE 63.7
+GT within-episode p5~p95 (ec) 46.0875 68.0
+step ms n=52 med 70.0 mean 70.6 IQR 70.0~71.0 p10~p90 70.0~72.0 MAE 70.6 medAE 70.0
+latency const {(41.0,)}
+frame age at read n=156 med 23.0 mean 23.1 IQR 23.0~23.0 p10~p90 22.0~24.0 MAE 23.1 medAE 23.0
+frame interval n=156 med 67.0 mean 67.0 IQR 67.0~67.0 p10~p90 67.0~67.0 MAE 67.0 medAE 67.0 repeats 1
+mp4 frames - steps [-2, -1, 0]
+
+== wrist est: determined 47, undetermined 5
+  est ms    n=47 med -1.9 mean -7.9 IQR -16.2~5.9 p10~p90 -27.5~19.6 MAE 17.4 medAE 10.7
+  err vs ec n=47 med -59.9 mean -64.8 IQR -73.4~-51.8 p10~p90 -84.6~-37.9 MAE 64.8 medAE 59.9
+  err vs fr n=47 med -18.9 mean -23.8 IQR -32.4~-10.8 p10~p90 -43.6~3.1 MAE 26.3 medAE 18.9
+  resid ec  n=47 med -18.4 mean -30.4 IQR -28.4~-13.3 p10~p90 -52.4~-8.1 MAE 30.4 medAE 18.4
+  resid fr  n=47 med -4.9 mean -7.9 IQR -10.4~-1.9 p10~p90 -15.6~3.3 MAE 9.3 medAE 5.2
+  corr      n=47 med 0.7 mean 0.7 IQR 0.6~0.8 p10~p90 0.5~0.8 MAE 0.7 medAE 0.7
+  |err_fr|>1frame 0.06 >0.5f 0.26
+
+== wrist est_joints_only: determined 46, undetermined 6
+  est ms    n=46 med -6.3 mean -15.2 IQR -19.2~5.5 p10~p90 -37.8~23.7 MAE 27.2 medAE 13.6
+  err vs ec n=46 med -62.8 mean -72.1 IQR -76.2~-51.9 p10~p90 -94.5~-34.3 MAE 72.1 medAE 62.8
+  err vs fr n=46 med -21.8 mean -31.1 IQR -35.2~-10.9 p10~p90 -53.5~6.7 MAE 35.6 medAE 23.4
+  resid ec  n=46 med -18.5 mean -30.7 IQR -28.8~-13.6 p10~p90 -52.9~-7.9 MAE 30.8 medAE 18.5
+  resid fr  n=46 med -4.9 mean -7.9 IQR -10.5~-1.8 p10~p90 -15.7~3.3 MAE 9.4 medAE 5.3
+  corr      n=46 med 0.7 mean 0.7 IQR 0.6~0.8 p10~p90 0.4~0.9 MAE 0.7 medAE 0.7
+  |err_fr|>1frame 0.09 >0.5f 0.3
+
+== ext1 est: determined 43, undetermined 9
+  est ms    n=43 med 35.3 mean 67.0 IQR 6.9~72.9 p10~p90 -16.1~216.4 MAE 80.7 medAE 41.6
+  err vs ec n=43 med -20.7 mean 10.1 IQR -50.6~15.9 p10~p90 -71.7~158.1 MAE 72.6 medAE 48.5
+  err vs fr n=43 med 20.3 mean 51.1 IQR -9.6~56.9 p10~p90 -30.7~199.1 MAE 73.5 medAE 34.0
+  resid ec  n=43 med -1.5 mean 21.2 IQR -9.3~3.2 p10~p90 -17.5~104.6 MAE 44.6 medAE 7.0
+  resid fr  n=43 med 5.4 mean 45.5 IQR -1.5~14.3 p10~p90 -5.7~183.5 MAE 49.3 medAE 6.9
+  corr      n=43 med 0.7 mean 0.6 IQR 0.5~0.7 p10~p90 0.4~0.8 MAE 0.6 medAE 0.7
+  |err_fr|>1frame 0.28 >0.5f 0.51
+
+== ext1 est_joints_only: determined 45, undetermined 7
+  est ms    n=45 med 41.9 mean 66.1 IQR 6.8~77.5 p10~p90 -9.4~169.6 MAE 78.5 medAE 44.8
+  err vs ec n=45 med -14.6 mean 9.2 IQR -49.6~21.0 p10~p90 -65.0~112.3 MAE 64.8 medAE 42.9
+  err vs fr n=45 med 26.4 mean 50.2 IQR -8.6~62.0 p10~p90 -24.0~153.3 MAE 70.4 medAE 34.0
+  resid ec  n=45 med -1.2 mean 20.6 IQR -8.9~3.4 p10~p90 -17.1~81.1 MAE 43.0 medAE 7.0
+  resid fr  n=43 med 5.4 mean 45.5 IQR -1.5~14.3 p10~p90 -5.7~183.5 MAE 49.3 medAE 6.9
+  corr      n=45 med 0.7 mean 0.7 IQR 0.6~0.8 p10~p90 0.4~0.9 MAE 0.7 medAE 0.7
+  |err_fr|>1frame 0.29 >0.5f 0.51
+
+== ext2 est: determined 41, undetermined 11
+  est ms    n=41 med 30.1 mean 36.2 IQR 2.8~49.6 p10~p90 -32.9~93.2 MAE 50.4 medAE 35.4
+  err vs ec n=41 med -27.4 mean -20.9 IQR -54.2~-5.4 p10~p90 -89.9~34.7 MAE 52.1 medAE 37.4
+  err vs fr n=41 med 13.6 mean 20.1 IQR -13.2~35.6 p10~p90 -48.9~75.7 MAE 44.6 medAE 26.4
+  resid ec  n=41 med -4.9 mean 0.2 IQR -13.0~0.1 p10~p90 -18.7~9.5 MAE 25.8 medAE 9.5
+  resid fr  n=41 med 3.5 mean 18.8 IQR -2.6~11.3 p10~p90 -8.1~39.0 MAE 26.4 medAE 7.4
+  corr      n=41 med 0.6 mean 0.6 IQR 0.5~0.8 p10~p90 0.4~0.8 MAE 0.6 medAE 0.6
+  |err_fr|>1frame 0.17 >0.5f 0.41
+
+== ext2 est_joints_only: determined 44, undetermined 8
+  est ms    n=44 med 27.2 mean 45.9 IQR 1.5~48.2 p10~p90 -29.5~100.5 MAE 59.7 medAE 31.5
+  err vs ec n=44 med -29.8 mean -11.1 IQR -55.4~-8.6 p10~p90 -86.6~43.4 MAE 63.8 medAE 43.6
+  err vs fr n=44 med 11.2 mean 29.9 IQR -14.4~32.4 p10~p90 -45.6~84.4 MAE 54.3 medAE 25.6
+  resid ec  n=43 med -4.4 mean 21.9 IQR -12.4~1.8 p10~p90 -18.5~17.4 MAE 46.2 medAE 9.9
+  resid fr  n=43 med 3.6 mean 39.9 IQR -2.4~11.6 p10~p90 -8.0~112.6 MAE 47.1 medAE 7.5
+  corr      n=44 med 0.7 mean 0.7 IQR 0.6~0.8 p10~p90 0.5~0.9 MAE 0.7 medAE 0.7
+  |err_fr|>1frame 0.23 >0.5f 0.39
+
+== ext est: determined 84, undetermined 20
+  est ms    n=84 med 31.8 mean 52.0 IQR 3.4~63.2 p10~p90 -24.8~143.7 MAE 65.9 medAE 36.6
+  err vs ec n=84 med -26.2 mean -5.0 IQR -52.3~4.5 p10~p90 -82.0~87.1 MAE 62.6 medAE 41.6
+  err vs fr n=84 med 14.8 mean 36.0 IQR -11.3~45.5 p10~p90 -41.0~128.1 MAE 59.4 medAE 31.1
+  resid ec  n=84 med -3.9 mean 11.0 IQR -11.1~1.9 p10~p90 -18.0~12.1 MAE 35.4 medAE 7.5
+  resid fr  n=84 med 4.6 mean 32.5 IQR -2.3~11.5 p10~p90 -7.9~112.5 MAE 38.1 medAE 7.2
+  corr      n=84 med 0.6 mean 0.6 IQR 0.5~0.7 p10~p90 0.4~0.8 MAE 0.6 medAE 0.6
+  |err_fr|>1frame 0.23 >0.5f 0.46
+
+== ext est_joints_only: determined 89, undetermined 15
+  est ms    n=89 med 33.7 mean 56.1 IQR 4.9~64.3 p10~p90 -20.4~156.9 MAE 69.2 medAE 39.4
+  err vs ec n=89 med -24.2 mean -0.8 IQR -51.2~8.1 p10~p90 -77.0~99.8 MAE 64.3 medAE 42.9
+  err vs fr n=89 med 16.8 mean 40.2 IQR -10.2~49.1 p10~p90 -36.0~140.8 MAE 62.5 medAE 28.7
+  resid ec  n=88 med -3.0 mean 21.2 IQR -10.7~2.7 p10~p90 -17.9~51.6 MAE 44.6 medAE 7.9
+  resid fr  n=86 med 4.8 mean 42.7 IQR -2.1~12.6 p10~p90 -7.8~178.7 MAE 48.2 medAE 7.4
+  corr      n=89 med 0.7 mean 0.7 IQR 0.6~0.8 p10~p90 0.5~0.9 MAE 0.7 medAE 0.7
+  |err_fr|>1frame 0.26 >0.5f 0.45

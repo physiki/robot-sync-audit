@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or the results, please cite it as below."
+title: "Timing audit of public LeRobot datasets"
+type: software
+authors:
+  - family-names: "Um"
+    given-names: "Hyungsik"
+    alias: "physiki"
+repository-code: "https://github.com/physiki/robot-sync-audit"
+url: "https://huggingface.co/spaces/physiki/robot-sync-audit"
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-12-29"
+keywords:
+  - robotics
+  - LeRobot
+  - datasets
+  - time synchronization

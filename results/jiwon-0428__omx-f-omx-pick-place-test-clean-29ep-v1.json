@@ -1,0 +1,97 @@
+{
+ "repo_id": "jiwon-0428/omx-f-omx-pick-place-test-clean-29ep-v1",
+ "auditor_version": "0.1.0",
+ "audited_at": "2026-12-29T03:32:15+0900",
+ "status": "failed",
+ "hub": {
+  "downloads": 64,
+  "likes": 0,
+  "gated": false,
+  "license": "apache-2.0",
+  "tags": [
+   "task_categories:robotics",
+   "license:apache-2.0",
+   "size_categories:10K<n<100K",
+   "modality:tabular",
+   "modality:timeseries",
+   "modality:video",
+   "LeRobot",
+   "omx_f",
+   "robotis"
+  ],
+  "n_files": 65,
+  "last_modified": "2026-07-07 12:03:13+00:00"
+ },
+ "meta": {
+  "codebase_version": "v2.1",
+  "robot_type": "omx_f",
+  "fps": 30.0,
+  "total_episodes": 30,
+  "total_frames": 13260,
+  "calibration_files": [],
+  "calibration_in_info": [],
+  "action_key": "action",
+  "state_key": "observation.state",
+  "cameras": {
+   "observation.images.camera1": {
+    "kind": "fixed",
+    "codec": "libx264",
+    "height": 480,
+    "width": 640,
+    "fps": null,
+    "pix_fmt": "yuv420p"
+   }
+  },
+  "n_cameras": 1,
+  "image_features_in_parquet": [],
+  "action_dim": 6,
+  "state_dim": 6,
+  "action_names": [
+   "joint1",
+   "joint2",
+   "joint3",
+   "joint4",
+   "joint5",
+   "gripper_joint_1"
+  ],
+  "state_names": [
+   "joint1",
+   "joint2",
+   "joint3",
+   "joint4",
+   "joint5",
+   "gripper_joint_1"
+  ],
+  "units_in_names": false,
+  "frame_in_names": false,
+  "action_kind": "joint",
+  "state_kind": "joint",
+  "sim_suspect": false,
+  "readme": {
+   "chars": 2741,
+   "template_only": true,
+   "units": false,
+   "frame": false,
+   "calibration": false,
+   "sim": false,
+   "human_video": false
+  },
+  "calibration_declared": false
+ },
+ "error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'",
+ "traceback": "av.error.InvalidDataError: [Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'",
+ "timing_s": {
+  "meta": 1.0,
+  "data": 16.5,
+  "total": 44.5
+ },
+ "download": {
+  "bytes": 298260935,
+  "requests": 55
+ },
+ "target": {
+  "group": "random",
+  "rank": 80324,
+  "downloads": 64
+ }
+}

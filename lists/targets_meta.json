@@ -1,0 +1,13 @@
+{
+ "seed": 20261229,
+ "n_all": 91036,
+ "top_last_rank": 213,
+ "rest_prefiltered": 84363,
+ "random_tried": 118,
+ "n_top": 100,
+ "n_random": 100,
+ "listed_at": "2026-12-29 01:56",
+ "replaced_sim": 5,
+ "top_last_rank_after_replace": 216,
+ "random_tried_after_replace": 121
+}

@@ -1,0 +1,337 @@
+{"id": "HubLabs/HubEgo-100K", "ok": false, "why": "gated", "pre": true, "rank": 1, "downloads": 769893}
+{"id": "IPEC-COMMUNITY/droid_lerobot", "version": "v2.0", "robot_type": "franka", "fps": 15, "cams": 3, "episodes": 92233, "frames": 27044326, "ok": true, "rank": 2, "downloads": 359880}
+{"id": "cadene/droid", "version": "v2.1", "robot_type": "franka", "fps": 15, "cams": 3, "episodes": 92233, "frames": 27044326, "ok": true, "rank": 3, "downloads": 334527}
+{"id": "behavior-1k/2025-challenge-demos", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 4, "downloads": 316194}
+{"id": "LehongWu/language_table_sim-lerobot", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 5, "downloads": 303722}
+{"id": "albertwilcox/mesa-all-train-lerobot", "version": "v3.0", "robot_type": "panda", "fps": 20, "cams": 3, "episodes": 81091, "frames": 11751689, "ok": false, "why": "no state", "rank": 6, "downloads": 302093}
+{"id": "lerobot/FineART", "version": "v3.0", "robot_type": "aloha", "fps": 30, "cams": 4, "episodes": 40543, "frames": 185534500, "ok": true, "rank": 7, "downloads": 293309}
+{"id": "groundedsi/RoboCap-10k", "ok": false, "why": "gated", "pre": true, "rank": 8, "downloads": 244869}
+{"id": "IPEC-COMMUNITY/language_table_lerobot", "version": "v2.0", "robot_type": "xarm", "fps": 10, "cams": 1, "episodes": 442226, "frames": 7045476, "ok": true, "rank": 9, "downloads": 193250}
+{"id": "IPEC-COMMUNITY/bridge_orig_lerobot", "version": "v2.0", "robot_type": "widowx", "fps": 5, "cams": 4, "episodes": 53192, "frames": 1893026, "ok": true, "rank": 10, "downloads": 180221}
+{"id": "IPEC-COMMUNITY/fractal20220817_data_lerobot", "version": "v2.0", "robot_type": "google_robot", "fps": 3, "cams": 1, "episodes": 87212, "frames": 3786400, "ok": true, "rank": 11, "downloads": 142209}
+{"id": "cadene/droid_1.0.1", "version": "v2.1", "robot_type": "Franka", "fps": 15, "cams": 3, "episodes": 95600, "frames": 27612581, "ok": true, "rank": 12, "downloads": 142015}
+{"id": "LingYu-Robotics/lingyu-realworld-robotics-dataset", "ok": false, "why": "human video (name/tags)", "pre": true, "rank": 13, "downloads": 134874}
+{"id": "adityx23/Pi-Atlas-Full", "version": "v2.1", "robot_type": "yor", "fps": 30, "cams": 4, "episodes": 3365, "frames": 1906009, "ok": true, "rank": 14, "downloads": 106424}
+{"id": "yaak-ai/L2D", "version": "v3.0", "robot_type": "KIA Niro EV 2023", "fps": 10, "cams": 7, "episodes": 100000, "frames": 26466954, "ok": false, "why": "no action", "rank": 15, "downloads": 104452}
+{"id": "EgoSteer/EgoSteer-RealWorld", "ok": false, "why": "human video (name/tags)", "pre": true, "rank": 16, "downloads": 100939}
+{"id": "TacVerse/TacVerse", "ok": false, "why": "gated", "pre": true, "rank": 17, "downloads": 92946}
+{"id": "lerobot/droid_1.0.1", "version": "v3.0", "robot_type": "Franka", "fps": 15, "cams": 3, "episodes": 95658, "frames": 27630375, "ok": true, "rank": 18, "downloads": 80873}
+{"id": "IPEC-COMMUNITY/kuka_lerobot", "version": "v2.0", "robot_type": "kuka_iiwa", "fps": 10, "cams": 1, "episodes": 209880, "frames": 2455879, "ok": true, "rank": 19, "downloads": 75962}
+{"id": "jesbu1/bridge_v2_lerobot", "version": "v2.0", "robot_type": "widowx", "fps": 5, "cams": 4, "episodes": 53192, "frames": 1999410, "ok": true, "rank": 20, "downloads": 69508}
+{"id": "periphanes/droid_filter_lerobot", "version": "v2.1", "robot_type": "Franka", "fps": 15, "cams": 3, "episodes": 91070, "frames": 24442634, "ok": true, "rank": 21, "downloads": 66738}
+{"id": "allenai/MolmoAct2-BimanualYAM-Dataset", "version": "v3.0", "robot_type": "bi_yam_follower", "fps": 30, "cams": 3, "episodes": 32246, "frames": 76046658, "ok": true, "rank": 22, "downloads": 56905}
+{"id": "BitRobot/HIW-500-LeRobot", "version": "v3.0", "robot_type": "unitree_g1", "fps": 30, "cams": 3, "episodes": 23743, "frames": 40839947, "ok": true, "rank": 23, "downloads": 55264}
+{"id": "lerobot/abc_130k_v3_train", "version": "v3.0", "robot_type": "yam_bimanual", "fps": 30, "cams": 3, "episodes": 129225, "frames": 382468339, "ok": true, "rank": 24, "downloads": 45502}
+{"id": "EgoSteer/EgoSteer-Egocentric", "ok": false, "why": "human video (name/tags)", "pre": true, "rank": 25, "downloads": 43604}
+{"id": "adityx23/icl-dataset", "version": "v2.1", "robot_type": "yor", "fps": 30, "cams": 3, "episodes": 3149, "frames": 2385871, "ok": false, "why": "no action", "rank": 26, "downloads": 42460}
+{"id": "physical-intelligence/libero", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 27, "downloads": 41133}
+{"id": "cadene/agibot_alpha_v30", "version": "v3.0", "robot_type": "AgiBot_A2D", "fps": 30, "cams": 8, "episodes": 6, "frames": 7856, "ok": true, "rank": 28, "downloads": 35760}
+{"id": "lerobot/community_dataset_v3", "ok": false, "why": "no meta/info.json", "rank": 29, "downloads": 35404}
+{"id": "Dario-Shit4/behavior-1k_2025-challenge-demos", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 30, "downloads": 34485}
+{"id": "Crobotia/iUMI", "ok": false, "why": "human video (name/tags)", "pre": true, "rank": 31, "downloads": 34189}
+{"id": "lerobot/pusht", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 32, "downloads": 33575}
+{"id": "SpaceVision-AI/ARCADE-Checkout-FFW-SH5", "ok": false, "why": "gated", "pre": true, "rank": 33, "downloads": 32772}
+{"id": "lerobot/libero", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 34, "downloads": 32638}
+{"id": "qure-science/open-surgery-suturing-egocentric-multi-view-human-demonstrations-lerobot", "ok": false, "why": "gated", "pre": true, "rank": 35, "downloads": 29050}
+{"id": "balatubs123/kumagong", "ok": false, "why": "no meta/info.json", "rank": 36, "downloads": 28656}
+{"id": "RoboColosseum/RoboColosseum-25K", "ok": false, "why": "no meta/info.json", "rank": 37, "downloads": 27911}
+{"id": "zekaiwang/trex_dataset", "version": "v3.0", "robot_type": "dexmate_vega1_and_sharpa_wave", "fps": 30, "cams": 23, "episodes": 5464, "frames": 5473459, "ok": true, "rank": 38, "downloads": 27123}
+{"id": "yuanxuewei/lerobot_robocasa", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 39, "downloads": 26030}
+{"id": "lerobot/svla_so101_pickplace", "version": "v3.0", "robot_type": "so100_follower", "fps": 30, "cams": 2, "episodes": 50, "frames": 11939, "ok": true, "rank": 40, "downloads": 25604}
+{"id": "IPEC-COMMUNITY/bc_z_lerobot", "version": "v2.0", "robot_type": "google_robot", "fps": 10, "cams": 1, "episodes": 39350, "frames": 5471693, "ok": true, "rank": 41, "downloads": 23409}
+{"id": "StyTJU/so101_pickbattery", "ok": false, "why": "gated", "pre": true, "rank": 42, "downloads": 22872}
+{"id": "lerobot/LIBERO_10-Cosmos3", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 43, "downloads": 22650}
+{"id": "lerobot/LIBERO-Cosmos3", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 44, "downloads": 22579}
+{"id": "JongwonP/so101_test2", "version": "v2.1", "robot_type": "so101", "fps": 25, "cams": 1, "episodes": 54, "frames": 40332, "ok": true, "rank": 45, "downloads": 22568}
+{"id": "lerobot/aloha_sim_transfer_cube_human", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 46, "downloads": 22544}
+{"id": "IPEC-COMMUNITY/fmb_dataset_lerobot", "version": "v2.1", "robot_type": "franka", "fps": 10, "cams": 4, "episodes": 8612, "frames": 1137459, "ok": true, "rank": 47, "downloads": 21321}
+{"id": "groundedsi/RoboWrist-1k", "ok": false, "why": "gated", "pre": true, "rank": 48, "downloads": 21143}
+{"id": "mliu48/telearms-yam-cube-v5-realistic", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 49, "downloads": 20894}
+{"id": "ZZJAsher/wuji_ego_mint", "ok": false, "why": "human video (name/tags)", "pre": true, "rank": 50, "downloads": 20859}
+{"id": "RoboCOIN/Cobot_Magic_make_hamburger", "ok": false, "why": "gated", "pre": true, "rank": 51, "downloads": 20476}
+{"id": "SpaceVision-AI/ARCADE-Checkout-G1", "ok": false, "why": "gated", "pre": true, "rank": 52, "downloads": 20439}
+{"id": "lerobot/so101_sim_blue_cube", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 53, "downloads": 20252}
+{"id": "k1000dai/behavior1k-only-rgb", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 54, "downloads": 20174}
+{"id": "lerobot/aloha_sim_insertion_human", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 55, "downloads": 18118}
+{"id": "lerobot/stanford_robocook", "version": "v3.0", "robot_type": "unknown", "fps": 5, "cams": 4, "episodes": 2460, "frames": 112980, "ok": true, "rank": 56, "downloads": 17893}
+{"id": "sii-rhos-ai/vifailback-dataset-lerobot", "version": "v2.1", "robot_type": "aloha", "fps": 25, "cams": 3, "episodes": 5202, "frames": 1297146, "ok": true, "rank": 57, "downloads": 17136}
+{"id": "revanth-senthil/single_block_stack_yam_r1lite", "ok": false, "why": "gated", "pre": true, "rank": 58, "downloads": 16786}
+{"id": "IPEC-COMMUNITY/furniture_bench_dataset_lerobot", "version": "v2.0", "robot_type": "franka", "fps": 10, "cams": 2, "episodes": 5100, "frames": 3948057, "ok": true, "rank": 59, "downloads": 16665}
+{"id": "HuggingFaceVLA/libero", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 60, "downloads": 14932}
+{"id": "campa-rabb/so100_50ep", "version": "v2.1", "robot_type": "so100", "fps": 30, "cams": 2, "episodes": 35, "frames": 62512, "ok": true, "rank": 61, "downloads": 14853}
+{"id": "ember-lab-berkeley/robocasa365-pretrain-mg", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 62, "downloads": 14739}
+{"id": "lerobot/high_quality_folding", "version": "v3.0", "robot_type": "openarms_follower", "fps": 30, "cams": 3, "episodes": 1200, "frames": 3254196, "ok": true, "rank": 63, "downloads": 14418}
+{"id": "masato-ka/so100_cutlery_handling", "version": "v2.1", "robot_type": "so100", "fps": 30, "cams": 1, "episodes": 54, "frames": 32254, "ok": true, "rank": 64, "downloads": 14059}
+{"id": "configinc/HABIT", "ok": false, "why": "no meta/info.json", "rank": 65, "downloads": 13509}
+{"id": "lerobot/abc_130k_v3_smoke", "version": "v3.0", "robot_type": "yam_bimanual", "fps": 30, "cams": 3, "episodes": 85, "frames": 313094, "ok": true, "rank": 66, "downloads": 13400}
+{"id": "yingliu-data/so101_Da_Pinchi_draw", "version": "v2.1", "robot_type": "so101", "fps": 30, "cams": 2, "episodes": 16, "frames": 12350, "ok": true, "rank": 67, "downloads": 13396}
+{"id": "origin-data-lab/produce-packing-egocentric-stereo-imu-lerobot", "ok": false, "why": "gated", "pre": true, "rank": 68, "downloads": 13157}
+{"id": "EngineAI-Embodied/Awaken-Human-800h", "ok": false, "why": "gated", "pre": true, "rank": 69, "downloads": 13103}
+{"id": "Qu3tzal/bridgev2", "version": "v2.1", "robot_type": "WidowX", "fps": 5, "cams": 4, "episodes": 53192, "frames": 1999410, "ok": true, "rank": 70, "downloads": 12890}
+{"id": "lance-format/agibotworld-beta-rgb-lance", "version": "v3.0", "robot_type": "a2d", "fps": 30, "cams": 8, "episodes": 160454, "frames": 286556463, "ok": true, "rank": 71, "downloads": 12618}
+{"id": "allenai/toyblocks-v2-1M-data", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 72, "downloads": 12505}
+{"id": "sitthaveet/duolingo_to_nest_20261101_154145", "ok": false, "why": "gated", "pre": true, "rank": 73, "downloads": 11992}
+{"id": "RoboCOIN/AI2_Alphabot_2_arrange_teaset", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 399, "frames": 318301, "ok": true, "rank": 74, "downloads": 11964}
+{"id": "RoboCOIN/Cobot_Magic_desktop_organization", "ok": false, "why": "gated", "pre": true, "rank": 75, "downloads": 11717}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_place_towel_flat", "version": "v2.1", "robot_type": "aloha", "fps": 30, "cams": 3, "episodes": 962, "frames": 1023212, "ok": true, "rank": 76, "downloads": 11713}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_heat_burger", "version": "v2.1", "robot_type": "aloha", "fps": 30, "cams": 3, "episodes": 819, "frames": 2478469, "ok": true, "rank": 77, "downloads": 11698}
+{"id": "mliu48/telearms-yam-cube-v4", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 78, "downloads": 11665}
+{"id": "LeCAR-Lab/Wanda", "ok": false, "why": "no meta/info.json", "rank": 79, "downloads": 11422}
+{"id": "brandonyang/umi-live-dataset", "version": "v3.0", "robot_type": null, "fps": 30, "cams": 2, "episodes": 3255, "frames": 4288182, "ok": true, "rank": 80, "downloads": 11158}
+{"id": "lerobot/metaworld_mt50", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 81, "downloads": 10950}
+{"id": "arete-robotics/egocentric-10k-robot-so101", "ok": false, "why": "gated", "pre": true, "rank": 82, "downloads": 10681}
+{"id": "saaduddinM/rbo_oxe_base_droid_lerobot", "version": "v2.0", "robot_type": "franka", "fps": 15, "cams": 1, "episodes": 39530, "frames": 11543142, "ok": true, "rank": 83, "downloads": 10634}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_storage_towel", "version": "v2.1", "robot_type": "aloha", "fps": 30, "cams": 3, "episodes": 1176, "frames": 512832, "ok": true, "rank": 84, "downloads": 10484}
+{"id": "arete-robotics/egocentric-10k-robot-ur5e", "ok": false, "why": "gated", "pre": true, "rank": 85, "downloads": 10420}
+{"id": "mliu48/telearms-yam-cube-v4-dr", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 86, "downloads": 10324}
+{"id": "RoboCOIN/Cobot_Magic_pour_drink", "ok": false, "why": "gated", "pre": true, "rank": 87, "downloads": 10319}
+{"id": "RoboCOIN/RMC-AIDA-L_desktop_organization", "ok": false, "why": "gated", "pre": true, "rank": 88, "downloads": 10229}
+{"id": "saaduddinM/rbo_oxe_base_language_table_lerobot", "version": "v2.0", "robot_type": "xarm", "fps": 10, "cams": 1, "episodes": 222845, "frames": 3637100, "ok": true, "rank": 89, "downloads": 10217}
+{"id": "IPEC-COMMUNITY/libero_90_no_noops_lerobot", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 90, "downloads": 9991}
+{"id": "lerobot/pusht_image", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 91, "downloads": 9966}
+{"id": "RoboCOIN/Cobot_Magic_pull_zipper", "ok": false, "why": "gated", "pre": true, "rank": 92, "downloads": 9869}
+{"id": "lerobot/aloha_sim_transfer_cube_scripted", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 93, "downloads": 9844}
+{"id": "RoboCOIN/Unitree_G1edu_u3_place_bread", "version": "v2.1", "robot_type": "Unitree_G1edu-u3", "fps": 30, "cams": 3, "episodes": 1464, "frames": 500679, "ok": true, "rank": 94, "downloads": 9727}
+{"id": "brandonyang/artem-pour-water", "version": "v3.0", "robot_type": null, "fps": 30, "cams": 2, "episodes": 1445, "frames": 1975882, "ok": true, "rank": 95, "downloads": 9665}
+{"id": "declare-lab/RoboQuest", "ok": false, "why": "no meta/info.json", "rank": 96, "downloads": 9572}
+{"id": "allenai/MolmoAct2-DROID-Dataset", "version": "v3.0", "robot_type": "Franka", "fps": 15, "cams": 3, "episodes": 74604, "frames": 17758044, "ok": true, "rank": 97, "downloads": 9571}
+{"id": "IPEC-COMMUNITY/taco_play_lerobot", "version": "v2.1", "robot_type": "franka", "fps": 15, "cams": 2, "episodes": 3242, "frames": 213972, "ok": true, "rank": 98, "downloads": 9523}
+{"id": "lerobot/xarm_lift_medium", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 99, "downloads": 9380}
+{"id": "BitRobot/berkeley-frodobots-lerobot-7k", "version": "v3.0", "robot_type": "frodobot", "fps": 10, "cams": 2, "episodes": 185761, "frames": 163360777, "ok": true, "rank": 100, "downloads": 9348}
+{"id": "csjihwanh/demogen-rgbd-fr3-cube-stacking", "version": "v3.0", "robot_type": "fr3", "fps": 10, "cams": 3, "episodes": 10000, "frames": 4277935, "ok": false, "why": "no action", "rank": 101, "downloads": 9284}
+{"id": "meituan/LIBERO-X", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 102, "downloads": 9266}
+{"id": "Jay-Ye/EgoVerse-Mecka-LeRobot-V3.0", "ok": false, "why": "gated", "pre": true, "rank": 103, "downloads": 9200}
+{"id": "lerobot/aloha_sim_insertion_scripted", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 104, "downloads": 8814}
+{"id": "RoboCOIN/AgiBot-g1_picks_up_parts_b", "ok": false, "why": "gated", "pre": true, "rank": 105, "downloads": 8585}
+{"id": "RoboCOIN/Cobot_Magic_pour_water_a", "ok": false, "why": "gated", "pre": true, "rank": 106, "downloads": 8517}
+{"id": "lerobot/aloha_static_coffee", "version": "v3.0", "robot_type": "aloha", "fps": 50, "cams": 4, "episodes": 50, "frames": 55000, "ok": true, "rank": 107, "downloads": 8496}
+{"id": "ShuaKang/my_roboTwin2.0_training", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 108, "downloads": 8350}
+{"id": "lerobot/aloha_mobile_cabinet", "version": "v3.0", "robot_type": "aloha", "fps": 50, "cams": 3, "episodes": 85, "frames": 127500, "ok": true, "rank": 109, "downloads": 8343}
+{"id": "RoboCOIN/RMC-AIDA-L_fold_shirt", "ok": false, "why": "gated", "pre": true, "rank": 110, "downloads": 8265}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_move_object", "version": "v2.1", "robot_type": "Agilex_Cobot_Magic", "fps": 30, "cams": 3, "episodes": 1163, "frames": 478405, "ok": true, "rank": 111, "downloads": 8230}
+{"id": "brandonyang/robot-umi-lidar3d-e2e", "version": "v3.0", "robot_type": null, "fps": 30, "cams": 1, "episodes": 102, "frames": 88992, "ok": true, "rank": 112, "downloads": 8067}
+{"id": "RoboCOIN/Cobot_Magic_food_packaging", "ok": false, "why": "gated", "pre": true, "rank": 113, "downloads": 8065}
+{"id": "simscale-agentic/simscale-datasets", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 114, "downloads": 8027}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_pour_tea", "ok": false, "why": "gated", "pre": true, "rank": 115, "downloads": 7973}
+{"id": "RoboCOIN/AI2_Alphabot_2_insert_hose_into_hole", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 976, "frames": 667972, "ok": true, "rank": 116, "downloads": 7907}
+{"id": "lerobot/aloha_sim_insertion_human_image", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 117, "downloads": 7871}
+{"id": "Biscue5/egoscaler-v2", "ok": false, "why": "human video (name/tags)", "pre": true, "rank": 118, "downloads": 7759}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_make_sandwiche", "version": "v2.1", "robot_type": "aloha", "fps": 30, "cams": 3, "episodes": 515, "frames": 813553, "ok": true, "rank": 119, "downloads": 7535}
+{"id": "lerobot/svla_so100_pickplace", "version": "v3.0", "robot_type": "so100", "fps": 30, "cams": 2, "episodes": 50, "frames": 19631, "ok": true, "rank": 120, "downloads": 7511}
+{"id": "USC-PSI-Lab/SIMPLE-decoupled-wbc-Teleop", "version": "v2.1", "robot_type": "g1", "fps": 50, "cams": 1, "episodes": 1128, "frames": 465228, "ok": false, "why": "no state", "rank": 121, "downloads": 7494}
+{"id": "lerobot/droid_100", "version": "v3.0", "robot_type": "unknown", "fps": 15, "cams": 3, "episodes": 100, "frames": 32212, "ok": true, "rank": 122, "downloads": 7461}
+{"id": "nurtayev-d/seasondish-shake-ag-1000ep", "version": "v3.0", "robot_type": "ds_fetch", "fps": 10, "cams": 3, "episodes": 1000, "frames": 573881, "ok": true, "rank": 123, "downloads": 7362}
+{"id": "RoboCOIN/AI2_Alphabot_2_sort_garbage_bag_and_box", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 915, "frames": 612124, "ok": true, "rank": 124, "downloads": 7271}
+{"id": "RoboCOIN/Galbot_g1_steamer_storage_baozi_d", "ok": false, "why": "gated", "pre": true, "rank": 125, "downloads": 7246}
+{"id": "RoboCOIN/RMC-AIDA-L_pull_open_bag", "ok": false, "why": "gated", "pre": true, "rank": 126, "downloads": 7243}
+{"id": "GT-111/agibotworld_alpha_v3_eef", "version": "v3.0", "robot_type": "a2d", "fps": 30, "cams": 3, "episodes": 33609, "frames": 56858070, "ok": true, "rank": 127, "downloads": 7133}
+{"id": "ember-lab-berkeley/robocasa365-pretrain-composite", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 128, "downloads": 7061}
+{"id": "RoboCOIN/Galbot_G1_load_floor_trash_3", "version": "v2.1", "robot_type": null, "fps": 30, "cams": 4, "episodes": 588, "frames": 896673, "ok": true, "rank": 129, "downloads": 7052}
+{"id": "dunnolab/so-combined-eng", "version": "v2.1", "robot_type": "so100", "fps": 30, "cams": 3, "episodes": 22709, "frames": 9443507, "ok": true, "rank": 130, "downloads": 7046}
+{"id": "jnogga/droid_success", "version": "v3.0", "robot_type": "franka_emika_panda_robotiq_2F-85", "fps": 15, "cams": 3, "episodes": 53282, "frames": 14153535, "ok": false, "why": "no state", "rank": 131, "downloads": 6994}
+{"id": "IPEC-COMMUNITY/utaustin_mutex_lerobot", "version": "v2.1", "robot_type": "franka", "fps": 20, "cams": 2, "episodes": 1500, "frames": 361883, "ok": true, "rank": 132, "downloads": 6970}
+{"id": "IPEC-COMMUNITY/roboturk_lerobot", "version": "v2.1", "robot_type": "sawyer", "fps": 10, "cams": 1, "episodes": 1796, "frames": 168423, "ok": true, "rank": 133, "downloads": 6893}
+{"id": "RoboCOIN/Galbot_G1_use_dryer", "version": "v2.1", "robot_type": "Galbot_G1", "fps": 30, "cams": 3, "episodes": 952, "frames": 450316, "ok": true, "rank": 134, "downloads": 6858}
+{"id": "RoboCOIN/AI2_Alphabot_2_test_data_cable", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 928, "frames": 326536, "ok": true, "rank": 135, "downloads": 6837}
+{"id": "RoboCOIN/AI2_Alphabot_2_stamp_document", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 987, "frames": 369702, "ok": true, "rank": 136, "downloads": 6830}
+{"id": "sovrano-ai/printing-v1", "ok": false, "why": "gated", "pre": true, "rank": 137, "downloads": 6804}
+{"id": "RoboCOIN/Galbot_g1_steamer_storage_baozi_h", "ok": false, "why": "gated", "pre": true, "rank": 138, "downloads": 6802}
+{"id": "RoboCOIN/AI2_Alphabot_2_pick_stirring_rod", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 637, "frames": 349882, "ok": true, "rank": 139, "downloads": 6706}
+{"id": "RoboCOIN/Cobot_Magic_clean_blackboard", "ok": false, "why": "gated", "pre": true, "rank": 140, "downloads": 6657}
+{"id": "RoboCOIN/AgiBot-g1_left_capture_part", "ok": false, "why": "gated", "pre": true, "rank": 141, "downloads": 6612}
+{"id": "RoboCOIN/Galbot_g1_fold_clothe_e", "ok": false, "why": "gated", "pre": true, "rank": 142, "downloads": 6599}
+{"id": "RoboCOIN/AgiBot-g1_picks_up_battery_a", "ok": false, "why": "gated", "pre": true, "rank": 143, "downloads": 6586}
+{"id": "se3labs/real-robodojo-teleop-500", "version": "v3.0", "robot_type": "yam_bimanual", "fps": 30, "cams": 9, "episodes": 500, "frames": 677777, "ok": true, "rank": 144, "downloads": 6534}
+{"id": "RoboCOIN/AgiBot-g1_storage_item_e", "ok": false, "why": "gated", "pre": true, "rank": 145, "downloads": 6517}
+{"id": "zhiyundeng/AirLock-WACV2026", "version": "v3.0", "robot_type": "dji_air2s", "fps": 30, "cams": 3, "episodes": 7, "frames": 95002, "ok": false, "why": "no action", "rank": 146, "downloads": 6507}
+{"id": "RoboCOIN/Galbot_G1_bag_table_trash_1", "version": "v2.1", "robot_type": null, "fps": 30, "cams": 4, "episodes": 437, "frames": 742698, "ok": true, "rank": 147, "downloads": 6394}
+{"id": "RoboCOIN/Galbot_G1_fold_clothes", "version": "v2.1", "robot_type": "Galbot_G1", "fps": 30, "cams": 3, "episodes": 593, "frames": 520473, "ok": true, "rank": 148, "downloads": 6333}
+{"id": "SpaceVision-AI/ARCADE-Checkout-UR10e", "ok": false, "why": "gated", "pre": true, "rank": 149, "downloads": 6329}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_stack_baskets", "ok": false, "why": "gated", "pre": true, "rank": 150, "downloads": 6223}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_pick_duck_0", "version": "v2.1", "robot_type": null, "fps": 30, "cams": 3, "episodes": 236, "frames": 339053, "ok": true, "rank": 151, "downloads": 6217}
+{"id": "RoboCOIN/Unitree_G1edu_u3_place_bread_1", "version": "v2.1", "robot_type": "Unitree_G1edu-u3", "fps": 30, "cams": 3, "episodes": 1042, "frames": 334156, "ok": true, "rank": 152, "downloads": 6212}
+{"id": "RoboCOIN/Tianqin_A2_box_storage_part", "ok": false, "why": "gated", "pre": true, "rank": 153, "downloads": 6162}
+{"id": "RoboCOIN/Airbot_MMK2_organize_plate", "version": "v2.1", "robot_type": "Airbot_MMK2", "fps": 30, "cams": 4, "episodes": 595, "frames": 338107, "ok": true, "rank": 154, "downloads": 6155}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_sweep_coffee_beans", "version": "v2.1", "robot_type": "aloha", "fps": 30, "cams": 3, "episodes": 359, "frames": 331666, "ok": true, "rank": 155, "downloads": 6147}
+{"id": "mliu48/telearms-offline-rl-100task-image", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 156, "downloads": 6035}
+{"id": "lerobot/svla_so100_stacking", "version": "v3.0", "robot_type": "so100", "fps": 30, "cams": 2, "episodes": 56, "frames": 22956, "ok": true, "rank": 157, "downloads": 6021}
+{"id": "RoboCOIN/Cobot_Magic_twist_bottle_cap", "ok": false, "why": "gated", "pre": true, "rank": 158, "downloads": 5966}
+{"id": "QiweiLi/CrossWAM-RoboTwin2.0", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 159, "downloads": 5955}
+{"id": "IPEC-COMMUNITY/dobbe_lerobot", "version": "v2.0", "robot_type": "hello_stretch", "fps": 3.75, "cams": 1, "episodes": 5208, "frames": 1139911, "ok": true, "rank": 160, "downloads": 5953}
+{"id": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping", "version": "v2.1", "robot_type": "Leju_Kuavo_4", "fps": 30, "cams": 3, "episodes": 598, "frames": 424613, "ok": true, "rank": 161, "downloads": 5948}
+{"id": "RoboCOIN/AI2_Alphabot_2_stack_cups", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 403, "frames": 324466, "ok": true, "rank": 162, "downloads": 5918}
+{"id": "RoboCOIN/AI2_Alphabot_2_organize_cosmetics", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 407, "frames": 330781, "ok": true, "rank": 163, "downloads": 5861}
+{"id": "RoboCOIN/RMC-AIDA-L_fold_shorts", "ok": false, "why": "gated", "pre": true, "rank": 164, "downloads": 5835}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_fold_clothes", "ok": false, "why": "gated", "pre": true, "rank": 165, "downloads": 5793}
+{"id": "unitreerobotics/G1_Dex3_ToastedBread_Dataset", "version": "v3.0", "robot_type": "Unitree_G1", "fps": 30.0, "cams": 4, "episodes": 418, "frames": 352022, "ok": true, "rank": 166, "downloads": 5791}
+{"id": "elonelonelon/2025-challenge-demos", "version": "v2.1", "robot_type": "R1Pro", "fps": 30, "cams": 6, "episodes": 10000, "frames": 119094660, "ok": true, "rank": 167, "downloads": 5784}
+{"id": "RoboCOIN/RMC-AIDA-L_glasses_storage", "ok": false, "why": "gated", "pre": true, "rank": 168, "downloads": 5780}
+{"id": "lerobot/aloha_sim_insertion_scripted_image", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 169, "downloads": 5740}
+{"id": "RoboCOIN/AgiBot-g1_pick_up_battery", "ok": false, "why": "gated", "pre": true, "rank": 170, "downloads": 5718}
+{"id": "RoboCOIN/AI2_Alphabot_2_package_fruit", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 988, "frames": 384538, "ok": true, "rank": 171, "downloads": 5689}
+{"id": "robot-lev/reassemble", "version": "v3.0", "robot_type": "franka", "fps": 30, "cams": 4, "episodes": 149, "frames": 1433406, "ok": true, "rank": 172, "downloads": 5667}
+{"id": "RoboCOIN/AI2_Alphabot_2_clink_glasses", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 393, "frames": 337932, "ok": true, "rank": 173, "downloads": 5655}
+{"id": "Damin3927/SWEEP-Bench", "version": "v2.1", "robot_type": "panda", "fps": 20, "cams": 0, "episodes": 16000, "frames": 1259153, "ok": false, "why": "no state", "rank": 174, "downloads": 5654}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_classify_objects_eight", "version": "v2.1", "robot_type": "Agilex_Cobot_Magic", "fps": 30, "cams": 3, "episodes": 197, "frames": 337837, "ok": true, "rank": 175, "downloads": 5624}
+{"id": "unitreerobotics/G1_Dex1_Assemble_Stool", "version": "v3.0", "robot_type": "Unitree_G1_Dex1", "fps": 30, "cams": 4, "episodes": 1000, "frames": 2837242, "ok": true, "rank": 176, "downloads": 5605}
+{"id": "unitreerobotics/G1_Dex1_Hang_Pants", "version": "v3.0", "robot_type": "unitree_g1", "fps": 30, "cams": 8, "episodes": 1400, "frames": 1437683, "ok": false, "why": "no action", "rank": 177, "downloads": 5602}
+{"id": "RoboCOIN/AI2_Alphabot_2_place_pen", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 527, "frames": 666384, "ok": true, "rank": 178, "downloads": 5562}
+{"id": "jnogga/droid_failure", "version": "v3.0", "robot_type": "franka_emika_panda_robotiq_2F-85", "fps": 15, "cams": 3, "episodes": 13747, "frames": 3476037, "ok": false, "why": "no state", "rank": 179, "downloads": 5561}
+{"id": "RoboCOIN/Cobot_Magic_steamer_storage_dumpling", "ok": false, "why": "gated", "pre": true, "rank": 180, "downloads": 5552}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_basket_storage_peach", "ok": false, "why": "gated", "pre": true, "rank": 181, "downloads": 5534}
+{"id": "arete-robotics/egocentric-10k-actions", "ok": false, "why": "gated", "pre": true, "rank": 182, "downloads": 5530}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_fold_towel_brown", "version": "v2.1", "robot_type": "aloha", "fps": 30, "cams": 3, "episodes": 387, "frames": 283464, "ok": true, "rank": 183, "downloads": 5520}
+{"id": "RoboCOIN/Galbot_G1_line_trash_can", "version": "v2.1", "robot_type": null, "fps": 30, "cams": 4, "episodes": 422, "frames": 490157, "ok": true, "rank": 184, "downloads": 5510}
+{"id": "RoboCOIN/Cobot_Magic_pot_storage_steamer", "ok": false, "why": "gated", "pre": true, "rank": 185, "downloads": 5496}
+{"id": "Embodal/egocentric-sample", "ok": false, "why": "gated", "pre": true, "rank": 186, "downloads": 5469}
+{"id": "RoboCOIN/AI2_Alphabot_2_store_toys_5", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 852, "frames": 471302, "ok": true, "rank": 187, "downloads": 5431}
+{"id": "RoboCOIN/Cobot_Magic_classification_of_tableware", "ok": false, "why": "gated", "pre": true, "rank": 188, "downloads": 5424}
+{"id": "RoboCOIN/RMC-AIDA-L_basket_storage_peach", "ok": false, "why": "gated", "pre": true, "rank": 189, "downloads": 5413}
+{"id": "RoboCOIN/Unitree_G1edu_u3_pour_drink", "version": "v2.1", "robot_type": "Unitree_G1edu-u3", "fps": 30, "cams": 1, "episodes": 1298, "frames": 967967, "ok": true, "rank": 190, "downloads": 5384}
+{"id": "RoboCOIN/AI2_Alphabot_2_insert_water_pipe", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 983, "frames": 671854, "ok": true, "rank": 191, "downloads": 5353}
+{"id": "RoboCOIN/AgiBot-g1_box_storage_cardboard_box_c", "ok": false, "why": "gated", "pre": true, "rank": 192, "downloads": 5312}
+{"id": "RoboCOIN/AI2_Alphabot_2_unplug_data_cable", "ok": false, "why": "gated", "pre": true, "rank": 193, "downloads": 5306}
+{"id": "RoboCOIN/AI2_Alphabot_2_insert_straw", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 499, "frames": 404056, "ok": true, "rank": 194, "downloads": 5287}
+{"id": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_15", "version": "v2.1", "robot_type": "Leju_Kuavo_4", "fps": 30, "cams": 3, "episodes": 605, "frames": 436674, "ok": true, "rank": 195, "downloads": 5284}
+{"id": "RoboCOIN/Leju_Kuavo_4_moving_parts_1", "version": "v2.1", "robot_type": "Leju_Kuavo_4", "fps": 30, "cams": 3, "episodes": 459, "frames": 693195, "ok": true, "rank": 196, "downloads": 5274}
+{"id": "lerobot/aloha_sim_transfer_cube_human_image", "ok": false, "why": "sim (name/tags)", "pre": true, "rank": 197, "downloads": 5270}
+{"id": "lerobot/aloha_static_cups_open", "version": "v3.0", "robot_type": "aloha", "fps": 50, "cams": 4, "episodes": 50, "frames": 20000, "ok": true, "rank": 198, "downloads": 5240}
+{"id": "RoboCOIN/Galbot_G1_fold_clothes_1", "version": "v2.1", "robot_type": "Galbot_G1", "fps": 30, "cams": 3, "episodes": 581, "frames": 536843, "ok": true, "rank": 199, "downloads": 5229}
+{"id": "RoboCOIN/Leju_Kuavo_4_moving_parts_3", "version": "v2.1", "robot_type": "Leju_Kuavo_4", "fps": 30, "cams": 3, "episodes": 459, "frames": 709461, "ok": true, "rank": 200, "downloads": 5215}
+{"id": "RoboCOIN/AI2_Alphabot_2_heat_test_tube", "version": "v2.1", "robot_type": "AI2_Alphabot_2", "fps": 30, "cams": 4, "episodes": 404, "frames": 371481, "ok": true, "rank": 201, "downloads": 5183}
+{"id": "OpenGraphLabs-Research/manus-egocentric-sample", "ok": false, "why": "human video (name/tags)", "pre": true, "rank": 202, "downloads": 5162}
+{"id": "lerobot/berkeley_autolab_ur5", "version": "v3.0", "robot_type": "unknown", "fps": 5, "cams": 3, "episodes": 1000, "frames": 97939, "ok": true, "rank": 203, "downloads": 5158}
+{"id": "RoboCOIN/RMC-AIDA-L_pour_tea", "ok": false, "why": "gated", "pre": true, "rank": 204, "downloads": 5145}
+{"id": "RoboCOIN/Cobot_Magic_the_box_stores_table_tennis_balls", "ok": false, "why": "gated", "pre": true, "rank": 205, "downloads": 5144}
+{"id": "brandonyang/dual-lidar-umi-relative", "version": "v3.0", "robot_type": null, "fps": 30, "cams": 2, "episodes": 183, "frames": 168314, "ok": true, "rank": 206, "downloads": 5136}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_scoop_coffee_beans", "ok": false, "why": "gated", "pre": true, "rank": 207, "downloads": 5120}
+{"id": "RoboCOIN/Cobot_Magic_take_the_shoes_off_the_shelf", "ok": false, "why": "gated", "pre": true, "rank": 208, "downloads": 5116}
+{"id": "lerobot/aloha_static_battery", "version": "v3.0", "robot_type": "unknown", "fps": 50, "cams": 4, "episodes": 49, "frames": 29400, "ok": true, "rank": 209, "downloads": 5110}
+{"id": "RoboCOIN/Cobot_Magic_plate_storaje_baozi", "ok": false, "why": "gated", "pre": true, "rank": 210, "downloads": 5100}
+{"id": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_13", "version": "v2.1", "robot_type": "Leju_Kuavo_4", "fps": 30, "cams": 3, "episodes": 602, "frames": 417768, "ok": true, "rank": 211, "downloads": 5092}
+{"id": "RoboCOIN/Agilex_Cobot_Magic_heat_sandwich", "version": "v2.1", "robot_type": "aloha", "fps": 30, "cams": 3, "episodes": 301, "frames": 979323, "ok": true, "rank": 212, "downloads": 5087}
+{"id": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_12", "version": "v2.1", "robot_type": "Leju_Kuavo_4", "fps": 30, "cams": 3, "episodes": 602, "frames": 439405, "ok": true, "rank": 213, "downloads": 5080}
+{"id": "noDreamer/Grasp_object", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 20, "frames": 8486, "ok": true, "rank": 48653, "downloads": 97}
+{"id": "SteveNguyen/simgen-pilot-p0cam-500-act", "version": "v3.0", "robot_type": "grabette", "fps": 30, "cams": 1, "episodes": 500, "frames": 146125, "ok": true, "rank": 14929, "downloads": 191}
+{"id": "FabianKerj/test_run", "version": "v3.0", "robot_type": "dk1_follower", "fps": 30, "cams": 2, "episodes": 0, "frames": 0, "ok": false, "why": "fewer than 60 frames", "rank": 87325, "downloads": 49}
+{"id": "salmonHan/record-test_20260528_012035", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 1, "episodes": 1, "frames": 1797, "ok": true, "rank": 82830, "downloads": 60}
+{"id": "zhuoyang20/deno_delta_xx", "version": "v2.1", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 12, "frames": 18893, "ok": true, "rank": 16913, "downloads": 178}
+{"id": "cupnb/ur10e_real_test", "version": "v3.0", "robot_type": "ros2", "fps": 30, "cams": 3, "episodes": 1, "frames": 687, "ok": true, "rank": 35578, "downloads": 117}
+{"id": "nicolasjjj/desk-cleaning-cap-checkerboard", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 50, "frames": 14293, "ok": true, "rank": 19096, "downloads": 167}
+{"id": "hafeezjimoh/eval_act_your_dataset", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 1, "frames": 446, "ok": true, "rank": 66909, "downloads": 78}
+{"id": "zhaoraning/so100_thefirs", "version": "v2.0", "robot_type": "so100", "fps": 30, "cams": 1, "episodes": 50, "frames": 15437, "ok": true, "rank": 4178, "downloads": 395}
+{"id": "shuohsuan/grasp_data_250_259", "version": "v2.1", "robot_type": "so100_follower", "fps": 30, "cams": 2, "episodes": 10, "frames": 7200, "ok": true, "rank": 66747, "downloads": 78}
+{"id": "Jasonstephane/diffusion_of_scissor_to_test_the_cube10", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 1, "episodes": 1, "frames": 961, "ok": true, "rank": 83898, "downloads": 58}
+{"id": "tristan-o-scott/record-test_20261024_120359", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 1, "episodes": 1, "frames": 630, "ok": true, "rank": 80559, "downloads": 64}
+{"id": "omnaathg/trial_so101_6", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 40, "frames": 27006, "ok": true, "rank": 29346, "downloads": 131}
+{"id": "vlasil/eval_pi05_base_Put_the_bowl_on_the_plate_1210", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 10, "frames": 17468, "ok": true, "rank": 31290, "downloads": 126}
+{"id": "rcpeters0/putBlueLegoAwayV2", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 63, "frames": 34229, "ok": true, "rank": 35181, "downloads": 118}
+{"id": "Batonchegg/bimanual_training_recording1", "version": "v2.1", "robot_type": "bi_so101_follower", "fps": 30, "cams": 3, "episodes": 34, "frames": 26961, "ok": true, "rank": 3948, "downloads": 412}
+{"id": "Grievous-Robot/advanced-grievous-20260220_163339", "version": "v3.0", "robot_type": "advanced_grievous", "fps": 30, "cams": 3, "episodes": 0, "frames": 0, "ok": false, "why": "fewer than 60 frames", "rank": 90090, "downloads": 40}
+{"id": "amais23/so101_cube_pouring_trimmed", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 100, "frames": 53223, "ok": true, "rank": 10105, "downloads": 236}
+{"id": "Qipei/Task_woodjoint_connect_sheet_10", "version": "v2.1", "robot_type": "trossen_ai_mobile", "fps": 50, "cams": 3, "episodes": 6, "frames": 12183, "ok": true, "rank": 70981, "downloads": 74}
+{"id": "colin001/record_rewind0", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 10, "frames": 4748, "ok": true, "rank": 32609, "downloads": 123}
+{"id": "Aneesha/eval_so101_pi0_run14", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 0, "frames": 0, "ok": false, "why": "fewer than 60 frames", "rank": 86023, "downloads": 53}
+{"id": "aaron-ser/so101-rover-dataset", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 47, "frames": 38166, "ok": true, "rank": 5708, "downloads": 326}
+{"id": "rbtrprjkt/L-shape-tracing", "version": "v3.0", "robot_type": "widowxai_follower_robot", "fps": 30, "cams": 8, "episodes": 80, "frames": 181262, "ok": true, "rank": 8680, "downloads": 256}
+{"id": "Leobinus/pickplatedata", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 200, "frames": 104301, "ok": true, "rank": 25306, "downloads": 143}
+{"id": "ericmazieres/recording_20260524_193329", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 10, "frames": 5982, "ok": true, "rank": 39604, "downloads": 110}
+{"id": "AutoRLBench/armnet_c01n-rlt5k-20261122_train_92", "version": "v3.0", "robot_type": "so-101", "fps": 20, "cams": 3, "episodes": 8, "frames": 2322, "ok": true, "rank": 78280, "downloads": 67}
+{"id": "alicheraghi/robot-arm", "version": "v3.0", "robot_type": "so101", "fps": 30, "cams": 3, "episodes": 82, "frames": 32316, "ok": true, "rank": 12995, "downloads": 205}
+{"id": "kd-forge/pick-thread-bolt-2701", "version": "v3.0", "robot_type": "bi_so101_follower", "fps": 30, "cams": 4, "episodes": 30, "frames": 43332, "ok": true, "rank": 42033, "downloads": 106}
+{"id": "Sreevishakh/eval_pi0", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 1, "episodes": 1, "frames": 393, "ok": true, "rank": 69990, "downloads": 75}
+{"id": "funzin-jskim/Task-1_yellow-ball_20260207_162357_2", "version": "v3.0", "robot_type": "bi_so_follower", "fps": 10, "cams": 3, "episodes": 5, "frames": 2049, "ok": true, "rank": 73164, "downloads": 72}
+{"id": "Ulifigo/so101_oakd_dataset_20250807_160911", "version": "v2.1", "robot_type": "so101_follower", "fps": 30, "cams": 0, "episodes": 3, "frames": 3641, "ok": false, "why": "no video", "rank": 60476, "downloads": 84}
+{"id": "THULab/nyu_door_opening_surprising_effectiveness_lerobot", "version": "v2.1", "robot_type": "hello_stretch", "fps": 3, "cams": 0, "episodes": 435, "frames": 18196, "ok": false, "why": "no action", "rank": 36243, "downloads": 116}
+{"id": "Yeshun-weston/eval_so101_50ep_3m", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 1, "episodes": 7, "frames": 12553, "ok": true, "rank": 41474, "downloads": 107}
+{"id": "Elianak/three_goals_gc", "version": "v3.0", "robot_type": "frank", "fps": 20, "cams": 0, "episodes": 150, "frames": 38338, "ok": false, "why": "no video", "rank": 79268, "downloads": 65}
+{"id": "Zekai-Chen/eval_smolvla_pickplace", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 0, "frames": 0, "ok": false, "why": "fewer than 60 frames", "rank": 75973, "downloads": 69}
+{"id": "bdharva/so100_long_test", "version": "v2.0", "robot_type": "so100", "fps": 30, "cams": 2, "episodes": 50, "frames": 14780, "ok": true, "rank": 3828, "downloads": 419}
+{"id": "lerobot-data-collection/level1_rac2_rtc_s2_1", "version": "v3.0", "robot_type": "openarms_follower", "fps": 30, "cams": 3, "episodes": 10, "frames": 33478, "ok": true, "rank": 44066, "downloads": 103}
+{"id": "Leberkaesweckle/Drop_orange_block_into_green_basket_SO101_NCT_6", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 50, "frames": 14983, "ok": true, "rank": 30902, "downloads": 127}
+{"id": "Akshith320/pouring-task", "version": "v2.1", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 28, "frames": 19312, "ok": true, "rank": 11468, "downloads": 219}
+{"id": "adrfm/sort_b601_20260827_151452", "version": "v3.0", "robot_type": "seeed_b601_rs_follower", "fps": 30, "cams": 2, "episodes": 6, "frames": 4066, "ok": true, "rank": 49878, "downloads": 96}
+{"id": "hwi12/so101_dataset_test_20260722_171434", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 11, "frames": 2830, "ok": true, "rank": 39095, "downloads": 111}
+{"id": "SinjaeKang/fatigue-injection-pi0.5-cube-stacking", "ok": false, "why": "no meta/info.json", "rank": 3708, "downloads": 429}
+{"id": "radioKale/lerobot_cr_00", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 1, "frames": 1794, "ok": true, "rank": 42819, "downloads": 105}
+{"id": "CursedRock17/eval_so101_block_grab_red_front", "version": "v3.0", "robot_type": "so_follower", "fps": 20, "cams": 2, "episodes": 0, "frames": 0, "ok": false, "why": "fewer than 60 frames", "rank": 39555, "downloads": 110}
+{"id": "jiwon-0428/omx-f-omx-pick-place-test-clean-29ep-v1", "version": "v2.1", "robot_type": "omx_f", "fps": 30, "cams": 1, "episodes": 30, "frames": 13260, "ok": true, "rank": 80324, "downloads": 64}
+{"id": "ConnorJiang/qg_act_rm75_to_seal", "version": "v2.0", "robot_type": "rm75", "fps": 30, "cams": 3, "episodes": 50, "frames": 59722, "ok": true, "rank": 6776, "downloads": 291}
+{"id": "juwon777/omx_green_dualcam_20261124_080130_686420406", "version": "v3.0", "robot_type": "omx_follower", "fps": 30, "cams": 2, "episodes": 80, "frames": 20372, "ok": true, "rank": 9152, "downloads": 249}
+{"id": "glannuzel/test-fix-casquette-video-2", "version": "v3.0", "robot_type": "grabette", "fps": 30, "cams": 5, "episodes": 28, "frames": 9301, "ok": false, "why": "no state", "rank": 13297, "downloads": 203}
+{"id": "seriintan/rollout_eval_multi_task_dit_frazier_rotate_orientation_20260908_143040", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 30, "frames": 20347, "ok": true, "rank": 70644, "downloads": 75}
+{"id": "AnonymousMouse404/Red_domino2_20260629_140019", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 25, "frames": 6796, "ok": true, "rank": 39068, "downloads": 111}
+{"id": "mflorsh/cubes_in_cup_v2", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 30, "frames": 27000, "ok": true, "rank": 59152, "downloads": 86}
+{"id": "Waffle0829/lekiwi_spin_cycle", "version": "v3.0", "robot_type": "lekiwi_client", "fps": 30, "cams": 2, "episodes": 100, "frames": 13964, "ok": true, "rank": 10691, "downloads": 228}
+{"id": "bskim92/record-test", "version": "v3.0", "robot_type": "omx_follower", "fps": 30, "cams": 1, "episodes": 5, "frames": 2296, "ok": true, "rank": 65327, "downloads": 80}
+{"id": "MLL-Lab/LAGEN-datasets", "ok": false, "why": "no meta/info.json", "rank": 1994, "downloads": 828}
+{"id": "235210zx/nero_grab_all", "version": "v3.0", "robot_type": "nero_follower", "fps": 30, "cams": 1, "episodes": 172, "frames": 45417, "ok": true, "rank": 26082, "downloads": 141}
+{"id": "M3thRocks/so101_test_bi99", "version": "v2.1", "robot_type": "so101_bimanual", "fps": 30, "cams": 4, "episodes": 2, "frames": 1038, "ok": true, "rank": 29205, "downloads": 131}
+{"id": "naavox/move_clutter_combined_384_2", "version": "v3.0", "robot_type": "stringman", "fps": 30, "cams": 2, "episodes": 753, "frames": 447596, "ok": true, "rank": 32781, "downloads": 123}
+{"id": "sakufff/so100_test_2", "version": "v2.1", "robot_type": "so101_follower", "fps": 30, "cams": 1, "episodes": 1, "frames": 124, "ok": true, "rank": 60497, "downloads": 84}
+{"id": "unitreerobotics/G1_Dex1_Open_Bottle_Cap", "version": "v3.0", "robot_type": "unitree_g1", "fps": 30, "cams": 8, "episodes": 300, "frames": 186175, "ok": false, "why": "no action", "rank": 817, "downloads": 2036}
+{"id": "luckyrobots/so100_pickandplace_teleop", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 152, "frames": 58568, "ok": true, "rank": 4438, "downloads": 381}
+{"id": "xsatvik/mixer_on_off", "version": "v2.0", "robot_type": "so100", "fps": 30, "cams": 4, "episodes": 50, "frames": 21521, "ok": true, "rank": 20799, "downloads": 159}
+{"id": "nkmurst/rollout_openarm-inference_grootN17_20260726_193130", "version": "v3.0", "robot_type": "bi_openarm_follower", "fps": 30, "cams": 3, "episodes": 1, "frames": 1702, "ok": true, "rank": 32373, "downloads": 124}
+{"id": "AutoRLBench/armnet_c03-dsrl-20261119b_train_200", "version": "v3.0", "robot_type": "so-101", "fps": 20, "cams": 3, "episodes": 8, "frames": 1822, "ok": true, "rank": 76569, "downloads": 69}
+{"id": "software-pathon-ai/moose", "version": "v2.1", "robot_type": "so100", "fps": 30, "cams": 2, "episodes": 2, "frames": 1027, "ok": true, "rank": 41246, "downloads": 107}
+{"id": "allenai/eval_cosmos_cup_stacking_ood", "version": "v3.0", "robot_type": "bi_yam_follower", "fps": 30, "cams": 3, "episodes": 15, "frames": 16786, "ok": true, "rank": 6196, "downloads": 309}
+{"id": "ranjith3567/pick_Blue_cube_v2_20261009_221040", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 9, "frames": 4745, "ok": true, "rank": 80542, "downloads": 64}
+{"id": "Hailey-5-2026/test3_20ep_20260910_112445", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 4, "frames": 1173, "ok": true, "rank": 82429, "downloads": 61}
+{"id": "Celina717/g1_pnp_pour", "version": "v3.0", "robot_type": "g1", "fps": 10, "cams": 1, "episodes": 67, "frames": 13503, "ok": false, "why": "no state", "rank": 26946, "downloads": 138}
+{"id": "continuallearning/eval_dit_posttrainv2_clare_dit_0_2_real_4_on_real_4_seed1000", "version": "v3.0", "robot_type": "franka", "fps": 15, "cams": 2, "episodes": 11, "frames": 5454, "ok": true, "rank": 28246, "downloads": 134}
+{"id": "odellus/so100_grasp", "version": "v2.1", "robot_type": "so100", "fps": 30, "cams": 2, "episodes": 33, "frames": 18105, "ok": true, "rank": 2483, "downloads": 610}
+{"id": "LennartMnd/first_record", "version": "v3.0", "robot_type": "lekiwi_client", "fps": 30, "cams": 2, "episodes": 2, "frames": 919, "ok": true, "rank": 63825, "downloads": 81}
+{"id": "martonbodo/pap-final-four-objects-550-cutie-normalized", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 550, "frames": 183669, "ok": true, "rank": 54159, "downloads": 91}
+{"id": "JulianRHuggingFace/cube_stacking_3_20260730_173856", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 7, "frames": 6426, "ok": true, "rank": 66443, "downloads": 79}
+{"id": "devkade/jenga", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 70, "frames": 33553, "ok": true, "rank": 23186, "downloads": 150}
+{"id": "tlpss/ur5e-put-cb-on-din-joints", "version": "v2.1", "robot_type": null, "fps": 10, "cams": 2, "episodes": 100, "frames": 23480, "ok": true, "rank": 2001, "downloads": 821}
+{"id": "CelerySticks/TracingCurvedTouchingDatatest_20260825_180507", "version": "v3.0", "robot_type": "so_simplified_follower_h", "fps": 30, "cams": 3, "episodes": 1, "frames": 740, "ok": true, "rank": 85330, "downloads": 55}
+{"id": "geonmin-kim/SO101-lv4-3color-cube-mat-to-mat-no-human-reset-vertical-approach-clean-1106-v1", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 61, "frames": 30548, "ok": true, "rank": 11607, "downloads": 218}
+{"id": "nienhf666/test01", "version": "v2.1", "robot_type": "koch_follower", "fps": 30, "cams": 2, "episodes": 10, "frames": 4456, "ok": true, "rank": 11038, "downloads": 224}
+{"id": "nkmurst/gorgeous-europe-v3-30hz-terminal-rl", "version": "v3.0", "robot_type": "bi_so_follower", "fps": 30, "cams": 3, "episodes": 20, "frames": 16043, "ok": true, "rank": 46425, "downloads": 100}
+{"id": "08semi/tika1", "version": "v3.0", "robot_type": "lekiwi_client", "fps": 30, "cams": 2, "episodes": 10, "frames": 3300, "ok": true, "rank": 39250, "downloads": 111}
+{"id": "ant0nh/test_20260529_025117", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 1, "frames": 748, "ok": true, "rank": 49703, "downloads": 96}
+{"id": "apaszynska/recap_pi05_cup_new_3", "version": "v3.0", "robot_type": "bi_so_follower", "fps": 15, "cams": 3, "episodes": 0, "frames": 0, "ok": false, "why": "fewer than 60 frames", "rank": 85475, "downloads": 54}
+{"id": "VMuccio/blue_cube_g_20260925_103409", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 3, "episodes": 1, "frames": 900, "ok": true, "rank": 63380, "downloads": 82}
+{"id": "dpittsley/record-test", "version": "v2.1", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 50, "frames": 16700, "ok": true, "rank": 9745, "downloads": 240}
+{"id": "lerobot/xarm_push_medium", "version": "v3.0", "robot_type": "unknown", "fps": 15, "cams": 1, "episodes": 800, "frames": 20000, "ok": true, "rank": 382, "downloads": 3632}
+{"id": "Lima-WU/bi_so101_towel_fold_20261029_203938", "version": "v3.0", "robot_type": "bi_so_follower", "fps": 30, "cams": 3, "episodes": 30, "frames": 26651, "ok": true, "rank": 23335, "downloads": 150}
+{"id": "fljjoin/so100_test1004", "version": "v2.1", "robot_type": "so100", "fps": 30, "cams": 2, "episodes": 2, "frames": 1783, "ok": true, "rank": 25505, "downloads": 142}
+{"id": "andnetdeboer/Move_The_Pepsi_Box_gripper_measured_lead6_inpainted", "version": "v3.0", "robot_type": "baxter", "fps": 25, "cams": 3, "episodes": 30, "frames": 22946, "ok": true, "rank": 22262, "downloads": 154}
+{"id": "IPEC-COMMUNITY/berkeley_autolab_ur5_lerobot", "version": "v2.1", "robot_type": "ur5", "fps": 5, "cams": 2, "episodes": 896, "frames": 87783, "ok": true, "rank": 342, "downloads": 3922}
+{"id": "frostmoon/lekiwi1752811949", "version": "v2.1", "robot_type": "lekiwi_client", "fps": 10, "cams": 2, "episodes": 1, "frames": 100, "ok": true, "rank": 63597, "downloads": 81}
+{"id": "ChenZhuo1215/grab_red_cube_multi_cam_20260108", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 90, "frames": 39897, "ok": true, "rank": 19907, "downloads": 163}
+{"id": "robot-learning-group47/eval_try_step7000_red", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 1, "episodes": 1, "frames": 502, "ok": true, "rank": 70324, "downloads": 75}
+{"id": "gubam/RB5_shirts_50_dataset", "version": "v2.1", "robot_type": "rb5x2", "fps": 30, "cams": 0, "episodes": 50, "frames": 90483, "ok": false, "why": "no video", "rank": 22664, "downloads": 152}
+{"id": "AlexanderBravoWeber/Put_marker_in_box_20261005_123442", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 5, "frames": 1797, "ok": true, "rank": 27017, "downloads": 138}
+{"id": "naosu00roboma/so101_pick_place", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 1, "episodes": 10, "frames": 17833, "ok": true, "rank": 27028, "downloads": 138}
+{"id": "spracklen/record-test", "version": "v2.1", "robot_type": "so101_follower", "fps": 30, "cams": 1, "episodes": 5, "frames": 3011, "ok": true, "rank": 47686, "downloads": 98}
+{"id": "andlyu/bb_whitesoftsim_3", "version": "v2.1", "robot_type": "so100_follower", "fps": 30, "cams": 4, "episodes": 25, "frames": 3685, "ok": true, "rank": 71864, "downloads": 73}
+{"id": "zacapa/SO101_chess_test3", "version": "v2.1", "robot_type": "so101_follower", "fps": 30, "cams": 1, "episodes": 5, "frames": 2700, "ok": true, "rank": 38731, "downloads": 111}
+{"id": "AriRyo/test-pickplace-v3", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 1, "frames": 499, "ok": true, "rank": 64749, "downloads": 80}
+{"id": "DORLR/VLA_Reach_Spotlight_NewBasicPrompt_v1", "version": "v3.0", "robot_type": "isaaclab_ur5", "fps": 30, "cams": 2, "episodes": 1000, "frames": 308848, "ok": true, "rank": 70547, "downloads": 75}
+{"id": "ilBiondo06/eval_act_so100_movella_prova", "version": "v2.1", "robot_type": "so100MovellaDot", "fps": 30, "cams": 2, "episodes": 1, "frames": 884, "ok": true, "rank": 59487, "downloads": 85}
+{"id": "YumaMatsumura-kufusha/eval_record_dice_pickup4", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 0, "frames": 0, "ok": false, "why": "fewer than 60 frames", "rank": 77055, "downloads": 68}
+{"id": "HongtaiYuan/record-test", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 1, "episodes": 1, "frames": 1759, "ok": true, "rank": 44803, "downloads": 102}
+{"id": "AdamMalyshev/eval_bell_ring_put_tape_in_bin_random_init_test", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 12, "frames": 6383, "ok": true, "rank": 18053, "downloads": 172}
+{"id": "Qipei/Task_data_scaling03_06", "version": "v2.1", "robot_type": "trossen_ai_mobile", "fps": 50, "cams": 3, "episodes": 5, "frames": 4256, "ok": true, "rank": 45469, "downloads": 101}
+{"id": "mimozah/make_sandwhich", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 40, "frames": 41084, "ok": true, "rank": 6018, "downloads": 315}
+{"id": "RobotLearningVLA/eval_2_barack_obama_smolvla_v2", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 1, "episodes": 1, "frames": 718, "ok": true, "rank": 59936, "downloads": 85}
+{"id": "MrPsarik/rollout_SortToy_20260527_143413_20260610_150138", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 1, "frames": 584, "ok": true, "rank": 70396, "downloads": 75}
+{"id": "av120/record-test-2-cameras-110-new", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 2, "episodes": 62, "frames": 57812, "ok": true, "rank": 9194, "downloads": 248}
+{"id": "CarolinePascal/grabette-april-tag-0", "version": "v3.0", "robot_type": "grabette", "fps": 50, "cams": 1, "episodes": 15, "frames": 4606, "ok": true, "rank": 63447, "downloads": 82}
+{"id": "leokswang/15122025-cup-12_lerobot_format", "version": "v2.1", "robot_type": "yam", "fps": 30, "cams": 0, "episodes": 10, "frames": 17271, "ok": false, "why": "no video", "rank": 34160, "downloads": 120}
+{"id": "yinxinyuchen/so101-cyxy-record-v10", "version": "v3.0", "robot_type": "so101_follower", "fps": 30, "cams": 2, "episodes": 10, "frames": 1919, "ok": true, "rank": 60501, "downloads": 84}
+{"id": "SryTaisei/record-intel-v1-03", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 1, "episodes": 100, "frames": 39051, "ok": true, "rank": 31845, "downloads": 125}
+{"id": "Sraghvi/data_processing_test", "version": "v2.1", "robot_type": "dual_arm_robot", "fps": 30, "cams": 0, "episodes": 1, "frames": 3105, "ok": false, "why": "no video", "rank": 84994, "downloads": 55}
+{"id": "DanqingZ/so100_test_yellow_cuboid_1", "version": "v2.1", "robot_type": "so100", "fps": 30, "cams": 2, "episodes": 2, "frames": 1192, "ok": true, "rank": 31205, "downloads": 126}
+{"id": "otto-95/fr3-isaaclab-pap-v2", "version": "v3.0", "robot_type": null, "fps": 15, "cams": 2, "episodes": 1422, "frames": 265323, "ok": true, "rank": 15689, "downloads": 186}
+{"id": "Jingyi-Z/two_finger_test_20260807_184633", "version": "v3.0", "robot_type": "so_sensor_follower", "fps": 30, "cams": 2, "episodes": 1, "frames": 445, "ok": true, "rank": 83464, "downloads": 59}
+{"id": "BuzzBeater/so100_test", "version": "v2.1", "robot_type": "so100", "fps": 30, "cams": 2, "episodes": 1, "frames": 299, "ok": true, "rank": 36448, "downloads": 115}
+{"id": "RoboCOIN/Galbot_g1_fold_clothe_c", "ok": false, "why": "gated", "pre": true, "rank": 214, "downloads": 5056}
+{"id": "RoboCOIN/Leju_Kuavo_4_moving_parts_2", "version": "v2.1", "robot_type": "Leju_Kuavo_4", "fps": 30, "cams": 3, "episodes": 457, "frames": 713194, "ok": true, "rank": 215, "downloads": 5024}
+{"id": "cadene/droid_1.0.1_v30", "version": "v3.0", "robot_type": "Franka", "fps": 15, "cams": 3, "episodes": 95584, "frames": 27607757, "ok": true, "rank": 216, "downloads": 5011}
+{"id": "kivod/eval_act_pruned50", "version": "v2.1", "robot_type": "so100", "fps": 30, "cams": 2, "episodes": 15, "frames": 8878, "ok": true, "rank": 32100, "downloads": 124}
+{"id": "av120/record-3-cameras-5", "version": "v3.0", "robot_type": "so_follower", "fps": 30, "cams": 3, "episodes": 4, "frames": 4226, "ok": true, "rank": 86357, "downloads": 52}
+{"id": "kjh5678688/CK_handheld_demo_v18", "version": "v3.0", "robot_type": "ck_handheld_robot", "fps": 30, "cams": 2, "episodes": 3, "frames": 900, "ok": true, "rank": 68106, "downloads": 77}

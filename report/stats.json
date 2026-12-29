@@ -1,0 +1,6181 @@
+{
+ "n_results": 200,
+ "n_ok": 197,
+ "n_failed": 3,
+ "by_group": {
+  "random": 98,
+  "top": 99
+ },
+ "fail_reasons": {
+  "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '": 1,
+  "RuntimeError: no meta/episodes files": 1,
+  "RemoteEntryNotFoundError: 404 Client Error. (Request ID: Root=1-6b329ca2-306d8db": 1
+ },
+ "timestamp": {
+  "with_ts": 197,
+  "synthetic": 196,
+  "class": {
+   "computed": 196,
+   "computed (on grid, dropped frames or start offset)": 1
+  },
+  "real": [
+   {
+    "repo": "periphanes/droid_filter_lerobot",
+    "fps": 15.0,
+    "class": "computed (on grid, dropped frames or start offset)",
+    "on_grid": 1.0,
+    "dt_std_ms": 27.013,
+    "dropped": 3,
+    "dup": 0,
+    "max_dev_s": 2.7333369,
+    "family": "Franka"
+   }
+  ]
+ },
+ "video_time": {
+  "cams": 364,
+  "pts_constant": 364,
+  "frame_count_mismatch_cams": 8,
+  "rows_without_frame_cams": 2
+ },
+ "cmd": {
+  "n": 197,
+  "ok": 101,
+  "all": {
+   "n": 101,
+   "p10": 80.2,
+   "p25": 94.4,
+   "median": 107.4,
+   "p75": 150.6,
+   "p90": 256.5,
+   "min": -30.7,
+   "max": 622.2
+  },
+  "frames": {
+   "n": 101,
+   "p10": 2.33,
+   "p25": 2.78,
+   "median": 3.2,
+   "p75": 3.75,
+   "p90": 4.98,
+   "min": -0.92,
+   "max": 15.65
+  },
+  "by_family": {
+   "SO-100/101": {
+    "n": 53,
+    "p10": 91.4,
+    "p25": 100.9,
+    "median": 106.9,
+    "p75": 120.3,
+    "p90": 145.0,
+    "min": 81.7,
+    "max": 242.6
+   },
+   "Other": {
+    "n": 10,
+    "p10": 88.5,
+    "p25": 97.0,
+    "median": 115.7,
+    "p75": 144.2,
+    "p90": 181.1,
+    "min": 80.4,
+    "max": 313.0
+   },
+   "Franka": {
+    "n": 9,
+    "p10": 225.3,
+    "p25": 226.8,
+    "median": 464.2,
+    "p75": 502.2,
+    "p90": 534.1,
+    "min": 221.4,
+    "max": 562.8
+   },
+   "Unitree": {
+    "n": 6,
+    "p10": 79.8,
+    "p25": 84.3,
+    "median": 110.6,
+    "p75": 198.7,
+    "p90": 222.0,
+    "min": 77.7,
+    "max": 222.3
+   },
+   "YAM": {
+    "n": 5,
+    "p10": 45.1,
+    "p25": 56.3,
+    "median": 76.9,
+    "p75": 101.3,
+    "p90": 110.2,
+    "min": 37.6,
+    "max": 116.1
+   },
+   "WidowX": {
+    "n": 4,
+    "p10": 137.8,
+    "p25": 236.5,
+    "median": 442.0,
+    "p75": 592.6,
+    "p90": 592.6,
+    "min": 72.0,
+    "max": 592.6
+   },
+   "ALOHA": {
+    "n": 3,
+    "p10": 77.3,
+    "p25": 78.4,
+    "median": 80.2,
+    "p75": 88.7,
+    "p90": 93.8,
+    "min": 76.6,
+    "max": 97.2
+   },
+   "Unitree (guessed from name)": {
+    "n": 2,
+    "p10": 1.8,
+    "p25": 1.8,
+    "median": 2.0,
+    "p75": 2.1,
+    "p90": 2.2,
+    "min": 1.7,
+    "max": 2.2
+   },
+   "OpenArm": {
+    "n": 2,
+    "p10": 87.8,
+    "p25": 90.2,
+    "median": 94.4,
+    "p75": 98.5,
+    "p90": 100.9,
+    "min": 86.1,
+    "max": 102.6
+   },
+   "Unknown": {
+    "n": 2,
+    "p10": 287.6,
+    "p25": 343.4,
+    "median": 436.3,
+    "p75": 529.2,
+    "p90": 585.0,
+    "min": 250.4,
+    "max": 622.2
+   },
+   "LeKiwi": {
+    "n": 1,
+    "p10": 166.1,
+    "p25": 166.1,
+    "median": 166.1,
+    "p75": 166.1,
+    "p90": 166.1,
+    "min": 166.1,
+    "max": 166.1
+   },
+   "Agilex Cobot Magic (ALOHA-type) (guessed from name)": {
+    "n": 1,
+    "p10": -30.7,
+    "p25": -30.7,
+    "median": -30.7,
+    "p75": -30.7,
+    "p90": -30.7,
+    "min": -30.7,
+    "max": -30.7
+   },
+   "ALOHA (guessed from name)": {
+    "n": 1,
+    "p10": 62.6,
+    "p25": 62.6,
+    "median": 62.6,
+    "p75": 62.6,
+    "p90": 62.6,
+    "min": 62.6,
+    "max": 62.6
+   },
+   "Koch": {
+    "n": 1,
+    "p10": 106.7,
+    "p25": 106.7,
+    "median": 106.7,
+    "p75": 106.7,
+    "p90": 106.7,
+    "min": 106.7,
+    "max": 106.7
+   },
+   "UR (guessed from name)": {
+    "n": 1,
+    "p10": 256.5,
+    "p25": 256.5,
+    "median": 256.5,
+    "p75": 256.5,
+    "p90": 256.5,
+    "min": 256.5,
+    "max": 256.5
+   }
+  },
+  "by_action_kind": {
+   "joint": {
+    "n": 86,
+    "p10": 80.3,
+    "p25": 93.0,
+    "median": 105.6,
+    "p75": 123.3,
+    "p90": 221.5,
+    "min": -30.7,
+    "max": 622.2
+   },
+   "cartesian": {
+    "n": 9,
+    "p10": 255.6,
+    "p25": 464.2,
+    "median": 502.2,
+    "p75": 562.8,
+    "p90": 592.6,
+    "min": 113.0,
+    "max": 592.6
+   },
+   "mixed": {
+    "n": 5,
+    "p10": 1.9,
+    "p25": 2.2,
+    "median": 125.0,
+    "p75": 166.1,
+    "p90": 254.2,
+    "min": 1.7,
+    "max": 313.0
+   }
+  },
+  "corr_ge_0p5": {
+   "n": 83,
+   "p10": 80.2,
+   "p25": 92.6,
+   "median": 104.9,
+   "p75": 120.1,
+   "p90": 165.2,
+   "min": -30.7,
+   "max": 256.5
+  },
+  "corr_lt_0p5": {
+   "n": 18,
+   "p10": 86.9,
+   "p25": 173.9,
+   "median": 302.2,
+   "p75": 520.7,
+   "p90": 592.6,
+   "min": 1.7,
+   "max": 622.2
+  },
+  "frames_by_fps": {
+   "5.0": {
+    "n": 4,
+    "p10": 1.31,
+    "p25": 1.4,
+    "median": 2.21,
+    "p75": 2.96,
+    "p90": 2.96,
+    "min": 1.25,
+    "max": 2.96
+   },
+   "10.0": {
+    "n": 3,
+    "p10": 1.84,
+    "p25": 2.11,
+    "median": 2.56,
+    "p75": 3.6,
+    "p90": 4.23,
+    "min": 1.66,
+    "max": 4.64
+   },
+   "15.0": {
+    "n": 9,
+    "p10": 3.38,
+    "p25": 3.4,
+    "median": 7.48,
+    "p75": 7.9,
+    "p90": 8.62,
+    "min": 3.32,
+    "max": 9.33
+   },
+   "20.0": {
+    "n": 2,
+    "p10": 4.55,
+    "p25": 4.6,
+    "median": 4.68,
+    "p75": 4.77,
+    "p90": 4.82,
+    "min": 4.51,
+    "max": 4.85
+   },
+   "25.0": {
+    "n": 1,
+    "p10": 2.34,
+    "p25": 2.34,
+    "median": 2.34,
+    "p75": 2.34,
+    "p90": 2.34,
+    "min": 2.34,
+    "max": 2.34
+   },
+   "30.0": {
+    "n": 77,
+    "p10": 2.38,
+    "p25": 2.77,
+    "median": 3.15,
+    "p75": 3.54,
+    "p90": 4.29,
+    "min": -0.92,
+    "max": 6.67
+   },
+   "50.0": {
+    "n": 5,
+    "p10": 3.41,
+    "p25": 3.83,
+    "median": 4.01,
+    "p75": 4.86,
+    "p90": 11.33,
+    "min": 3.13,
+    "max": 15.65
+   }
+  },
+  "undetermined_reasons": {
+   "state copies action (shifted 0-2 frames)": 31,
+   "only 1-2 episodes (fewer than 3)": 25,
+   "suspected copy (integer lag, corr ~1)": 11,
+   "action is a delta": 10,
+   "low correlation": 7,
+   "action/state dims or names do not match": 6,
+   "episode too short": 2,
+   "no motion": 2,
+   "peak at search edge": 1,
+   "action/state in different spaces (joint vs Cartesian)": 1
+  },
+  "state_eq_action": [
+   "ConnorJiang/qg_act_rm75_to_seal",
+   "RoboCOIN/Agilex_Cobot_Magic_fold_towel_brown",
+   "RoboCOIN/Agilex_Cobot_Magic_place_towel_flat",
+   "RoboCOIN/Agilex_Cobot_Magic_storage_towel",
+   "RoboCOIN/Agilex_Cobot_Magic_sweep_coffee_beans",
+   "RoboCOIN/Airbot_MMK2_organize_plate",
+   "andnetdeboer/Move_The_Pepsi_Box_gripper_measured_lead6_inpainted",
+   "brandonyang/umi-live-dataset"
+  ],
+  "copy_any": [
+   "ConnorJiang/qg_act_rm75_to_seal",
+   "GT-111/agibotworld_alpha_v3_eef",
+   "Qipei/Task_data_scaling03_06",
+   "Qipei/Task_woodjoint_connect_sheet_10",
+   "RoboCOIN/AI2_Alphabot_2_arrange_teaset",
+   "RoboCOIN/AI2_Alphabot_2_clink_glasses",
+   "RoboCOIN/AI2_Alphabot_2_heat_test_tube",
+   "RoboCOIN/AI2_Alphabot_2_insert_hose_into_hole",
+   "RoboCOIN/AI2_Alphabot_2_insert_straw",
+   "RoboCOIN/AI2_Alphabot_2_insert_water_pipe",
+   "RoboCOIN/AI2_Alphabot_2_organize_cosmetics",
+   "RoboCOIN/AI2_Alphabot_2_package_fruit",
+   "RoboCOIN/AI2_Alphabot_2_pick_stirring_rod",
+   "RoboCOIN/AI2_Alphabot_2_place_pen",
+   "RoboCOIN/AI2_Alphabot_2_sort_garbage_bag_and_box",
+   "RoboCOIN/AI2_Alphabot_2_stack_cups",
+   "RoboCOIN/AI2_Alphabot_2_stamp_document",
+   "RoboCOIN/AI2_Alphabot_2_store_toys_5",
+   "RoboCOIN/AI2_Alphabot_2_test_data_cable",
+   "RoboCOIN/Agilex_Cobot_Magic_classify_objects_eight",
+   "RoboCOIN/Agilex_Cobot_Magic_fold_towel_brown",
+   "RoboCOIN/Agilex_Cobot_Magic_heat_burger",
+   "RoboCOIN/Agilex_Cobot_Magic_heat_sandwich",
+   "RoboCOIN/Agilex_Cobot_Magic_make_sandwiche",
+   "RoboCOIN/Agilex_Cobot_Magic_move_object",
+   "RoboCOIN/Agilex_Cobot_Magic_place_towel_flat",
+   "RoboCOIN/Agilex_Cobot_Magic_storage_towel",
+   "RoboCOIN/Agilex_Cobot_Magic_sweep_coffee_beans",
+   "RoboCOIN/Airbot_MMK2_organize_plate",
+   "RoboCOIN/Galbot_G1_load_floor_trash_3",
+   "RoboCOIN/Leju_Kuavo_4_moving_parts_1",
+   "RoboCOIN/Leju_Kuavo_4_moving_parts_2",
+   "RoboCOIN/Leju_Kuavo_4_moving_parts_3",
+   "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping",
+   "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_12",
+   "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_13",
+   "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_15",
+   "andnetdeboer/Move_The_Pepsi_Box_gripper_measured_lead6_inpainted",
+   "brandonyang/umi-live-dataset",
+   "cadene/agibot_alpha_v30",
+   "lerobot/FineART",
+   "sii-rhos-ai/vifailback-dataset-lerobot"
+  ],
+  "suspect_copy": [
+   "Qipei/Task_data_scaling03_06",
+   "Qipei/Task_woodjoint_connect_sheet_10",
+   "RoboCOIN/Galbot_G1_load_floor_trash_3",
+   "RoboCOIN/Leju_Kuavo_4_moving_parts_1",
+   "RoboCOIN/Leju_Kuavo_4_moving_parts_2",
+   "RoboCOIN/Leju_Kuavo_4_moving_parts_3",
+   "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping",
+   "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_12",
+   "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_13",
+   "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_15",
+   "sii-rhos-ai/vifailback-dataset-lerobot"
+  ],
+  "state_eq_prev_action": [
+   "GT-111/agibotworld_alpha_v3_eef",
+   "RoboCOIN/AI2_Alphabot_2_arrange_teaset",
+   "RoboCOIN/AI2_Alphabot_2_clink_glasses",
+   "RoboCOIN/AI2_Alphabot_2_heat_test_tube",
+   "RoboCOIN/AI2_Alphabot_2_insert_hose_into_hole",
+   "RoboCOIN/AI2_Alphabot_2_insert_straw",
+   "RoboCOIN/AI2_Alphabot_2_insert_water_pipe",
+   "RoboCOIN/AI2_Alphabot_2_organize_cosmetics",
+   "RoboCOIN/AI2_Alphabot_2_package_fruit",
+   "RoboCOIN/AI2_Alphabot_2_pick_stirring_rod",
+   "RoboCOIN/AI2_Alphabot_2_place_pen",
+   "RoboCOIN/AI2_Alphabot_2_sort_garbage_bag_and_box",
+   "RoboCOIN/AI2_Alphabot_2_stack_cups",
+   "RoboCOIN/AI2_Alphabot_2_stamp_document",
+   "RoboCOIN/AI2_Alphabot_2_store_toys_5",
+   "RoboCOIN/AI2_Alphabot_2_test_data_cable",
+   "RoboCOIN/Agilex_Cobot_Magic_classify_objects_eight",
+   "RoboCOIN/Agilex_Cobot_Magic_move_object",
+   "andnetdeboer/Move_The_Pepsi_Box_gripper_measured_lead6_inpainted",
+   "lerobot/FineART"
+  ],
+  "gt_200ms": [
+   [
+    "lerobot/droid_100",
+    622.2,
+    "Unknown"
+   ],
+   [
+    "Qu3tzal/bridgev2",
+    592.6,
+    "WidowX"
+   ],
+   [
+    "jesbu1/bridge_v2_lerobot",
+    592.6,
+    "WidowX"
+   ],
+   [
+    "cadene/droid",
+    562.8,
+    "Franka"
+   ],
+   [
+    "saaduddinM/rbo_oxe_base_droid_lerobot",
+    526.9,
+    "Franka"
+   ],
+   [
+    "periphanes/droid_filter_lerobot",
+    502.2,
+    "Franka"
+   ],
+   [
+    "IPEC-COMMUNITY/droid_lerobot",
+    498.7,
+    "Franka"
+   ],
+   [
+    "IPEC-COMMUNITY/furniture_bench_dataset_lerobot",
+    464.2,
+    "Franka"
+   ],
+   [
+    "CarolinePascal/grabette-april-tag-0",
+    313.0,
+    "Other"
+   ],
+   [
+    "IPEC-COMMUNITY/bridge_orig_lerobot",
+    291.3,
+    "WidowX"
+   ],
+   [
+    "tlpss/ur5e-put-cb-on-din-joints",
+    256.5,
+    "UR (guessed from name)"
+   ],
+   [
+    "lerobot/stanford_robocook",
+    250.4,
+    "Unknown"
+   ],
+   [
+    "AutoRLBench/armnet_c03-dsrl-20261119b_train_200",
+    242.6,
+    "SO-100/101"
+   ],
+   [
+    "cadene/droid_1.0.1",
+    229.1,
+    "Franka"
+   ],
+   [
+    "lerobot/droid_1.0.1",
+    226.8,
+    "Franka"
+   ]
+  ],
+  "le_0ms": [
+   [
+    "RoboCOIN/Agilex_Cobot_Magic_pick_duck_0",
+    -30.7,
+    "Agilex Cobot Magic (ALOHA-type) (guessed from name)"
+   ]
+  ]
+ },
+ "video": {
+  "cams": 364,
+  "ok": 260,
+  "skipped": 0,
+  "all_ms": {
+   "n": 260,
+   "p10": -14.8,
+   "p25": 5.8,
+   "median": 43.3,
+   "p75": 68.4,
+   "p90": 107.0,
+   "min": -208.2,
+   "max": 462.1
+  },
+  "all_frames": {
+   "n": 260,
+   "p10": -0.44,
+   "p25": 0.09,
+   "median": 1.11,
+   "p75": 1.99,
+   "p90": 3.16,
+   "min": -6.25,
+   "max": 9.15
+  },
+  "abs_gt_half_frame": 190,
+  "abs_gt_1_frame": 153,
+  "abs_gt_2_frame": 70,
+  "abs_gt_50ms": 118,
+  "abs_gt_100ms": 33,
+  "by_kind": {
+   "fixed": {
+    "n": 157,
+    "p10": -2.6,
+    "p25": 18.2,
+    "median": 45.6,
+    "p75": 74.5,
+    "p90": 108.8,
+    "min": -208.2,
+    "max": 462.1
+   },
+   "wrist": {
+    "n": 103,
+    "p10": -21.7,
+    "p25": 0.8,
+    "median": 35.7,
+    "p75": 60.2,
+    "p90": 90.5,
+    "min": -91.5,
+    "max": 272.0
+   }
+  },
+  "by_kind_frames": {
+   "fixed": {
+    "n": 157,
+    "p10": -0.08,
+    "p25": 0.26,
+    "median": 1.22,
+    "p75": 2.04,
+    "p90": 3.19,
+    "min": -6.25,
+    "max": 9.15
+   },
+   "wrist": {
+    "n": 103,
+    "p10": -0.65,
+    "p25": 0.01,
+    "median": 0.87,
+    "p75": 1.7,
+    "p90": 2.72,
+    "min": -4.58,
+    "max": 8.16
+   }
+  },
+  "ok_by_kind": {
+   "fixed": "157/235 (67%)",
+   "wrist": "103/129 (80%)"
+  },
+  "by_codec": {
+   "h264": {
+    "n": 71,
+    "p10": 1.5,
+    "p25": 20.2,
+    "median": 51.2,
+    "p75": 69.2,
+    "p90": 110.0,
+    "min": -208.2,
+    "max": 197.1
+   },
+   "libdav1d": {
+    "n": 189,
+    "p10": -22.1,
+    "p25": 1.7,
+    "median": 38.0,
+    "p75": 68.2,
+    "p90": 106.0,
+    "min": -146.7,
+    "max": 462.1
+   }
+  },
+  "by_family": {
+   "SO-100/101": {
+    "n": 95,
+    "p10": 7.8,
+    "p25": 35.2,
+    "median": 51.2,
+    "p75": 68.6,
+    "p90": 105.5,
+    "min": -146.7,
+    "max": 149.9
+   },
+   "Other": {
+    "n": 23,
+    "p10": -15.4,
+    "p25": 20.4,
+    "median": 45.4,
+    "p75": 75.6,
+    "p90": 130.1,
+    "min": -208.2,
+    "max": 329.7
+   },
+   "AI2 Alphabot": {
+    "n": 23,
+    "p10": -58.7,
+    "p25": -41.4,
+    "median": -22.7,
+    "p75": -6.6,
+    "p90": 36.3,
+    "min": -75.8,
+    "max": 305.2
+   },
+   "Franka": {
+    "n": 22,
+    "p10": -3.2,
+    "p25": 0.2,
+    "median": 5.9,
+    "p75": 42.0,
+    "p90": 109.8,
+    "min": -14.6,
+    "max": 328.6
+   },
+   "ALOHA": {
+    "n": 19,
+    "p10": 1.6,
+    "p25": 3.6,
+    "median": 12.9,
+    "p75": 49.8,
+    "p90": 80.1,
+    "min": -14.8,
+    "max": 110.0
+   },
+   "Unitree": {
+    "n": 13,
+    "p10": 45.2,
+    "p25": 51.8,
+    "median": 71.9,
+    "p75": 99.7,
+    "p90": 135.6,
+    "min": 18.2,
+    "max": 197.1
+   },
+   "Leju Kuavo": {
+    "n": 13,
+    "p10": 40.2,
+    "p25": 45.4,
+    "median": 60.4,
+    "p75": 66.8,
+    "p90": 90.4,
+    "min": 39.3,
+    "max": 97.2
+   },
+   "YAM": {
+    "n": 10,
+    "p10": -56.9,
+    "p25": -46.8,
+    "median": 6.2,
+    "p75": 21.6,
+    "p90": 22.9,
+    "min": -73.8,
+    "max": 25.6
+   },
+   "WidowX": {
+    "n": 7,
+    "p10": 20.6,
+    "p25": 37.0,
+    "median": 52.6,
+    "p75": 69.0,
+    "p90": 81.7,
+    "min": 16.8,
+    "max": 83.4
+   },
+   "Agilex Cobot Magic (ALOHA-type)": {
+    "n": 4,
+    "p10": -5.6,
+    "p25": -2.4,
+    "median": 13.2,
+    "p75": 27.5,
+    "p90": 28.5,
+    "min": -7.8,
+    "max": 29.1
+   },
+   "Unitree (guessed from name)": {
+    "n": 4,
+    "p10": -0.4,
+    "p25": 0.1,
+    "median": 65.8,
+    "p75": 132.6,
+    "p90": 135.3,
+    "min": -0.7,
+    "max": 137.0
+   },
+   "UR (guessed from name)": {
+    "n": 4,
+    "p10": 41.9,
+    "p25": 46.3,
+    "median": 69.0,
+    "p75": 90.9,
+    "p90": 93.8,
+    "min": 38.9,
+    "max": 95.7
+   },
+   "Unknown": {
+    "n": 4,
+    "p10": 9.7,
+    "p25": 24.5,
+    "median": 244.5,
+    "p75": 457.7,
+    "p90": 460.3,
+    "min": -0.2,
+    "max": 462.1
+   },
+   "OpenArm": {
+    "n": 3,
+    "p10": 41.5,
+    "p25": 48.0,
+    "median": 58.8,
+    "p75": 72.4,
+    "p90": 80.6,
+    "min": 37.2,
+    "max": 86.1
+   },
+   "LeKiwi": {
+    "n": 2,
+    "p10": 2.7,
+    "p25": 3.4,
+    "median": 4.5,
+    "p75": 5.6,
+    "p90": 6.3,
+    "min": 2.2,
+    "max": 6.8
+   },
+   "AgiBot": {
+    "n": 2,
+    "p10": 1.3,
+    "p25": 4.8,
+    "median": 10.7,
+    "p75": 16.6,
+    "p90": 20.1,
+    "min": -1.1,
+    "max": 22.5
+   },
+   "Google Robot": {
+    "n": 2,
+    "p10": 10.7,
+    "p25": 27.5,
+    "median": 55.6,
+    "p75": 83.6,
+    "p90": 100.4,
+    "min": -0.5,
+    "max": 111.6
+   },
+   "UR": {
+    "n": 2,
+    "p10": 87.3,
+    "p25": 88.0,
+    "median": 89.1,
+    "p75": 90.1,
+    "p90": 90.8,
+    "min": 86.9,
+    "max": 91.2
+   },
+   "Agilex Cobot Magic (ALOHA-type) (guessed from name)": {
+    "n": 2,
+    "p10": 1.8,
+    "p25": 2.6,
+    "median": 4.0,
+    "p75": 5.3,
+    "p90": 6.2,
+    "min": 1.2,
+    "max": 6.7
+   },
+   "ALOHA (guessed from name)": {
+    "n": 2,
+    "p10": -71.6,
+    "p25": -41.6,
+    "median": 8.2,
+    "p75": 58.1,
+    "p90": 88.1,
+    "min": -91.5,
+    "max": 108.0
+   },
+   "Koch": {
+    "n": 2,
+    "p10": 18.8,
+    "p25": 27.2,
+    "median": 41.2,
+    "p75": 55.2,
+    "p90": 63.6,
+    "min": 13.2,
+    "max": 69.2
+   },
+   "Stretch": {
+    "n": 1,
+    "p10": -7.1,
+    "p25": -7.1,
+    "median": -7.1,
+    "p75": -7.1,
+    "p90": -7.1,
+    "min": -7.1,
+    "max": -7.1
+   },
+   "Airbot": {
+    "n": 1,
+    "p10": 272.0,
+    "p25": 272.0,
+    "median": 272.0,
+    "p75": 272.0,
+    "p90": 272.0,
+    "min": 272.0,
+    "max": 272.0
+   }
+  },
+  "undetermined_reasons": {
+   "only 1-2 episodes (fewer than 3)": 50,
+   "low correlation": 45,
+   "episode too short / too few video frames": 4,
+   "peak at search edge": 3,
+   "no video change": 1,
+   "no motion": 1
+  },
+  "skip_reasons": {},
+  "largest": [
+   [
+    "lerobot/stanford_robocook",
+    "observation.images.image_1",
+    462.1,
+    2.311,
+    0.48,
+    "fixed"
+   ],
+   [
+    "lerobot/stanford_robocook",
+    "observation.images.image_2",
+    456.2,
+    2.281,
+    0.706,
+    "fixed"
+   ],
+   [
+    "BitRobot/berkeley-frodobots-lerobot-7k",
+    "observation.images.front",
+    329.7,
+    3.297,
+    0.421,
+    "fixed"
+   ],
+   [
+    "IPEC-COMMUNITY/taco_play_lerobot",
+    "observation.images.rgb_static",
+    328.6,
+    4.929,
+    0.523,
+    "fixed"
+   ],
+   [
+    "RoboCOIN/AI2_Alphabot_2_stamp_document",
+    "observation.images.cam_front_chest_rgb",
+    305.2,
+    9.155,
+    0.57,
+    "fixed"
+   ],
+   [
+    "RoboCOIN/Airbot_MMK2_organize_plate",
+    "observation.images.cam_left_wrist_rgb",
+    272.0,
+    8.159,
+    0.544,
+    "wrist"
+   ],
+   [
+    "zekaiwang/trex_dataset",
+    "observation.images.head_left",
+    -208.2,
+    -6.247,
+    0.604,
+    "fixed"
+   ],
+   [
+    "RoboCOIN/Galbot_G1_fold_clothes_1",
+    "observation.images.cam_left_wrist_rgb",
+    197.1,
+    5.914,
+    0.481,
+    "wrist"
+   ],
+   [
+    "RoboCOIN/AI2_Alphabot_2_stamp_document",
+    "observation.images.cam_left_wrist_rgb",
+    186.5,
+    5.595,
+    0.684,
+    "wrist"
+   ],
+   [
+    "Yeshun-weston/eval_so101_50ep_3m",
+    "observation.images.front",
+    149.9,
+    4.498,
+    0.548,
+    "fixed"
+   ],
+   [
+    "Hailey-5-2026/test3_20ep_20260910_112445",
+    "observation.images.front",
+    -146.7,
+    -4.401,
+    0.547,
+    "fixed"
+   ],
+   [
+    "CarolinePascal/grabette-april-tag-0",
+    "observation.images.right_cam0",
+    142.8,
+    7.139,
+    0.467,
+    "fixed"
+   ],
+   [
+    "unitreerobotics/G1_Dex3_ToastedBread_Dataset",
+    "observation.images.cam_left_high",
+    142.6,
+    4.277,
+    0.747,
+    "fixed"
+   ],
+   [
+    "zekaiwang/trex_dataset",
+    "observation.images.left_wrist",
+    137.7,
+    4.132,
+    0.591,
+    "wrist"
+   ],
+   [
+    "RoboCOIN/Galbot_G1_line_trash_can",
+    "observation.images.cam_right_head_rgb",
+    137.0,
+    4.109,
+    0.404,
+    "fixed"
+   ]
+  ],
+  "cam_pair_diff_ms": {
+   "n": 113,
+   "p10": 3.5,
+   "p25": 9.0,
+   "median": 23.6,
+   "p75": 41.2,
+   "p90": 64.5,
+   "min": 0.0,
+   "max": 345.9
+  },
+  "cam_pair_diff_top": [
+   [
+    "zekaiwang/trex_dataset",
+    345.9,
+    "observation.images.head_left",
+    -208.2,
+    "observation.images.left_wrist",
+    137.7
+   ],
+   [
+    "IPEC-COMMUNITY/taco_play_lerobot",
+    322.7,
+    "observation.images.rgb_static",
+    328.6,
+    "observation.images.rgb_gripper",
+    5.9
+   ],
+   [
+    "lerobot/aloha_static_battery",
+    199.5,
+    "observation.images.cam_high",
+    108.0,
+    "observation.images.cam_left_wrist",
+    -91.5
+   ],
+   [
+    "Hailey-5-2026/test3_20ep_20260910_112445",
+    182.4,
+    "observation.images.wrist",
+    35.7,
+    "observation.images.front",
+    -146.7
+   ],
+   [
+    "RoboCOIN/Galbot_G1_line_trash_can",
+    137.7,
+    "observation.images.cam_right_head_rgb",
+    137.0,
+    "observation.images.cam_right_wrist_rgb",
+    -0.7
+   ],
+   [
+    "RoboCOIN/AI2_Alphabot_2_stamp_document",
+    118.7,
+    "observation.images.cam_front_chest_rgb",
+    305.2,
+    "observation.images.cam_left_wrist_rgb",
+    186.5
+   ],
+   [
+    "RoboCOIN/Galbot_G1_fold_clothes_1",
+    97.4,
+    "observation.images.cam_front_head_rgb",
+    99.7,
+    "observation.images.cam_left_wrist_rgb",
+    197.1
+   ],
+   [
+    "AlexanderBravoWeber/Put_marker_in_box_20261005_123442",
+    93.4,
+    "observation.images.Wrist",
+    53.4,
+    "observation.images.Area",
+    -40.0
+   ],
+   [
+    "bdharva/so100_long_test",
+    79.3,
+    "observation.images.low",
+    44.4,
+    "observation.images.high",
+    123.7
+   ],
+   [
+    "alicheraghi/robot-arm",
+    69.8,
+    "observation.images.top",
+    52.7,
+    "observation.images.wrist",
+    122.5
+   ]
+  ]
+ },
+ "anomalies": {
+  "n": 197,
+  "any_flag": 125,
+  "by_flag": {
+   "repeated video frames while moving": 61,
+   "one-frame state spikes": 20,
+   "state copies action 1-2 frames earlier": 20,
+   "state dims never move": 15,
+   "state frozen while commanded": 14,
+   "state copies action": 12,
+   "episode stats mismatch": 7,
+   "black frames": 5,
+   "video frames != data rows": 4,
+   "quaternion sign flips": 2,
+   "rows without a video frame": 1,
+   "dropped timestamps": 1
+  },
+  "examples": {
+   "state dims never move": [
+    "08semi/tika1",
+    "ConnorJiang/qg_act_rm75_to_seal",
+    "GT-111/agibotworld_alpha_v3_eef",
+    "IPEC-COMMUNITY/language_table_lerobot",
+    "IPEC-COMMUNITY/roboturk_lerobot",
+    "Jasonstephane/diffusion_of_scissor_to_test_the_cube10"
+   ],
+   "repeated video frames while moving": [
+    "08semi/tika1",
+    "AlexanderBravoWeber/Put_marker_in_box_20261005_123442",
+    "AnonymousMouse404/Red_domino2_20260629_140019",
+    "AutoRLBench/armnet_c01n-rlt5k-20261122_train_92",
+    "AutoRLBench/armnet_c03-dsrl-20261119b_train_200",
+    "BitRobot/HIW-500-LeRobot"
+   ],
+   "state frozen while commanded": [
+    "AutoRLBench/armnet_c01n-rlt5k-20261122_train_92",
+    "AutoRLBench/armnet_c03-dsrl-20261119b_train_200",
+    "CarolinePascal/grabette-april-tag-0",
+    "Jasonstephane/diffusion_of_scissor_to_test_the_cube10",
+    "JongwonP/so101_test2",
+    "Leberkaesweckle/Drop_orange_block_into_green_basket_SO101_NCT_6"
+   ],
+   "one-frame state spikes": [
+    "BitRobot/HIW-500-LeRobot",
+    "BitRobot/berkeley-frodobots-lerobot-7k",
+    "LennartMnd/first_record",
+    "RoboCOIN/AI2_Alphabot_2_pick_stirring_rod",
+    "RoboCOIN/Galbot_G1_bag_table_trash_1",
+    "RoboCOIN/Galbot_G1_line_trash_can"
+   ],
+   "state copies action": [
+    "ConnorJiang/qg_act_rm75_to_seal",
+    "RoboCOIN/Agilex_Cobot_Magic_fold_towel_brown",
+    "RoboCOIN/Agilex_Cobot_Magic_heat_burger",
+    "RoboCOIN/Agilex_Cobot_Magic_heat_sandwich",
+    "RoboCOIN/Agilex_Cobot_Magic_make_sandwiche",
+    "RoboCOIN/Agilex_Cobot_Magic_place_towel_flat"
+   ],
+   "state copies action 1-2 frames earlier": [
+    "GT-111/agibotworld_alpha_v3_eef",
+    "RoboCOIN/AI2_Alphabot_2_arrange_teaset",
+    "RoboCOIN/AI2_Alphabot_2_clink_glasses",
+    "RoboCOIN/AI2_Alphabot_2_heat_test_tube",
+    "RoboCOIN/AI2_Alphabot_2_insert_hose_into_hole",
+    "RoboCOIN/AI2_Alphabot_2_insert_straw"
+   ],
+   "black frames": [
+    "IPEC-COMMUNITY/bridge_orig_lerobot",
+    "Qu3tzal/bridgev2",
+    "adityx23/Pi-Atlas-Full",
+    "jesbu1/bridge_v2_lerobot",
+    "lerobot/FineART"
+   ],
+   "quaternion sign flips": [
+    "IPEC-COMMUNITY/fractal20220817_data_lerobot",
+    "IPEC-COMMUNITY/furniture_bench_dataset_lerobot"
+   ],
+   "episode stats mismatch": [
+    "RoboCOIN/Agilex_Cobot_Magic_fold_towel_brown",
+    "RoboCOIN/Agilex_Cobot_Magic_heat_burger",
+    "RoboCOIN/Agilex_Cobot_Magic_heat_sandwich",
+    "RoboCOIN/Agilex_Cobot_Magic_make_sandwiche",
+    "RoboCOIN/Agilex_Cobot_Magic_place_towel_flat",
+    "RoboCOIN/Agilex_Cobot_Magic_storage_towel"
+   ],
+   "video frames != data rows": [
+    "alicheraghi/robot-arm",
+    "andnetdeboer/Move_The_Pepsi_Box_gripper_measured_lead6_inpainted",
+    "luckyrobots/so100_pickandplace_teleop",
+    "periphanes/droid_filter_lerobot"
+   ],
+   "rows without a video frame": [
+    "periphanes/droid_filter_lerobot"
+   ],
+   "dropped timestamps": [
+    "periphanes/droid_filter_lerobot"
+   ]
+  },
+  "state_repeat_frac": {
+   "n": 197,
+   "p10": 0.0,
+   "p25": 0.001,
+   "median": 0.067,
+   "p75": 0.254,
+   "p90": 0.466,
+   "min": 0.0,
+   "max": 1.0
+  },
+  "state_repeat_gt_30pct": [
+   [
+    "IPEC-COMMUNITY/roboturk_lerobot",
+    1.0
+   ],
+   [
+    "sakufff/so100_test_2",
+    0.8862
+   ],
+   [
+    "Waffle0829/lekiwi_spin_cycle",
+    0.741
+   ],
+   [
+    "naosu00roboma/so101_pick_place",
+    0.7356
+   ],
+   [
+    "brandonyang/robot-umi-lidar3d-e2e",
+    0.6715
+   ],
+   [
+    "RoboCOIN/Agilex_Cobot_Magic_storage_towel",
+    0.6382
+   ],
+   [
+    "CelerySticks/TracingCurvedTouchingDatatest_20260825_180507",
+    0.6346
+   ],
+   [
+    "RoboCOIN/Agilex_Cobot_Magic_fold_towel_brown",
+    0.601
+   ],
+   [
+    "Jasonstephane/diffusion_of_scissor_to_test_the_cube10",
+    0.5938
+   ],
+   [
+    "RoboCOIN/Agilex_Cobot_Magic_sweep_coffee_beans",
+    0.5454
+   ],
+   [
+    "RoboCOIN/Agilex_Cobot_Magic_place_towel_flat",
+    0.5436
+   ],
+   [
+    "spracklen/record-test",
+    0.5393
+   ],
+   [
+    "campa-rabb/so100_50ep",
+    0.5199
+   ],
+   [
+    "VMuccio/blue_cube_g_20260925_103409",
+    0.505
+   ],
+   [
+    "JongwonP/so101_test2",
+    0.4963
+   ]
+  ]
+ },
+ "spikes": [
+  {
+   "repo": "IPEC-COMMUNITY/furniture_bench_dataset_lerobot",
+   "count": 0,
+   "quat_flips": 261,
+   "by_dim": {},
+   "example": null
+  },
+  {
+   "repo": "IPEC-COMMUNITY/fractal20220817_data_lerobot",
+   "count": 0,
+   "quat_flips": 20,
+   "by_dim": {},
+   "example": null
+  },
+  {
+   "repo": "robot-lev/reassemble",
+   "count": 564,
+   "quat_flips": 0,
+   "by_dim": {
+    "14": 486,
+    "19": 46,
+    "18": 18,
+    "34": 4,
+    "20": 3,
+    "30": 2
+   },
+   "example": [
+    "14",
+    {
+     "ep": 0,
+     "frame": 782,
+     "values": [
+      -0.771,
+      0.3002,
+      -0.8702
+     ],
+     "range_p1_p99": 4.9393,
+     "typical_step": 0.10315
+    }
+   ]
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_bag_table_trash_1",
+   "count": 414,
+   "quat_flips": 0,
+   "by_dim": {
+    "base_vel_angular_z_rad_s": 136,
+    "base_vel_x_m_s": 127,
+    "base_vel_y_m_s": 126,
+    "torso_joint_5_rad": 19,
+    "torso_joint_4_rad": 5,
+    "torso_joint_3_rad": 1
+   },
+   "example": [
+    "base_vel_angular_z_rad_s",
+    {
+     "ep": 398,
+     "frame": 52,
+     "values": [
+      0.0053,
+      0.0187,
+      0.0045
+     ],
+     "range_p1_p99": 0.05,
+     "typical_step": 0.0005
+    }
+   ]
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_13",
+   "count": 104,
+   "quat_flips": 0,
+   "by_dim": {
+    "head_joint_2_rad": 102,
+    "left_leg_joint_4_rad": 1,
+    "right_leg_joint_5_rad": 1
+   },
+   "example": [
+    "head_joint_2_rad",
+    {
+     "ep": 26,
+     "frame": 160,
+     "values": [
+      -0.0011,
+      -0.0008,
+      -0.0011
+     ],
+     "range_p1_p99": 0.0019,
+     "typical_step": 0.0
+    }
+   ]
+  },
+  {
+   "repo": "BitRobot/HIW-500-LeRobot",
+   "count": 89,
+   "quat_flips": 0,
+   "by_dim": {
+    "kLeftAnkleRoll.q": 35,
+    "kRightAnkleRoll.q": 28,
+    "kRightHipYaw.q": 22,
+    "kRightHipRoll.q": 2,
+    "kWaistRoll.q": 1,
+    "kLeftHipRoll.q": 1
+   },
+   "example": [
+    "kLeftAnkleRoll.q",
+    {
+     "ep": 0,
+     "frame": 388,
+     "values": [
+      0.118,
+      0.1732,
+      0.124
+     ],
+     "range_p1_p99": 0.2247,
+     "typical_step": 0.00034
+    }
+   ]
+  },
+  {
+   "repo": "lerobot/xarm_push_medium",
+   "count": 46,
+   "quat_flips": 0,
+   "by_dim": {
+    "motor_3": 45,
+    "motor_1": 1
+   },
+   "example": [
+    "motor_3",
+    {
+     "ep": 1,
+     "frame": 1,
+     "values": [
+      0.8514,
+      0.8384,
+      0.849
+     ],
+     "range_p1_p99": 0.0245,
+     "typical_step": 0.00021
+    }
+   ]
+  },
+  {
+   "repo": "BitRobot/berkeley-frodobots-lerobot-7k",
+   "count": 41,
+   "quat_flips": 0,
+   "by_dim": {
+    "accelerometer_x": 16,
+    "wheel_rpm_2": 8,
+    "wheel_rpm_0": 6,
+    "wheel_rpm_1": 5,
+    "wheel_rpm_3": 4,
+    "accelerometer_y": 1
+   },
+   "example": [
+    "accelerometer_x",
+    {
+     "ep": 3,
+     "frame": 1682,
+     "values": [
+      0.7082,
+      -0.3104,
+      0.816
+     ],
+     "range_p1_p99": 2.655,
+     "typical_step": 0.08367
+    }
+   ]
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_line_trash_can",
+   "count": 29,
+   "quat_flips": 0,
+   "by_dim": {
+    "torso_joint_5_rad": 24,
+    "torso_joint_4_rad": 5
+   },
+   "example": [
+    "torso_joint_5_rad",
+    {
+     "ep": 18,
+     "frame": 61,
+     "values": [
+      0.0003,
+      0.0017,
+      0.0002
+     ],
+     "range_p1_p99": 0.001,
+     "typical_step": 4e-05
+    }
+   ]
+  },
+  {
+   "repo": "rbtrprjkt/L-shape-tracing",
+   "count": 21,
+   "quat_flips": 0,
+   "by_dim": {
+    "left_carriage_joint.eff": 6,
+    "joint_2.eff": 5,
+    "joint_5.eff": 5,
+    "joint_4.vel": 2,
+    "joint_1.vel": 1,
+    "joint_3.eff": 1
+   },
+   "example": [
+    "left_carriage_joint.eff",
+    {
+     "ep": 2,
+     "frame": 202,
+     "values": [
+      -69.5389,
+      -183.0339,
+      -50.4681
+     ],
+     "range_p1_p99": 96.2847,
+     "typical_step": 0.93029
+    }
+   ]
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_load_floor_trash_3",
+   "count": 20,
+   "quat_flips": 0,
+   "by_dim": {
+    "torso_joint_5_rad": 20
+   },
+   "example": [
+    "torso_joint_5_rad",
+    {
+     "ep": 153,
+     "frame": 96,
+     "values": [
+      0.0006,
+      -0.0001,
+      0.0005
+     ],
+     "range_p1_p99": 0.0017,
+     "typical_step": 5e-05
+    }
+   ]
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_moving_parts_2",
+   "count": 13,
+   "quat_flips": 0,
+   "by_dim": {
+    "right_leg_joint_1_rad": 8,
+    "left_leg_joint_1_rad": 1,
+    "left_leg_joint_5_rad": 1,
+    "right_leg_joint_6_rad": 1,
+    "left_leg_joint_4_rad": 1,
+    "right_leg_joint_4_rad": 1
+   },
+   "example": [
+    "right_leg_joint_1_rad",
+    {
+     "ep": 0,
+     "frame": 1882,
+     "values": [
+      -0.0644,
+      -0.0786,
+      -0.0657
+     ],
+     "range_p1_p99": 0.0646,
+     "typical_step": 0.0011
+    }
+   ]
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_moving_parts_3",
+   "count": 5,
+   "quat_flips": 0,
+   "by_dim": {
+    "right_leg_joint_1_rad": 3,
+    "right_leg_joint_4_rad": 1,
+    "head_joint_2_rad": 1
+   },
+   "example": [
+    "right_leg_joint_1_rad",
+    {
+     "ep": 139,
+     "frame": 477,
+     "values": [
+      0.0001,
+      0.0136,
+      -0.0009
+     ],
+     "range_p1_p99": 0.0617,
+     "typical_step": 0.00118
+    }
+   ]
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_12",
+   "count": 5,
+   "quat_flips": 0,
+   "by_dim": {
+    "left_hand_joint_1_rad": 1,
+    "left_hand_joint_3_rad": 1,
+    "left_hand_joint_4_rad": 1,
+    "left_hand_joint_5_rad": 1,
+    "left_hand_joint_6_rad": 1
+   },
+   "example": [
+    "left_hand_joint_1_rad",
+    {
+     "ep": 340,
+     "frame": 581,
+     "values": [
+      1.6406,
+      0.9774,
+      1.5184
+     ],
+     "range_p1_p99": 1.7453,
+     "typical_step": 0.03491
+    }
+   ]
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_15",
+   "count": 5,
+   "quat_flips": 0,
+   "by_dim": {
+    "left_leg_joint_5_rad": 2,
+    "left_leg_joint_6_rad": 1,
+    "right_leg_joint_5_rad": 1,
+    "right_leg_joint_6_rad": 1
+   },
+   "example": [
+    "left_leg_joint_5_rad",
+    {
+     "ep": 341,
+     "frame": 747,
+     "values": [
+      -0.4602,
+      -0.3736,
+      -0.4436
+     ],
+     "range_p1_p99": 0.104,
+     "typical_step": 0.0
+    }
+   ]
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_moving_parts_1",
+   "count": 4,
+   "quat_flips": 0,
+   "by_dim": {
+    "left_leg_joint_5_rad": 2,
+    "right_leg_joint_5_rad": 1,
+    "left_leg_joint_1_rad": 1
+   },
+   "example": [
+    "left_leg_joint_5_rad",
+    {
+     "ep": 239,
+     "frame": 4485,
+     "values": [
+      -0.4961,
+      -0.6292,
+      -0.4898
+     ],
+     "range_p1_p99": 0.2842,
+     "typical_step": 0.00256
+    }
+   ]
+  },
+  {
+   "repo": "LennartMnd/first_record",
+   "count": 1,
+   "quat_flips": 0,
+   "by_dim": {
+    "x.vel": 1
+   },
+   "example": [
+    "x.vel",
+    {
+     "ep": 1,
+     "frame": 151,
+     "values": [
+      -0.0133,
+      -0.0709,
+      -0.0266
+     ],
+     "range_p1_p99": 0.2033,
+     "typical_step": 0.00221
+    }
+   ]
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_pick_stirring_rod",
+   "count": 1,
+   "quat_flips": 0,
+   "by_dim": {
+    "left_arm_joint_4_rad": 1
+   },
+   "example": [
+    "left_arm_joint_4_rad",
+    {
+     "ep": 221,
+     "frame": 166,
+     "values": [
+      -1.4121,
+      -1.4117,
+      -1.412
+     ],
+     "range_p1_p99": 0.0001,
+     "typical_step": 2e-05
+    }
+   ]
+  },
+  {
+   "repo": "RoboCOIN/Unitree_G1edu_u3_pour_drink",
+   "count": 1,
+   "quat_flips": 0,
+   "by_dim": {
+    "left_hand_joint_3_rad": 1
+   },
+   "example": [
+    "left_hand_joint_3_rad",
+    {
+     "ep": 902,
+     "frame": 933,
+     "values": [
+      0.4373,
+      1.4245,
+      0.4402
+     ],
+     "range_p1_p99": 0.7009,
+     "typical_step": 0.00427
+    }
+   ]
+  },
+  {
+   "repo": "adityx23/Pi-Atlas-Full",
+   "count": 1,
+   "quat_flips": 0,
+   "by_dim": {
+    "enc_vel.wz": 1
+   },
+   "example": [
+    "enc_vel.wz",
+    {
+     "ep": 1316,
+     "frame": 109,
+     "values": [
+      -0.0947,
+      -0.1828,
+      -0.0964
+     ],
+     "range_p1_p99": 0.3395,
+     "typical_step": 0.00071
+    }
+   ]
+  },
+  {
+   "repo": "naavox/move_clutter_combined_384_2",
+   "count": 1,
+   "quat_flips": 0,
+   "by_dim": {
+    "vel_y": 1
+   },
+   "example": [
+    "vel_y",
+    {
+     "ep": 14,
+     "frame": 360,
+     "values": [
+      -1.0898,
+      -1.2355,
+      -1.0939
+     ],
+     "range_p1_p99": 0.6808,
+     "typical_step": 0.00156
+    }
+   ]
+  },
+  {
+   "repo": "nkmurst/rollout_openarm-inference_grootN17_20260726_193130",
+   "count": 1,
+   "quat_flips": 0,
+   "by_dim": {
+    "right_gripper.pos": 1
+   },
+   "example": [
+    "right_gripper.pos",
+    {
+     "ep": 0,
+     "frame": 108,
+     "values": [
+      -1.2568,
+      -11.3547,
+      -1.8251
+     ],
+     "range_p1_p99": 37.5059,
+     "typical_step": 0.02186
+    }
+   ]
+  }
+ ],
+ "dup_ratio": [
+  {
+   "repo": "IPEC-COMMUNITY/bridge_orig_lerobot",
+   "cam": "image_3",
+   "ratio": 0.7678,
+   "dup_frac_all": 0.7467,
+   "black": 688
+  },
+  {
+   "repo": "IPEC-COMMUNITY/bridge_orig_lerobot",
+   "cam": "image_2",
+   "ratio": 0.4532,
+   "dup_frac_all": 0.4397,
+   "black": 405
+  },
+  {
+   "repo": "Qu3tzal/bridgev2",
+   "cam": "image_1",
+   "ratio": 0.4532,
+   "dup_frac_all": 0.4407,
+   "black": 427
+  },
+  {
+   "repo": "jesbu1/bridge_v2_lerobot",
+   "cam": "image_1",
+   "ratio": 0.4532,
+   "dup_frac_all": 0.4407,
+   "black": 427
+  },
+  {
+   "repo": "naavox/move_clutter_combined_384_2",
+   "cam": "overhead_camera",
+   "ratio": 0.4286,
+   "dup_frac_all": 0.4324,
+   "black": 0
+  },
+  {
+   "repo": "salmonHan/record-test_20260528_012035",
+   "cam": "front",
+   "ratio": 0.321,
+   "dup_frac_all": 0.3333,
+   "black": 0
+  },
+  {
+   "repo": "Qipei/Task_woodjoint_connect_sheet_10",
+   "cam": "cam_high",
+   "ratio": 0.3085,
+   "dup_frac_all": 0.3344,
+   "black": 0
+  },
+  {
+   "repo": "Qipei/Task_data_scaling03_06",
+   "cam": "cam_high",
+   "ratio": 0.3056,
+   "dup_frac_all": 0.2956,
+   "black": 0
+  },
+  {
+   "repo": "Qipei/Task_data_scaling03_06",
+   "cam": "cam_left_wrist",
+   "ratio": 0.2955,
+   "dup_frac_all": 0.2975,
+   "black": 0
+  },
+  {
+   "repo": "Qipei/Task_woodjoint_connect_sheet_10",
+   "cam": "cam_left_wrist",
+   "ratio": 0.2848,
+   "dup_frac_all": 0.2926,
+   "black": 0
+  },
+  {
+   "repo": "robot-learning-group47/eval_try_step7000_red",
+   "cam": "camera1",
+   "ratio": 0.2667,
+   "dup_frac_all": 0.2888,
+   "black": 0
+  },
+  {
+   "repo": "Jasonstephane/diffusion_of_scissor_to_test_the_cube10",
+   "cam": "tuy",
+   "ratio": 0.2615,
+   "dup_frac_all": 0.3039,
+   "black": 0
+  },
+  {
+   "repo": "aaron-ser/so101-rover-dataset",
+   "cam": "orbbec",
+   "ratio": 0.2446,
+   "dup_frac_all": 0.3212,
+   "black": 0
+  },
+  {
+   "repo": "Yeshun-weston/eval_so101_50ep_3m",
+   "cam": "front",
+   "ratio": 0.2422,
+   "dup_frac_all": 0.2458,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/aloha_static_coffee",
+   "cam": "cam_high",
+   "ratio": 0.2294,
+   "dup_frac_all": 0.2788,
+   "black": 0
+  },
+  {
+   "repo": "lerobot-data-collection/level1_rac2_rtc_s2_1",
+   "cam": "left_wrist",
+   "ratio": 0.2289,
+   "dup_frac_all": 0.2303,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/aloha_static_battery",
+   "cam": "cam_high",
+   "ratio": 0.2229,
+   "dup_frac_all": 0.2797,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/aloha_static_cups_open",
+   "cam": "cam_high",
+   "ratio": 0.2097,
+   "dup_frac_all": 0.2565,
+   "black": 0
+  },
+  {
+   "repo": "lerobot-data-collection/level1_rac2_rtc_s2_1",
+   "cam": "base",
+   "ratio": 0.1828,
+   "dup_frac_all": 0.2023,
+   "black": 0
+  },
+  {
+   "repo": "Hailey-5-2026/test3_20ep_20260910_112445",
+   "cam": "wrist",
+   "ratio": 0.1709,
+   "dup_frac_all": 0.1304,
+   "black": 0
+  },
+  {
+   "repo": "Hailey-5-2026/test3_20ep_20260910_112445",
+   "cam": "front",
+   "ratio": 0.1709,
+   "dup_frac_all": 0.1765,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/svla_so100_pickplace",
+   "cam": "top",
+   "ratio": 0.167,
+   "dup_frac_all": 0.1649,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/svla_so100_stacking",
+   "cam": "top",
+   "ratio": 0.1656,
+   "dup_frac_all": 0.1641,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/svla_so100_stacking",
+   "cam": "wrist",
+   "ratio": 0.1653,
+   "dup_frac_all": 0.1645,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/svla_so100_pickplace",
+   "cam": "wrist",
+   "ratio": 0.1647,
+   "dup_frac_all": 0.164,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/aloha_mobile_cabinet",
+   "cam": "cam_high",
+   "ratio": 0.1558,
+   "dup_frac_all": 0.1688,
+   "black": 0
+  },
+  {
+   "repo": "Waffle0829/lekiwi_spin_cycle",
+   "cam": "front",
+   "ratio": 0.1538,
+   "dup_frac_all": 0.4484,
+   "black": 0
+  },
+  {
+   "repo": "ranjith3567/pick_Blue_cube_v2_20261009_221040",
+   "cam": "Right",
+   "ratio": 0.1535,
+   "dup_frac_all": 0.168,
+   "black": 0
+  },
+  {
+   "repo": "kivod/eval_act_pruned50",
+   "cam": "phone",
+   "ratio": 0.1523,
+   "dup_frac_all": 0.1937,
+   "black": 0
+  },
+  {
+   "repo": "M3thRocks/so101_test_bi99",
+   "cam": "front",
+   "ratio": 0.1383,
+   "dup_frac_all": 0.1811,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/high_quality_folding",
+   "cam": "left_wrist",
+   "ratio": 0.1278,
+   "dup_frac_all": 0.1543,
+   "black": 0
+  },
+  {
+   "repo": "software-pathon-ai/moose",
+   "cam": "phone",
+   "ratio": 0.1234,
+   "dup_frac_all": 0.111,
+   "black": 0
+  },
+  {
+   "repo": "bskim92/record-test",
+   "cam": "front",
+   "ratio": 0.1164,
+   "dup_frac_all": 0.1302,
+   "black": 0
+  },
+  {
+   "repo": "adrfm/sort_b601_20260827_151452",
+   "cam": "side",
+   "ratio": 0.1092,
+   "dup_frac_all": 0.0782,
+   "black": 0
+  },
+  {
+   "repo": "adityx23/Pi-Atlas-Full",
+   "cam": "left_gripper",
+   "ratio": 0.1066,
+   "dup_frac_all": 0.1077,
+   "black": 1229
+  },
+  {
+   "repo": "DanqingZ/so100_test_yellow_cuboid_1",
+   "cam": "phone",
+   "ratio": 0.1034,
+   "dup_frac_all": 0.0998,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/high_quality_folding",
+   "cam": "base",
+   "ratio": 0.1034,
+   "dup_frac_all": 0.1086,
+   "black": 0
+  },
+  {
+   "repo": "MrPsarik/rollout_SortToy_20260527_143413_20260610_150138",
+   "cam": "top",
+   "ratio": 0.0971,
+   "dup_frac_all": 0.1541,
+   "black": 0
+  },
+  {
+   "repo": "ranjith3567/pick_Blue_cube_v2_20261009_221040",
+   "cam": "Left",
+   "ratio": 0.0908,
+   "dup_frac_all": 0.1047,
+   "black": 0
+  },
+  {
+   "repo": "naosu00roboma/so101_pick_place",
+   "cam": "front",
+   "ratio": 0.0892,
+   "dup_frac_all": 0.1196,
+   "black": 0
+  },
+  {
+   "repo": "continuallearning/eval_dit_posttrainv2_clare_dit_0_2_real_4_on_real_4_seed1000",
+   "cam": "primary",
+   "ratio": 0.0838,
+   "dup_frac_all": 0.1123,
+   "black": 0
+  },
+  {
+   "repo": "AutoRLBench/armnet_c03-dsrl-20261119b_train_200",
+   "cam": "wrist",
+   "ratio": 0.0734,
+   "dup_frac_all": 0.1202,
+   "black": 0
+  },
+  {
+   "repo": "andnetdeboer/Move_The_Pepsi_Box_gripper_measured_lead6_inpainted",
+   "cam": "right",
+   "ratio": 0.0716,
+   "dup_frac_all": 0.0805,
+   "black": 0
+  },
+  {
+   "repo": "AutoRLBench/armnet_c01n-rlt5k-20261122_train_92",
+   "cam": "wrist",
+   "ratio": 0.0677,
+   "dup_frac_all": 0.09,
+   "black": 0
+  },
+  {
+   "repo": "nkmurst/rollout_openarm-inference_grootN17_20260726_193130",
+   "cam": "front",
+   "ratio": 0.0647,
+   "dup_frac_all": 0.0864,
+   "black": 0
+  },
+  {
+   "repo": "radioKale/lerobot_cr_00",
+   "cam": "side",
+   "ratio": 0.0632,
+   "dup_frac_all": 0.2336,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_move_object",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0624,
+   "dup_frac_all": 0.0621,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/aloha_static_coffee",
+   "cam": "cam_left_wrist",
+   "ratio": 0.0592,
+   "dup_frac_all": 0.1231,
+   "black": 0
+  },
+  {
+   "repo": "ant0nh/test_20260529_025117",
+   "cam": "wrist",
+   "ratio": 0.058,
+   "dup_frac_all": 0.2259,
+   "black": 0
+  },
+  {
+   "repo": "andnetdeboer/Move_The_Pepsi_Box_gripper_measured_lead6_inpainted",
+   "cam": "left",
+   "ratio": 0.0573,
+   "dup_frac_all": 0.0732,
+   "black": 0
+  },
+  {
+   "repo": "bdharva/so100_long_test",
+   "cam": "low",
+   "ratio": 0.0531,
+   "dup_frac_all": 0.1339,
+   "black": 0
+  },
+  {
+   "repo": "Lima-WU/bi_so101_towel_fold_20261029_203938",
+   "cam": "camera2",
+   "ratio": 0.0518,
+   "dup_frac_all": 0.1584,
+   "black": 0
+  },
+  {
+   "repo": "robot-lev/reassemble",
+   "cam": "hand",
+   "ratio": 0.0515,
+   "dup_frac_all": 0.0873,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/aloha_static_battery",
+   "cam": "cam_left_wrist",
+   "ratio": 0.0476,
+   "dup_frac_all": 0.0993,
+   "black": 0
+  },
+  {
+   "repo": "AutoRLBench/armnet_c01n-rlt5k-20261122_train_92",
+   "cam": "front",
+   "ratio": 0.0432,
+   "dup_frac_all": 0.1107,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/abc_130k_v3_smoke",
+   "cam": "top",
+   "ratio": 0.0389,
+   "dup_frac_all": 0.1327,
+   "black": 0
+  },
+  {
+   "repo": "unitreerobotics/G1_Dex3_ToastedBread_Dataset",
+   "cam": "cam_left_wrist",
+   "ratio": 0.0363,
+   "dup_frac_all": 0.071,
+   "black": 0
+  },
+  {
+   "repo": "yingliu-data/so101_Da_Pinchi_draw",
+   "cam": "phone",
+   "ratio": 0.0362,
+   "dup_frac_all": 0.0613,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/utaustin_mutex_lerobot",
+   "cam": "image",
+   "ratio": 0.0351,
+   "dup_frac_all": 0.0321,
+   "black": 0
+  },
+  {
+   "repo": "radioKale/lerobot_cr_00",
+   "cam": "top",
+   "ratio": 0.0335,
+   "dup_frac_all": 0.1778,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/abc_130k_v3_train",
+   "cam": "top",
+   "ratio": 0.0332,
+   "dup_frac_all": 0.1562,
+   "black": 0
+  },
+  {
+   "repo": "Jingyi-Z/two_finger_test_20260807_184633",
+   "cam": "top",
+   "ratio": 0.0301,
+   "dup_frac_all": 0.1528,
+   "black": 0
+  },
+  {
+   "repo": "Jingyi-Z/two_finger_test_20260807_184633",
+   "cam": "wrist",
+   "ratio": 0.0301,
+   "dup_frac_all": 0.1371,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/furniture_bench_dataset_lerobot",
+   "cam": "image",
+   "ratio": 0.0283,
+   "dup_frac_all": 0.0209,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/furniture_bench_dataset_lerobot",
+   "cam": "wrist_image",
+   "ratio": 0.0283,
+   "dup_frac_all": 0.021,
+   "black": 0
+  },
+  {
+   "repo": "JulianRHuggingFace/cube_stacking_3_20260730_173856",
+   "cam": "hand cam",
+   "ratio": 0.0281,
+   "dup_frac_all": 0.0772,
+   "black": 0
+  },
+  {
+   "repo": "AlexanderBravoWeber/Put_marker_in_box_20261005_123442",
+   "cam": "Area",
+   "ratio": 0.0279,
+   "dup_frac_all": 0.0495,
+   "black": 0
+  },
+  {
+   "repo": "AutoRLBench/armnet_c03-dsrl-20261119b_train_200",
+   "cam": "front",
+   "ratio": 0.0275,
+   "dup_frac_all": 0.1147,
+   "black": 0
+  },
+  {
+   "repo": "vlasil/eval_pi05_base_Put_the_bowl_on_the_plate_1210",
+   "cam": "top",
+   "ratio": 0.0273,
+   "dup_frac_all": 0.048,
+   "black": 0
+  },
+  {
+   "repo": "bdharva/so100_long_test",
+   "cam": "high",
+   "ratio": 0.0268,
+   "dup_frac_all": 0.0882,
+   "black": 0
+  },
+  {
+   "repo": "yingliu-data/so101_Da_Pinchi_draw",
+   "cam": "wrist",
+   "ratio": 0.0268,
+   "dup_frac_all": 0.0305,
+   "black": 0
+  },
+  {
+   "repo": "ilBiondo06/eval_act_so100_movella_prova",
+   "cam": "side",
+   "ratio": 0.0264,
+   "dup_frac_all": 0.0204,
+   "black": 0
+  },
+  {
+   "repo": "nkmurst/rollout_openarm-inference_grootN17_20260726_193130",
+   "cam": "left_wrist",
+   "ratio": 0.0235,
+   "dup_frac_all": 0.0182,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_fold_towel_brown",
+   "cam": "cam_right_wrist_rgb",
+   "ratio": 0.0232,
+   "dup_frac_all": 0.1857,
+   "black": 0
+  },
+  {
+   "repo": "yinxinyuchen/so101-cyxy-record-v10",
+   "cam": "wrist",
+   "ratio": 0.0226,
+   "dup_frac_all": 0.0344,
+   "black": 0
+  },
+  {
+   "repo": "CelerySticks/TracingCurvedTouchingDatatest_20260825_180507",
+   "cam": "camera1",
+   "ratio": 0.0225,
+   "dup_frac_all": 0.2608,
+   "black": 0
+  },
+  {
+   "repo": "xsatvik/mixer_on_off",
+   "cam": "laptop",
+   "ratio": 0.0223,
+   "dup_frac_all": 0.02,
+   "black": 0
+  },
+  {
+   "repo": "08semi/tika1",
+   "cam": "wrist",
+   "ratio": 0.0222,
+   "dup_frac_all": 0.0161,
+   "black": 0
+  },
+  {
+   "repo": "AnonymousMouse404/Red_domino2_20260629_140019",
+   "cam": "wrist",
+   "ratio": 0.0221,
+   "dup_frac_all": 0.021,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/aloha_mobile_cabinet",
+   "cam": "cam_left_wrist",
+   "ratio": 0.0216,
+   "dup_frac_all": 0.0511,
+   "black": 0
+  },
+  {
+   "repo": "nicolasjjj/desk-cleaning-cap-checkerboard",
+   "cam": "top",
+   "ratio": 0.0215,
+   "dup_frac_all": 0.0579,
+   "black": 0
+  },
+  {
+   "repo": "nicolasjjj/desk-cleaning-cap-checkerboard",
+   "cam": "wrist",
+   "ratio": 0.0213,
+   "dup_frac_all": 0.0232,
+   "black": 0
+  },
+  {
+   "repo": "BitRobot/HIW-500-LeRobot",
+   "cam": "left_wrist",
+   "ratio": 0.0209,
+   "dup_frac_all": 0.0429,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/aloha_static_cups_open",
+   "cam": "cam_left_wrist",
+   "ratio": 0.0198,
+   "dup_frac_all": 0.0661,
+   "black": 0
+  },
+  {
+   "repo": "kivod/eval_act_pruned50",
+   "cam": "laptop",
+   "ratio": 0.0195,
+   "dup_frac_all": 0.0239,
+   "black": 0
+  },
+  {
+   "repo": "robot-lev/reassemble",
+   "cam": "hama1",
+   "ratio": 0.0195,
+   "dup_frac_all": 0.1378,
+   "black": 0
+  },
+  {
+   "repo": "M3thRocks/so101_test_bi99",
+   "cam": "left_wrist",
+   "ratio": 0.0193,
+   "dup_frac_all": 0.0347,
+   "black": 0
+  },
+  {
+   "repo": "VMuccio/blue_cube_g_20260925_103409",
+   "cam": "front",
+   "ratio": 0.0186,
+   "dup_frac_all": 0.1156,
+   "black": 0
+  },
+  {
+   "repo": "Lima-WU/bi_so101_towel_fold_20261029_203938",
+   "cam": "camera1",
+   "ratio": 0.0182,
+   "dup_frac_all": 0.1192,
+   "black": 0
+  },
+  {
+   "repo": "CelerySticks/TracingCurvedTouchingDatatest_20260825_180507",
+   "cam": "camera2",
+   "ratio": 0.018,
+   "dup_frac_all": 0.1932,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/abc_130k_v3_smoke",
+   "cam": "left_wrist",
+   "ratio": 0.0178,
+   "dup_frac_all": 0.0193,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/abc_130k_v3_train",
+   "cam": "left_wrist",
+   "ratio": 0.0171,
+   "dup_frac_all": 0.0719,
+   "black": 0
+  },
+  {
+   "repo": "xsatvik/mixer_on_off",
+   "cam": "phone",
+   "ratio": 0.0171,
+   "dup_frac_all": 0.0148,
+   "black": 0
+  },
+  {
+   "repo": "unitreerobotics/G1_Dex3_ToastedBread_Dataset",
+   "cam": "cam_left_high",
+   "ratio": 0.0165,
+   "dup_frac_all": 0.022,
+   "black": 0
+  },
+  {
+   "repo": "seriintan/rollout_eval_multi_task_dit_frazier_rotate_orientation_20260908_143040",
+   "cam": "front",
+   "ratio": 0.0159,
+   "dup_frac_all": 0.019,
+   "black": 0
+  },
+  {
+   "repo": "naavox/move_clutter_combined_384_2",
+   "cam": "gripper_camera",
+   "ratio": 0.0156,
+   "dup_frac_all": 0.0176,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_insert_hose_into_hole",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0155,
+   "dup_frac_all": 0.013,
+   "black": 0
+  },
+  {
+   "repo": "Waffle0829/lekiwi_spin_cycle",
+   "cam": "wrist",
+   "ratio": 0.0154,
+   "dup_frac_all": 0.4127,
+   "black": 0
+  },
+  {
+   "repo": "rcpeters0/putBlueLegoAwayV2",
+   "cam": "wrist",
+   "ratio": 0.0146,
+   "dup_frac_all": 0.0318,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_fold_towel_brown",
+   "cam": "cam_head_rgb",
+   "ratio": 0.0145,
+   "dup_frac_all": 0.131,
+   "black": 0
+  },
+  {
+   "repo": "geonmin-kim/SO101-lv4-3color-cube-mat-to-mat-no-human-reset-vertical-approach-clean-1106-v1",
+   "cam": "wrist",
+   "ratio": 0.0143,
+   "dup_frac_all": 0.0176,
+   "black": 0
+  },
+  {
+   "repo": "luckyrobots/so100_pickandplace_teleop",
+   "cam": "laptop",
+   "ratio": 0.0136,
+   "dup_frac_all": 0.029,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_insert_water_pipe",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0133,
+   "dup_frac_all": 0.0132,
+   "black": 0
+  },
+  {
+   "repo": "geonmin-kim/SO101-lv4-3color-cube-mat-to-mat-no-human-reset-vertical-approach-clean-1106-v1",
+   "cam": "top",
+   "ratio": 0.0131,
+   "dup_frac_all": 0.0364,
+   "black": 0
+  },
+  {
+   "repo": "ConnorJiang/qg_act_rm75_to_seal",
+   "cam": "cam_left_wrist",
+   "ratio": 0.0121,
+   "dup_frac_all": 0.0126,
+   "black": 0
+  },
+  {
+   "repo": "seriintan/rollout_eval_multi_task_dit_frazier_rotate_orientation_20260908_143040",
+   "cam": "gripper",
+   "ratio": 0.012,
+   "dup_frac_all": 0.0289,
+   "black": 0
+  },
+  {
+   "repo": "luckyrobots/so100_pickandplace_teleop",
+   "cam": "phone",
+   "ratio": 0.0117,
+   "dup_frac_all": 0.012,
+   "black": 0
+  },
+  {
+   "repo": "masato-ka/so100_cutlery_handling",
+   "cam": "laptop",
+   "ratio": 0.0117,
+   "dup_frac_all": 0.1259,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_store_toys_5",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0115,
+   "dup_frac_all": 0.0109,
+   "black": 0
+  },
+  {
+   "repo": "MrPsarik/rollout_SortToy_20260527_143413_20260610_150138",
+   "cam": "front",
+   "ratio": 0.0114,
+   "dup_frac_all": 0.1216,
+   "black": 0
+  },
+  {
+   "repo": "ilBiondo06/eval_act_so100_movella_prova",
+   "cam": "above",
+   "ratio": 0.0113,
+   "dup_frac_all": 0.0136,
+   "black": 0
+  },
+  {
+   "repo": "08semi/tika1",
+   "cam": "front",
+   "ratio": 0.0111,
+   "dup_frac_all": 0.01,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_stamp_document",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0111,
+   "dup_frac_all": 0.0129,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_stack_cups",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.01,
+   "dup_frac_all": 0.0093,
+   "black": 0
+  },
+  {
+   "repo": "mflorsh/cubes_in_cup_v2",
+   "cam": "wrist",
+   "ratio": 0.01,
+   "dup_frac_all": 0.0168,
+   "black": 0
+  },
+  {
+   "repo": "campa-rabb/so100_50ep",
+   "cam": "laptop",
+   "ratio": 0.0098,
+   "dup_frac_all": 0.0082,
+   "black": 0
+  },
+  {
+   "repo": "software-pathon-ai/moose",
+   "cam": "laptop",
+   "ratio": 0.0097,
+   "dup_frac_all": 0.0078,
+   "black": 0
+  },
+  {
+   "repo": "campa-rabb/so100_50ep",
+   "cam": "phone",
+   "ratio": 0.0096,
+   "dup_frac_all": 0.009,
+   "black": 0
+  },
+  {
+   "repo": "odellus/so100_grasp",
+   "cam": "laptop",
+   "ratio": 0.0096,
+   "dup_frac_all": 0.0091,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_insert_water_pipe",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0095,
+   "dup_frac_all": 0.0097,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_stack_cups",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0094,
+   "dup_frac_all": 0.0087,
+   "black": 0
+  },
+  {
+   "repo": "AnonymousMouse404/Red_domino2_20260629_140019",
+   "cam": "top",
+   "ratio": 0.0093,
+   "dup_frac_all": 0.0415,
+   "black": 0
+  },
+  {
+   "repo": "rcpeters0/putBlueLegoAwayV2",
+   "cam": "top",
+   "ratio": 0.0093,
+   "dup_frac_all": 0.054,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_heat_test_tube",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0091,
+   "dup_frac_all": 0.0086,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_place_pen",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0091,
+   "dup_frac_all": 0.0077,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_organize_cosmetics",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.009,
+   "dup_frac_all": 0.0098,
+   "black": 0
+  },
+  {
+   "repo": "rbtrprjkt/L-shape-tracing",
+   "cam": "cam_high",
+   "ratio": 0.0088,
+   "dup_frac_all": 0.1281,
+   "black": 0
+  },
+  {
+   "repo": "funzin-jskim/Task-1_yellow-ball_20260207_162357_2",
+   "cam": "left_wrist",
+   "ratio": 0.0081,
+   "dup_frac_all": 0.0664,
+   "black": 0
+  },
+  {
+   "repo": "se3labs/real-robodojo-teleop-500",
+   "cam": "wrist_left_left",
+   "ratio": 0.008,
+   "dup_frac_all": 0.0146,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_test_data_cable",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0078,
+   "dup_frac_all": 0.0065,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_test_data_cable",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0078,
+   "dup_frac_all": 0.0074,
+   "black": 0
+  },
+  {
+   "repo": "allenai/MolmoAct2-DROID-Dataset",
+   "cam": "exterior_1_left",
+   "ratio": 0.0076,
+   "dup_frac_all": 0.0319,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_arrange_teaset",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0074,
+   "dup_frac_all": 0.0068,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_insert_hose_into_hole",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0074,
+   "dup_frac_all": 0.0069,
+   "black": 0
+  },
+  {
+   "repo": "amais23/so101_cube_pouring_trimmed",
+   "cam": "front",
+   "ratio": 0.0074,
+   "dup_frac_all": 0.0306,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_organize_cosmetics",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0072,
+   "dup_frac_all": 0.0065,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_pick_stirring_rod",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0071,
+   "dup_frac_all": 0.0088,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_insert_straw",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0061,
+   "dup_frac_all": 0.0078,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_place_towel_flat",
+   "cam": "cam_right_wrist_rgb",
+   "ratio": 0.006,
+   "dup_frac_all": 0.1086,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_stamp_document",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0059,
+   "dup_frac_all": 0.007,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_storage_towel",
+   "cam": "cam_right_wrist_rgb",
+   "ratio": 0.0058,
+   "dup_frac_all": 0.1429,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_bag_table_trash_1",
+   "cam": "cam_right_head_rgb",
+   "ratio": 0.0058,
+   "dup_frac_all": 0.0158,
+   "black": 0
+  },
+  {
+   "repo": "DanqingZ/so100_test_yellow_cuboid_1",
+   "cam": "on_robot",
+   "ratio": 0.0056,
+   "dup_frac_all": 0.1065,
+   "black": 0
+  },
+  {
+   "repo": "fljjoin/so100_test1004",
+   "cam": "laptop",
+   "ratio": 0.0056,
+   "dup_frac_all": 0.0039,
+   "black": 0
+  },
+  {
+   "repo": "se3labs/real-robodojo-teleop-500",
+   "cam": "topdown_left",
+   "ratio": 0.0054,
+   "dup_frac_all": 0.0305,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_place_pen",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.005,
+   "dup_frac_all": 0.0063,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_store_toys_5",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0049,
+   "dup_frac_all": 0.0069,
+   "black": 0
+  },
+  {
+   "repo": "cupnb/ur10e_real_test",
+   "cam": "camera1",
+   "ratio": 0.0049,
+   "dup_frac_all": 0.0597,
+   "black": 0
+  },
+  {
+   "repo": "cupnb/ur10e_real_test",
+   "cam": "camera2",
+   "ratio": 0.0049,
+   "dup_frac_all": 0.0597,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_sort_garbage_bag_and_box",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0048,
+   "dup_frac_all": 0.0048,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_insert_straw",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0047,
+   "dup_frac_all": 0.0067,
+   "black": 0
+  },
+  {
+   "repo": "ant0nh/test_20260529_025117",
+   "cam": "front",
+   "ratio": 0.0045,
+   "dup_frac_all": 0.2059,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_line_trash_can",
+   "cam": "cam_right_head_rgb",
+   "ratio": 0.0044,
+   "dup_frac_all": 0.0159,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_clink_glasses",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0042,
+   "dup_frac_all": 0.0058,
+   "black": 0
+  },
+  {
+   "repo": "kd-forge/pick-thread-bolt-2701",
+   "cam": "right",
+   "ratio": 0.0042,
+   "dup_frac_all": 0.051,
+   "black": 0
+  },
+  {
+   "repo": "HongtaiYuan/record-test",
+   "cam": "front",
+   "ratio": 0.0038,
+   "dup_frac_all": 0.1251,
+   "black": 0
+  },
+  {
+   "repo": "amais23/so101_cube_pouring_trimmed",
+   "cam": "wrist",
+   "ratio": 0.0038,
+   "dup_frac_all": 0.0135,
+   "black": 0
+  },
+  {
+   "repo": "AlexanderBravoWeber/Put_marker_in_box_20261005_123442",
+   "cam": "Wrist",
+   "ratio": 0.0037,
+   "dup_frac_all": 0.0568,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_sort_garbage_bag_and_box",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0037,
+   "dup_frac_all": 0.003,
+   "black": 0
+  },
+  {
+   "repo": "JulianRHuggingFace/cube_stacking_3_20260730_173856",
+   "cam": "overhead view",
+   "ratio": 0.0036,
+   "dup_frac_all": 0.0551,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_arrange_teaset",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0036,
+   "dup_frac_all": 0.0045,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_pick_stirring_rod",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0035,
+   "dup_frac_all": 0.0049,
+   "black": 0
+  },
+  {
+   "repo": "adityx23/Pi-Atlas-Full",
+   "cam": "zed_left",
+   "ratio": 0.0034,
+   "dup_frac_all": 0.0029,
+   "black": 19
+  },
+  {
+   "repo": "odellus/so100_grasp",
+   "cam": "phone",
+   "ratio": 0.0033,
+   "dup_frac_all": 0.0027,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_clink_glasses",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0032,
+   "dup_frac_all": 0.0031,
+   "black": 0
+  },
+  {
+   "repo": "AdamMalyshev/eval_bell_ring_put_tape_in_bin_random_init_test",
+   "cam": "front",
+   "ratio": 0.0028,
+   "dup_frac_all": 0.0274,
+   "black": 0
+  },
+  {
+   "repo": "juwon777/omx_green_dualcam_20261124_080130_686420406",
+   "cam": "top",
+   "ratio": 0.0028,
+   "dup_frac_all": 0.0012,
+   "black": 0
+  },
+  {
+   "repo": "SryTaisei/record-intel-v1-03",
+   "cam": "intel",
+   "ratio": 0.0027,
+   "dup_frac_all": 0.1021,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_heat_test_tube",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0023,
+   "dup_frac_all": 0.0027,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_load_floor_trash_3",
+   "cam": "cam_right_head_rgb",
+   "ratio": 0.0018,
+   "dup_frac_all": 0.0147,
+   "black": 0
+  },
+  {
+   "repo": "cadene/droid",
+   "cam": "exterior_image_2_left",
+   "ratio": 0.0017,
+   "dup_frac_all": 0.0308,
+   "black": 0
+  },
+  {
+   "repo": "mflorsh/cubes_in_cup_v2",
+   "cam": "front",
+   "ratio": 0.0015,
+   "dup_frac_all": 0.0011,
+   "black": 0
+  },
+  {
+   "repo": "ericmazieres/recording_20260524_193329",
+   "cam": "wrist",
+   "ratio": 0.0011,
+   "dup_frac_all": 0.0033,
+   "black": 0
+  },
+  {
+   "repo": "rbtrprjkt/L-shape-tracing",
+   "cam": "cam_left_wrist",
+   "ratio": 0.001,
+   "dup_frac_all": 0.0232,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_bag_table_trash_1",
+   "cam": "cam_right_wrist_rgb",
+   "ratio": 0.0007,
+   "dup_frac_all": 0.0176,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/utaustin_mutex_lerobot",
+   "cam": "wrist_image",
+   "ratio": 0.0006,
+   "dup_frac_all": 0.0046,
+   "black": 0
+  },
+  {
+   "repo": "cadene/droid",
+   "cam": "wrist_image_left",
+   "ratio": 0.0006,
+   "dup_frac_all": 0.0355,
+   "black": 0
+  },
+  {
+   "repo": "ericmazieres/recording_20260524_193329",
+   "cam": "top",
+   "ratio": 0.0006,
+   "dup_frac_all": 0.0017,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_classify_objects_eight",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0005,
+   "dup_frac_all": 0.0003,
+   "black": 0
+  },
+  {
+   "repo": "zekaiwang/trex_dataset",
+   "cam": "left_wrist",
+   "ratio": 0.0004,
+   "dup_frac_all": 0.0001,
+   "black": 0
+  },
+  {
+   "repo": "BitRobot/berkeley-frodobots-lerobot-7k",
+   "cam": "rear",
+   "ratio": 0.0002,
+   "dup_frac_all": 0.001,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_place_towel_flat",
+   "cam": "cam_head_rgb",
+   "ratio": 0.0002,
+   "dup_frac_all": 0.059,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_moving_parts_2",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0002,
+   "dup_frac_all": 0.0002,
+   "black": 0
+  },
+  {
+   "repo": "235210zx/nero_grab_all",
+   "cam": "cam_wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "AdamMalyshev/eval_bell_ring_put_tape_in_bin_random_init_test",
+   "cam": "top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 1
+  },
+  {
+   "repo": "Akshith320/pouring-task",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "Akshith320/pouring-task",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "AriRyo/test-pickplace-v3",
+   "cam": "above",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "AriRyo/test-pickplace-v3",
+   "cam": "side",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "Batonchegg/bimanual_training_recording1",
+   "cam": "realsense_top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0171,
+   "black": 0
+  },
+  {
+   "repo": "Batonchegg/bimanual_training_recording1",
+   "cam": "wrist_right",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "BitRobot/HIW-500-LeRobot",
+   "cam": "head",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0175,
+   "black": 0
+  },
+  {
+   "repo": "BitRobot/berkeley-frodobots-lerobot-7k",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "BuzzBeater/so100_test",
+   "cam": "laptop",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "BuzzBeater/so100_test",
+   "cam": "phone",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "CarolinePascal/grabette-april-tag-0",
+   "cam": "right_cam0",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "ChenZhuo1215/grab_red_cube_multi_cam_20260108",
+   "cam": "top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "ChenZhuo1215/grab_red_cube_multi_cam_20260108",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "ConnorJiang/qg_act_rm75_to_seal",
+   "cam": "cam_high",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0002,
+   "black": 0
+  },
+  {
+   "repo": "GT-111/agibotworld_alpha_v3_eef",
+   "cam": "head",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "GT-111/agibotworld_alpha_v3_eef",
+   "cam": "wrist_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/bc_z_lerobot",
+   "cam": "image",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0011,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/berkeley_autolab_ur5_lerobot",
+   "cam": "image",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0048,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/berkeley_autolab_ur5_lerobot",
+   "cam": "hand_image",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0069,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/dobbe_lerobot",
+   "cam": "wrist_image",
+   "ratio": 0.0,
+   "dup_frac_all": 0.001,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/droid_lerobot",
+   "cam": "exterior_image_1_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/droid_lerobot",
+   "cam": "wrist_image_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/fmb_dataset_lerobot",
+   "cam": "image_side_2",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/fmb_dataset_lerobot",
+   "cam": "image_wrist_2",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/fractal20220817_data_lerobot",
+   "cam": "image",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/kuka_lerobot",
+   "cam": "image",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0116,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/language_table_lerobot",
+   "cam": "rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/taco_play_lerobot",
+   "cam": "rgb_static",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0152,
+   "black": 0
+  },
+  {
+   "repo": "IPEC-COMMUNITY/taco_play_lerobot",
+   "cam": "rgb_gripper",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0145,
+   "black": 0
+  },
+  {
+   "repo": "JongwonP/so101_test2",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0675,
+   "black": 0
+  },
+  {
+   "repo": "Leberkaesweckle/Drop_orange_block_into_green_basket_SO101_NCT_6",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0037,
+   "black": 0
+  },
+  {
+   "repo": "Leberkaesweckle/Drop_orange_block_into_green_basket_SO101_NCT_6",
+   "cam": "side",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "LennartMnd/first_record",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.025,
+   "black": 0
+  },
+  {
+   "repo": "LennartMnd/first_record",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.025,
+   "black": 0
+  },
+  {
+   "repo": "Leobinus/pickplatedata",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "Leobinus/pickplatedata",
+   "cam": "top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "Qu3tzal/bridgev2",
+   "cam": "image_0",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_package_fruit",
+   "cam": "cam_front_chest_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/AI2_Alphabot_2_package_fruit",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_classify_objects_eight",
+   "cam": "cam_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_heat_burger",
+   "cam": "cam_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0052,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_heat_burger",
+   "cam": "cam_right_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0392,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_heat_sandwich",
+   "cam": "cam_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0013,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_heat_sandwich",
+   "cam": "cam_right_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0095,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_make_sandwiche",
+   "cam": "cam_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.005,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_make_sandwiche",
+   "cam": "cam_right_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0204,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_move_object",
+   "cam": "cam_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_pick_duck_0",
+   "cam": "cam_high_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_pick_duck_0",
+   "cam": "cam_right_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_storage_towel",
+   "cam": "cam_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0725,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_sweep_coffee_beans",
+   "cam": "cam_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0052,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Agilex_Cobot_Magic_sweep_coffee_beans",
+   "cam": "cam_right_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.024,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Airbot_MMK2_organize_plate",
+   "cam": "cam_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Airbot_MMK2_organize_plate",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_fold_clothes",
+   "cam": "cam_front_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_fold_clothes",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_fold_clothes_1",
+   "cam": "cam_front_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_fold_clothes_1",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_line_trash_can",
+   "cam": "cam_right_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0033,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_load_floor_trash_3",
+   "cam": "cam_right_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0109,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_use_dryer",
+   "cam": "cam_front_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Galbot_G1_use_dryer",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_moving_parts_1",
+   "cam": "cam_front_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_moving_parts_1",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_moving_parts_2",
+   "cam": "cam_front_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0002,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_moving_parts_3",
+   "cam": "cam_front_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0002,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_moving_parts_3",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping",
+   "cam": "cam_front_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_12",
+   "cam": "cam_front_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0002,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_12",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_13",
+   "cam": "cam_front_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0003,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_13",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_15",
+   "cam": "cam_front_head_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0002,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Leju_Kuavo_4_sensor_card_swiping_15",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Unitree_G1edu_u3_place_bread",
+   "cam": "cam_high_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Unitree_G1edu_u3_place_bread",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Unitree_G1edu_u3_place_bread_1",
+   "cam": "cam_high_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Unitree_G1edu_u3_place_bread_1",
+   "cam": "cam_left_wrist_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0001,
+   "black": 0
+  },
+  {
+   "repo": "RoboCOIN/Unitree_G1edu_u3_pour_drink",
+   "cam": "cam_high_rgb",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0004,
+   "black": 0
+  },
+  {
+   "repo": "RobotLearningVLA/eval_2_barack_obama_smolvla_v2",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "Sreevishakh/eval_pi0",
+   "cam": "eye_in_hand",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "VMuccio/blue_cube_g_20260925_103409",
+   "cam": "gripper",
+   "ratio": 0.0,
+   "dup_frac_all": 0.1867,
+   "black": 0
+  },
+  {
+   "repo": "aaron-ser/so101-rover-dataset",
+   "cam": "gripper",
+   "ratio": 0.0,
+   "dup_frac_all": 0.1515,
+   "black": 0
+  },
+  {
+   "repo": "adrfm/sort_b601_20260827_151452",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0076,
+   "black": 0
+  },
+  {
+   "repo": "alicheraghi/robot-arm",
+   "cam": "top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0001,
+   "black": 0
+  },
+  {
+   "repo": "alicheraghi/robot-arm",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "allenai/MolmoAct2-BimanualYAM-Dataset",
+   "cam": "right",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "allenai/MolmoAct2-BimanualYAM-Dataset",
+   "cam": "left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "allenai/MolmoAct2-DROID-Dataset",
+   "cam": "wrist_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0094,
+   "black": 0
+  },
+  {
+   "repo": "allenai/eval_cosmos_cup_stacking_ood",
+   "cam": "right",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "allenai/eval_cosmos_cup_stacking_ood",
+   "cam": "left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "andlyu/bb_whitesoftsim_3",
+   "cam": "base",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "andlyu/bb_whitesoftsim_3",
+   "cam": "gripper",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "av120/record-3-cameras-5",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0002,
+   "black": 0
+  },
+  {
+   "repo": "av120/record-3-cameras-5",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0002,
+   "black": 0
+  },
+  {
+   "repo": "av120/record-test-2-cameras-110-new",
+   "cam": "top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "av120/record-test-2-cameras-110-new",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "brandonyang/artem-pour-water",
+   "cam": "umi1",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "brandonyang/artem-pour-water",
+   "cam": "umi2",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "brandonyang/dual-lidar-umi-relative",
+   "cam": "umi1",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "brandonyang/dual-lidar-umi-relative",
+   "cam": "umi2",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "brandonyang/robot-umi-lidar3d-e2e",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "brandonyang/umi-live-dataset",
+   "cam": "umi1",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "brandonyang/umi-live-dataset",
+   "cam": "umi2",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "cadene/agibot_alpha_v30",
+   "cam": "top_head",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "cadene/agibot_alpha_v30",
+   "cam": "hand_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "cadene/droid_1.0.1",
+   "cam": "exterior_1_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "cadene/droid_1.0.1",
+   "cam": "wrist_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "cadene/droid_1.0.1_v30",
+   "cam": "exterior_1_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "cadene/droid_1.0.1_v30",
+   "cam": "wrist_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "colin001/record_rewind0",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "colin001/record_rewind0",
+   "cam": "fixed",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "continuallearning/eval_dit_posttrainv2_clare_dit_0_2_real_4_on_real_4_seed1000",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0033,
+   "black": 0
+  },
+  {
+   "repo": "devkade/jenga",
+   "cam": "top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "devkade/jenga",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "dpittsley/record-test",
+   "cam": "top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "dpittsley/record-test",
+   "cam": "back",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "dunnolab/so-combined-eng",
+   "cam": "top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "dunnolab/so-combined-eng",
+   "cam": "gripper",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "fljjoin/so100_test1004",
+   "cam": "phone",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "frostmoon/lekiwi1752811949",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.01,
+   "black": 0
+  },
+  {
+   "repo": "frostmoon/lekiwi1752811949",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.01,
+   "black": 0
+  },
+  {
+   "repo": "funzin-jskim/Task-1_yellow-ball_20260207_162357_2",
+   "cam": "left_top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "hafeezjimoh/eval_act_your_dataset",
+   "cam": "camera1",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 1
+  },
+  {
+   "repo": "hafeezjimoh/eval_act_your_dataset",
+   "cam": "camera2",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 1
+  },
+  {
+   "repo": "hwi12/so101_dataset_test_20260722_171434",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0007,
+   "black": 0
+  },
+  {
+   "repo": "hwi12/so101_dataset_test_20260722_171434",
+   "cam": "side",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0007,
+   "black": 0
+  },
+  {
+   "repo": "jesbu1/bridge_v2_lerobot",
+   "cam": "image_0",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "juwon777/omx_green_dualcam_20261124_080130_686420406",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0003,
+   "black": 0
+  },
+  {
+   "repo": "kd-forge/pick-thread-bolt-2701",
+   "cam": "up",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0402,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/FineART",
+   "cam": "cam_high",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0001,
+   "black": 6
+  },
+  {
+   "repo": "lerobot/FineART",
+   "cam": "cam_left_wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 6
+  },
+  {
+   "repo": "lerobot/berkeley_autolab_ur5",
+   "cam": "image",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0045,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/berkeley_autolab_ur5",
+   "cam": "hand_image",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0057,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/droid_1.0.1",
+   "cam": "exterior_1_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/droid_1.0.1",
+   "cam": "wrist_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/droid_100",
+   "cam": "exterior_image_1_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/droid_100",
+   "cam": "wrist_image_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/stanford_robocook",
+   "cam": "image_1",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/stanford_robocook",
+   "cam": "image_2",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/svla_so101_pickplace",
+   "cam": "up",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/svla_so101_pickplace",
+   "cam": "side",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0766,
+   "black": 0
+  },
+  {
+   "repo": "lerobot/xarm_push_medium",
+   "cam": "observation.image",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0048,
+   "black": 0
+  },
+  {
+   "repo": "martonbodo/pap-final-four-objects-550-cutie-normalized",
+   "cam": "eagle",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "martonbodo/pap-final-four-objects-550-cutie-normalized",
+   "cam": "side",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "mimozah/make_sandwhich",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0263,
+   "black": 0
+  },
+  {
+   "repo": "mimozah/make_sandwhich",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0013,
+   "black": 0
+  },
+  {
+   "repo": "nienhf666/test01",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0009,
+   "black": 0
+  },
+  {
+   "repo": "nienhf666/test01",
+   "cam": "top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0004,
+   "black": 0
+  },
+  {
+   "repo": "nkmurst/gorgeous-europe-v3-30hz-terminal-rl",
+   "cam": "left_top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0001,
+   "black": 0
+  },
+  {
+   "repo": "nkmurst/gorgeous-europe-v3-30hz-terminal-rl",
+   "cam": "left_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0001,
+   "black": 0
+  },
+  {
+   "repo": "noDreamer/Grasp_object",
+   "cam": "handeye",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "noDreamer/Grasp_object",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "omnaathg/trial_so101_6",
+   "cam": "gripper_cam",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0579,
+   "black": 0
+  },
+  {
+   "repo": "omnaathg/trial_so101_6",
+   "cam": "tripod_cam",
+   "ratio": 0.0,
+   "dup_frac_all": 0.04,
+   "black": 0
+  },
+  {
+   "repo": "periphanes/droid_filter_lerobot",
+   "cam": "secondary",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "periphanes/droid_filter_lerobot",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "saaduddinM/rbo_oxe_base_droid_lerobot",
+   "cam": "image",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "saaduddinM/rbo_oxe_base_language_table_lerobot",
+   "cam": "image",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "sakufff/so100_test_2",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "shuohsuan/grasp_data_250_259",
+   "cam": "top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "shuohsuan/grasp_data_250_259",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "sii-rhos-ai/vifailback-dataset-lerobot",
+   "cam": "cam_high",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0014,
+   "black": 0
+  },
+  {
+   "repo": "sii-rhos-ai/vifailback-dataset-lerobot",
+   "cam": "cam_left_wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0005,
+   "black": 0
+  },
+  {
+   "repo": "spracklen/record-test",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "tlpss/ur5e-put-cb-on-din-joints",
+   "cam": "wrist_image",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "tlpss/ur5e-put-cb-on-din-joints",
+   "cam": "scene_image",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0092,
+   "black": 0
+  },
+  {
+   "repo": "tristan-o-scott/record-test_20261024_120359",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "unitreerobotics/G1_Dex1_Assemble_Stool",
+   "cam": "cam_left_high",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0001,
+   "black": 0
+  },
+  {
+   "repo": "unitreerobotics/G1_Dex1_Assemble_Stool",
+   "cam": "cam_left_wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0001,
+   "black": 0
+  },
+  {
+   "repo": "vlasil/eval_pi05_base_Put_the_bowl_on_the_plate_1210",
+   "cam": "front",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "yinxinyuchen/so101-cyxy-record-v10",
+   "cam": "env",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "zacapa/SO101_chess_test3",
+   "cam": "Webcam",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "zekaiwang/trex_dataset",
+   "cam": "head_left",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "zhaoraning/so100_thefirs",
+   "cam": "laptop",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "zhuoyang20/deno_delta_xx",
+   "cam": "top",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  },
+  {
+   "repo": "zhuoyang20/deno_delta_xx",
+   "cam": "wrist",
+   "ratio": 0.0,
+   "dup_frac_all": 0.0,
+   "black": 0
+  }
+ ],
+ "dup_ratio_q": {
+  "n": 363,
+  "p10": 0.0,
+  "p25": 0.0,
+  "median": 0.02,
+  "p75": 1.74,
+  "p90": 10.21,
+  "min": 0.0,
+  "max": 76.78
+ },
+ "dup_ratio_ge_2pct": 83,
+ "dup_ratio_ge_10pct": 37,
+ "dup_cams": 363,
+ "conversions": [
+  {
+   "repo": "IPEC-COMMUNITY/bridge_orig_lerobot",
+   "version": "v2.0",
+   "fps": 5.0,
+   "action": [
+    "x",
+    "y",
+    "z",
+    "roll",
+    "pitch",
+    "yaw",
+    "gripper"
+   ],
+   "state": [
+    "x",
+    "y",
+    "z",
+    "roll",
+    "pitch",
+    "yaw",
+    "pad",
+    "gripper"
+   ],
+   "cmd_status": "ok",
+   "cmd_ms": 291.3,
+   "cmd_corr": 0.479,
+   "cmd_reason": null,
+   "video": {
+    "image_3": "undetermined",
+    "image_2": 80.5
+   }
+  },
+  {
+   "repo": "IPEC-COMMUNITY/droid_lerobot",
+   "version": "v2.0",
+   "fps": 15.0,
+   "action": [
+    "x",
+    "y",
+    "z",
+    "roll",
+    "pitch",
+    "yaw",
+    "gripper"
+   ],
+   "state": [
+    "x",
+    "y",
+    "z",
+    "roll",
+    "pitch",
+    "yaw",
+    "pad",
+    "gripper"
+   ],
+   "cmd_status": "ok",
+   "cmd_ms": 498.7,
+   "cmd_corr": 0.419,
+   "cmd_reason": null,
+   "video": {
+    "exterior_image_1_left": 27.1,
+    "wrist_image_left": 1.2
+   }
+  },
+  {
+   "repo": "Qu3tzal/bridgev2",
+   "version": "v2.1",
+   "fps": 5.0,
+   "action": [
+    "x",
+    "y",
+    "z",
+    "roll",
+    "pitch",
+    "yaw",
+    "gripper"
+   ],
+   "state": [
+    "x",
+    "y",
+    "z",
+    "roll",
+    "pitch",
+    "yaw",
+    "gripper"
+   ],
+   "cmd_status": "ok",
+   "cmd_ms": 592.6,
+   "cmd_corr": 0.422,
+   "cmd_reason": null,
+   "video": {
+    "image_0": 52.6,
+    "image_1": 23.2
+   }
+  },
+  {
+   "repo": "allenai/MolmoAct2-DROID-Dataset",
+   "version": "v3.0",
+   "fps": 15.0,
+   "action": [
+    "joint_0",
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6",
+    "gripper"
+   ],
+   "state": [
+    "joint_0",
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6",
+    "gripper"
+   ],
+   "cmd_status": "ok",
+   "cmd_ms": 221.4,
+   "cmd_corr": 0.868,
+   "cmd_reason": null,
+   "video": {
+    "exterior_1_left": 1.7,
+    "wrist_left": -2.2
+   }
+  },
+  {
+   "repo": "cadene/droid",
+   "version": "v2.1",
+   "fps": 15.0,
+   "action": [
+    "x",
+    "y",
+    "z",
+    "roll",
+    "pitch",
+    "yaw",
+    "gripper"
+   ],
+   "state": [
+    "x",
+    "y",
+    "z",
+    "rx",
+    "ry",
+    "rz",
+    "rw",
+    "gripper"
+   ],
+   "cmd_status": "ok",
+   "cmd_ms": 562.8,
+   "cmd_corr": 0.411,
+   "cmd_reason": null,
+   "video": {
+    "exterior_image_2_left": 47.0,
+    "wrist_image_left": 5.9
+   }
+  },
+  {
+   "repo": "cadene/droid_1.0.1",
+   "version": "v2.1",
+   "fps": 15.0,
+   "action": [
+    "joint_0",
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6",
+    "gripper"
+   ],
+   "state": [
+    "joint_0",
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6",
+    "gripper"
+   ],
+   "cmd_status": "ok",
+   "cmd_ms": 229.1,
+   "cmd_corr": 0.907,
+   "cmd_reason": null,
+   "video": {
+    "exterior_1_left": 25.0,
+    "wrist_left": -14.6
+   }
+  },
+  {
+   "repo": "cadene/droid_1.0.1_v30",
+   "version": "v3.0",
+   "fps": 15.0,
+   "action": [
+    "joint_0",
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6",
+    "gripper"
+   ],
+   "state": [
+    "joint_0",
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6",
+    "gripper"
+   ],
+   "cmd_status": "ok",
+   "cmd_ms": 226.3,
+   "cmd_corr": 0.898,
+   "cmd_reason": null,
+   "video": {
+    "exterior_1_left": 18.3,
+    "wrist_left": -4.3
+   }
+  },
+  {
+   "repo": "jesbu1/bridge_v2_lerobot",
+   "version": "v2.0",
+   "fps": 5.0,
+   "action": [
+    "x",
+    "y",
+    "z",
+    "roll",
+    "pitch",
+    "yaw",
+    "gripper"
+   ],
+   "state": [
+    "x",
+    "y",
+    "z",
+    "roll",
+    "pitch",
+    "yaw",
+    "gripper"
+   ],
+   "cmd_status": "ok",
+   "cmd_ms": 592.6,
+   "cmd_corr": 0.422,
+   "cmd_reason": null,
+   "video": {
+    "image_0": 50.8,
+    "image_1": 16.8
+   }
+  },
+  {
+   "repo": "lerobot/droid_1.0.1",
+   "version": "v3.0",
+   "fps": 15.0,
+   "action": [
+    "joint_0",
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6",
+    "gripper"
+   ],
+   "state": [
+    "joint_0",
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6",
+    "gripper"
+   ],
+   "cmd_status": "ok",
+   "cmd_ms": 226.8,
+   "cmd_corr": 0.896,
+   "cmd_reason": null,
+   "video": {
+    "exterior_1_left": 16.4,
+    "wrist_left": -3.2
+   }
+  },
+  {
+   "repo": "lerobot/droid_100",
+   "version": "v3.0",
+   "fps": 15.0,
+   "action": [
+    "motor_0",
+    "motor_1",
+    "motor_2",
+    "motor_3",
+    "motor_4",
+    "motor_5",
+    "motor_6"
+   ],
+   "state": [
+    "motor_0",
+    "motor_1",
+    "motor_2",
+    "motor_3",
+    "motor_4",
+    "motor_5",
+    "motor_6"
+   ],
+   "cmd_status": "ok",
+   "cmd_ms": 622.2,
+   "cmd_corr": 0.334,
+   "cmd_reason": null,
+   "video": {
+    "exterior_image_1_left": 32.8,
+    "wrist_image_left": -0.2
+   }
+  },
+  {
+   "repo": "periphanes/droid_filter_lerobot",
+   "version": "v2.1",
+   "fps": 15.0,
+   "action": [
+    "x",
+    "y",
+    "z",
+    "roll",
+    "pitch",
+    "yaw",
+    "gripper"
+   ],
+   "state": [
+    "x",
+    "y",
+    "z",
+    "roll",
+    "pitch",
+    "yaw",
+    "pad",
+    "gripper"
+   ],
+   "cmd_status": "ok",
+   "cmd_ms": 502.2,
+   "cmd_corr": 0.378,
+   "cmd_reason": null,
+   "video": {
+    "secondary": 65.2,
+    "wrist": 0.4
+   }
+  },
+  {
+   "repo": "saaduddinM/rbo_oxe_base_droid_lerobot",
+   "version": "v2.0",
+   "fps": 15.0,
+   "action": [
+    "x",
+    "y",
+    "z",
+    "roll",
+    "pitch",
+    "yaw",
+    "gripper"
+   ],
+   "state": [
+    "x",
+    "y",
+    "z",
+    "roll",
+    "pitch",
+    "yaw",
+    "pad",
+    "gripper"
+   ],
+   "cmd_status": "ok",
+   "cmd_ms": 526.9,
+   "cmd_corr": 0.389,
+   "cmd_reason": null,
+   "video": {
+    "image": 0.2
+   }
+  }
+ ],
+ "notation": {
+  "n": 197,
+  "units_in_names": 42,
+  "frame_in_names": 1,
+  "readme_units": 48,
+  "readme_frame": 44,
+  "units_any": 49,
+  "frame_any": 45,
+  "calibration": 5,
+  "calibration_files": 2,
+  "readme_template_only": 136,
+  "license": {
+   "apache-2.0": 181,
+   "mit": 8,
+   "cc-by-4.0": 5,
+   "none": 2,
+   "cc-by-nc-sa-4.0": 1
+  }
+ },
+ "meta_mix": {
+  "version": {
+   "v3.0": 102,
+   "v2.1": 80,
+   "v2.0": 15
+  },
+  "family": {
+   "SO-100/101": 75,
+   "Other": 21,
+   "AI2 Alphabot": 15,
+   "Franka": 14,
+   "ALOHA": 12,
+   "Unitree": 9,
+   "Leju Kuavo": 7,
+   "Unknown": 6,
+   "YAM": 5,
+   "LeKiwi": 4,
+   "WidowX": 4,
+   "Unitree (guessed from name)": 3,
+   "OpenArm": 3,
+   "AgiBot": 2,
+   "Google Robot": 2,
+   "xArm": 2,
+   "Agilex Cobot Magic (ALOHA-type)": 2,
+   "UR (guessed from name)": 2,
+   "UR": 1,
+   "Stretch": 1,
+   "KUKA": 1,
+   "Sawyer": 1,
+   "Agilex Cobot Magic (ALOHA-type) (guessed from name)": 1,
+   "Airbot": 1,
+   "ALOHA (guessed from name)": 1,
+   "xArm (guessed from name)": 1,
+   "Koch": 1
+  },
+  "fps": {
+   "30.0": 153,
+   "15.0": 12,
+   "10.0": 11,
+   "50.0": 7,
+   "5.0": 6,
+   "20.0": 3,
+   "25.0": 3,
+   "3.75": 1,
+   "3.0": 1
+  }
+ },
+ "group_compare": {
+  "top": {
+   "n": 99,
+   "synthetic": 98,
+   "cmd_ok": 41,
+   "cmd_ms": {
+    "n": 41,
+    "p10": 62.6,
+    "p25": 84.6,
+    "median": 116.1,
+    "p75": 229.1,
+    "p90": 526.9,
+    "min": -30.7,
+    "max": 622.2
+   },
+   "flagged": 72,
+   "units_any": 49,
+   "calibration": 4
+  },
+  "random": {
+   "n": 98,
+   "synthetic": 98,
+   "cmd_ok": 60,
+   "cmd_ms": {
+    "n": 60,
+    "p10": 87.7,
+    "p25": 101.8,
+    "median": 107.0,
+    "p75": 123.2,
+    "p90": 166.7,
+    "min": 37.6,
+    "max": 313.0
+   },
+   "flagged": 53,
+   "units_any": 0,
+   "calibration": 1
+  }
+ },
+ "validation": [
+  {
+   "repo_id": "lerobot/svla_so101_pickplace",
+   "fps": 30.0,
+   "robot_type": "so100_follower",
+   "version": "v3.0",
+   "episodes": 50,
+   "cmd_state": {
+    "episodes_used": 50,
+    "baseline_lag_frames_median": 3.608,
+    "by_shift": {
+     "-5": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": -0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.001
+     },
+     "-3": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": -0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     },
+     "-1": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": 0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     },
+     "-0.5": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.06,
+      "bias_frames": 0.059,
+      "mae_frames": 0.059,
+      "p95_abs_frames": 0.101,
+      "max_abs_frames": 0.128
+     },
+     "0.5": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.06,
+      "bias_frames": 0.059,
+      "mae_frames": 0.059,
+      "p95_abs_frames": 0.101,
+      "max_abs_frames": 0.128
+     },
+     "1": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": -0.0,
+      "bias_frames": 0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     },
+     "1.5": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.06,
+      "bias_frames": 0.059,
+      "mae_frames": 0.059,
+      "p95_abs_frames": 0.101,
+      "max_abs_frames": 0.128
+     },
+     "2.5": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.06,
+      "bias_frames": 0.059,
+      "mae_frames": 0.059,
+      "p95_abs_frames": 0.101,
+      "max_abs_frames": 0.128
+     },
+     "3": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": -0.0,
+      "bias_frames": 0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     },
+     "5": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": 0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.001
+     }
+    },
+    "dataset_median_level": {
+     "max_abs_frames": 0.06,
+     "mean_abs_frames": 0.024,
+     "max_abs_ms": 2.01
+    },
+    "overall": {
+     "mae_frames": 0.024,
+     "mae_ms": 0.79,
+     "p95_abs_frames": 0.089,
+     "max_abs_frames": 0.128,
+     "int_mae_frames": 0.0,
+     "frac_mae_frames": 0.059,
+     "within_0p25_frame": 1.0,
+     "lost_after_shift": 0
+    }
+   },
+   "video": {
+    "observation.images.up": {
+     "episodes_used": 50,
+     "baseline_lag_frames_median": -0.054,
+     "by_shift": {
+      "-5": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": 0.062,
+       "bias_frames": 0.071,
+       "mae_frames": 0.072,
+       "p95_abs_frames": 0.173,
+       "max_abs_frames": 0.235
+      },
+      "-3": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": 0.06,
+       "bias_frames": 0.069,
+       "mae_frames": 0.069,
+       "p95_abs_frames": 0.17,
+       "max_abs_frames": 0.227
+      },
+      "-1": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": 0.061,
+       "bias_frames": 0.058,
+       "mae_frames": 0.059,
+       "p95_abs_frames": 0.126,
+       "max_abs_frames": 0.143
+      },
+      "-0.5": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": 0.04,
+       "bias_frames": 0.04,
+       "mae_frames": 0.041,
+       "p95_abs_frames": 0.094,
+       "max_abs_frames": 0.118
+      },
+      "0.5": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": -0.046,
+       "bias_frames": -0.05,
+       "mae_frames": 0.052,
+       "p95_abs_frames": 0.112,
+       "max_abs_frames": 0.131
+      },
+      "1": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": -0.08,
+       "bias_frames": -0.082,
+       "mae_frames": 0.083,
+       "p95_abs_frames": 0.187,
+       "max_abs_frames": 0.259
+      },
+      "1.5": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": -0.079,
+       "bias_frames": -0.088,
+       "mae_frames": 0.09,
+       "p95_abs_frames": 0.2,
+       "max_abs_frames": 0.315
+      },
+      "2.5": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": -0.084,
+       "bias_frames": -0.09,
+       "mae_frames": 0.092,
+       "p95_abs_frames": 0.204,
+       "max_abs_frames": 0.317
+      },
+      "3": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": -0.082,
+       "bias_frames": -0.091,
+       "mae_frames": 0.091,
+       "p95_abs_frames": 0.201,
+       "max_abs_frames": 0.325
+      },
+      "5": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": -0.084,
+       "bias_frames": -0.093,
+       "mae_frames": 0.093,
+       "p95_abs_frames": 0.201,
+       "max_abs_frames": 0.329
+      }
+     },
+     "dataset_median_level": {
+      "max_abs_frames": 0.084,
+      "mean_abs_frames": 0.068,
+      "max_abs_ms": 2.82
+     },
+     "overall": {
+      "mae_frames": 0.074,
+      "mae_ms": 2.47,
+      "p95_abs_frames": 0.188,
+      "max_abs_frames": 0.329,
+      "int_mae_frames": 0.078,
+      "frac_mae_frames": 0.069,
+      "within_0p25_frame": 0.99,
+      "lost_after_shift": 0
+     },
+     "kind": "fixed"
+    },
+    "observation.images.side": {
+     "episodes_used": 50,
+     "baseline_lag_frames_median": 0.219,
+     "by_shift": {
+      "-5": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": 0.059,
+       "bias_frames": 0.066,
+       "mae_frames": 0.067,
+       "p95_abs_frames": 0.159,
+       "max_abs_frames": 0.327
+      },
+      "-3": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": 0.058,
+       "bias_frames": 0.065,
+       "mae_frames": 0.065,
+       "p95_abs_frames": 0.157,
+       "max_abs_frames": 0.324
+      },
+      "-1": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": 0.038,
+       "bias_frames": 0.046,
+       "mae_frames": 0.048,
+       "p95_abs_frames": 0.12,
+       "max_abs_frames": 0.246
+      },
+      "-0.5": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": 0.014,
+       "bias_frames": 0.024,
+       "mae_frames": 0.028,
+       "p95_abs_frames": 0.072,
+       "max_abs_frames": 0.116
+      },
+      "0.5": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": -0.018,
+       "bias_frames": -0.028,
+       "mae_frames": 0.029,
+       "p95_abs_frames": 0.079,
+       "max_abs_frames": 0.115
+      },
+      "1": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": -0.024,
+       "bias_frames": -0.049,
+       "mae_frames": 0.049,
+       "p95_abs_frames": 0.153,
+       "max_abs_frames": 0.203
+      },
+      "1.5": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": -0.023,
+       "bias_frames": -0.054,
+       "mae_frames": 0.055,
+       "p95_abs_frames": 0.177,
+       "max_abs_frames": 0.246
+      },
+      "2.5": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": -0.023,
+       "bias_frames": -0.055,
+       "mae_frames": 0.057,
+       "p95_abs_frames": 0.188,
+       "max_abs_frames": 0.248
+      },
+      "3": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": -0.024,
+       "bias_frames": -0.056,
+       "mae_frames": 0.056,
+       "p95_abs_frames": 0.184,
+       "max_abs_frames": 0.291
+      },
+      "5": {
+       "n": 50,
+       "failed": 0,
+       "median_err_frames": -0.026,
+       "bias_frames": -0.057,
+       "mae_frames": 0.057,
+       "p95_abs_frames": 0.186,
+       "max_abs_frames": 0.29
+      }
+     },
+     "dataset_median_level": {
+      "max_abs_frames": 0.059,
+      "mean_abs_frames": 0.031,
+      "max_abs_ms": 1.96
+     },
+     "overall": {
+      "mae_frames": 0.051,
+      "mae_ms": 1.7,
+      "p95_abs_frames": 0.173,
+      "max_abs_frames": 0.327,
+      "int_mae_frames": 0.057,
+      "frac_mae_frames": 0.042,
+      "within_0p25_frame": 0.992,
+      "lost_after_shift": 0
+     },
+     "kind": "fixed"
+    }
+   },
+   "seconds": 94.7
+  },
+  {
+   "repo_id": "lerobot/aloha_static_coffee",
+   "fps": 50.0,
+   "robot_type": "aloha",
+   "version": "v3.0",
+   "episodes": 50,
+   "cmd_state": {
+    "episodes_used": 50,
+    "baseline_lag_frames_median": 3.816,
+    "by_shift": {
+     "-5": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": -0.003,
+      "bias_frames": 0.008,
+      "mae_frames": 0.018,
+      "p95_abs_frames": 0.101,
+      "max_abs_frames": 0.214
+     },
+     "-3": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": 0.001,
+      "mae_frames": 0.006,
+      "p95_abs_frames": 0.017,
+      "max_abs_frames": 0.038
+     },
+     "-1": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": 0.001,
+      "mae_frames": 0.003,
+      "p95_abs_frames": 0.014,
+      "max_abs_frames": 0.022
+     },
+     "-0.5": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.038,
+      "bias_frames": 0.037,
+      "mae_frames": 0.098,
+      "p95_abs_frames": 0.213,
+      "max_abs_frames": 0.389
+     },
+     "0.5": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.038,
+      "bias_frames": 0.035,
+      "mae_frames": 0.097,
+      "p95_abs_frames": 0.213,
+      "max_abs_frames": 0.389
+     },
+     "1": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": -0.003,
+      "mae_frames": 0.006,
+      "p95_abs_frames": 0.011,
+      "max_abs_frames": 0.187
+     },
+     "1.5": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.039,
+      "bias_frames": 0.034,
+      "mae_frames": 0.097,
+      "p95_abs_frames": 0.214,
+      "max_abs_frames": 0.393
+     },
+     "2.5": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.039,
+      "bias_frames": 0.031,
+      "mae_frames": 0.096,
+      "p95_abs_frames": 0.213,
+      "max_abs_frames": 0.4
+     },
+     "3": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": -0.007,
+      "mae_frames": 0.012,
+      "p95_abs_frames": 0.05,
+      "max_abs_frames": 0.231
+     },
+     "5": {
+      "n": 50,
+      "failed": 0,
+      "median_err_frames": -0.0,
+      "bias_frames": -0.011,
+      "mae_frames": 0.016,
+      "p95_abs_frames": 0.069,
+      "max_abs_frames": 0.251
+     }
+    },
+    "dataset_median_level": {
+     "max_abs_frames": 0.039,
+     "mean_abs_frames": 0.016,
+     "max_abs_ms": 0.79
+    },
+    "overall": {
+     "mae_frames": 0.045,
+     "mae_ms": 0.9,
+     "p95_abs_frames": 0.177,
+     "max_abs_frames": 0.4,
+     "int_mae_frames": 0.01,
+     "frac_mae_frames": 0.097,
+     "within_0p25_frame": 0.982,
+     "lost_after_shift": 0
+    }
+   },
+   "video": {
+    "observation.images.cam_high": {
+     "episodes_used": 13,
+     "baseline_lag_frames_median": 3.718,
+     "by_shift": {
+      "-5": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": 0.052,
+       "bias_frames": 0.056,
+       "mae_frames": 0.095,
+       "p95_abs_frames": 0.245,
+       "max_abs_frames": 0.391
+      },
+      "-3": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": 0.019,
+       "bias_frames": 0.022,
+       "mae_frames": 0.043,
+       "p95_abs_frames": 0.103,
+       "max_abs_frames": 0.148
+      },
+      "-1": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": 0.002,
+       "bias_frames": 0.009,
+       "mae_frames": 0.037,
+       "p95_abs_frames": 0.157,
+       "max_abs_frames": 0.248
+      },
+      "-0.5": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": -0.002,
+       "bias_frames": 0.002,
+       "mae_frames": 0.022,
+       "p95_abs_frames": 0.088,
+       "max_abs_frames": 0.136
+      },
+      "0.5": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": -0.002,
+       "bias_frames": -0.007,
+       "mae_frames": 0.011,
+       "p95_abs_frames": 0.037,
+       "max_abs_frames": 0.063
+      },
+      "1": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": 0.002,
+       "bias_frames": -0.011,
+       "mae_frames": 0.027,
+       "p95_abs_frames": 0.116,
+       "max_abs_frames": 0.146
+      },
+      "1.5": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": -0.005,
+       "bias_frames": -0.021,
+       "mae_frames": 0.052,
+       "p95_abs_frames": 0.215,
+       "max_abs_frames": 0.243
+      },
+      "2.5": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": -0.007,
+       "bias_frames": -0.032,
+       "mae_frames": 0.038,
+       "p95_abs_frames": 0.138,
+       "max_abs_frames": 0.215
+      },
+      "3": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": -0.006,
+       "bias_frames": -0.038,
+       "mae_frames": 0.039,
+       "p95_abs_frames": 0.146,
+       "max_abs_frames": 0.146
+      },
+      "5": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": -0.007,
+       "bias_frames": -0.065,
+       "mae_frames": 0.086,
+       "p95_abs_frames": 0.308,
+       "max_abs_frames": 0.369
+      }
+     },
+     "dataset_median_level": {
+      "max_abs_frames": 0.052,
+      "mean_abs_frames": 0.01,
+      "max_abs_ms": 1.03
+     },
+     "overall": {
+      "mae_frames": 0.045,
+      "mae_ms": 0.9,
+      "p95_abs_frames": 0.191,
+      "max_abs_frames": 0.391,
+      "int_mae_frames": 0.054,
+      "frac_mae_frames": 0.031,
+      "within_0p25_frame": 0.977,
+      "lost_after_shift": 0
+     },
+     "kind": "fixed"
+    },
+    "observation.images.cam_left_wrist": {
+     "episodes_used": 13,
+     "baseline_lag_frames_median": 3.331,
+     "by_shift": {
+      "-5": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": -0.254,
+       "bias_frames": -0.247,
+       "mae_frames": 0.255,
+       "p95_abs_frames": 0.667,
+       "max_abs_frames": 0.886
+      },
+      "-3": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": -0.128,
+       "bias_frames": -0.191,
+       "mae_frames": 0.247,
+       "p95_abs_frames": 0.814,
+       "max_abs_frames": 1.453
+      },
+      "-1": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": -0.012,
+       "bias_frames": 0.009,
+       "mae_frames": 0.071,
+       "p95_abs_frames": 0.253,
+       "max_abs_frames": 0.392
+      },
+      "-0.5": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": -0.005,
+       "bias_frames": 0.002,
+       "mae_frames": 0.026,
+       "p95_abs_frames": 0.085,
+       "max_abs_frames": 0.136
+      },
+      "0.5": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": 0.001,
+       "bias_frames": 0.006,
+       "mae_frames": 0.023,
+       "p95_abs_frames": 0.084,
+       "max_abs_frames": 0.137
+      },
+      "1": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": 0.001,
+       "bias_frames": 0.009,
+       "mae_frames": 0.033,
+       "p95_abs_frames": 0.118,
+       "max_abs_frames": 0.202
+      },
+      "1.5": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": 0.001,
+       "bias_frames": 0.011,
+       "mae_frames": 0.026,
+       "p95_abs_frames": 0.09,
+       "max_abs_frames": 0.157
+      },
+      "2.5": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": 0.002,
+       "bias_frames": 0.004,
+       "mae_frames": 0.021,
+       "p95_abs_frames": 0.059,
+       "max_abs_frames": 0.08
+      },
+      "3": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": 0.001,
+       "bias_frames": -0.002,
+       "mae_frames": 0.023,
+       "p95_abs_frames": 0.079,
+       "max_abs_frames": 0.081
+      },
+      "5": {
+       "n": 13,
+       "failed": 0,
+       "median_err_frames": 0.0,
+       "bias_frames": -0.017,
+       "mae_frames": 0.066,
+       "p95_abs_frames": 0.274,
+       "max_abs_frames": 0.316
+      }
+     },
+     "dataset_median_level": {
+      "max_abs_frames": 0.254,
+      "mean_abs_frames": 0.041,
+      "max_abs_ms": 5.08
+     },
+     "overall": {
+      "mae_frames": 0.079,
+      "mae_ms": 1.58,
+      "p95_abs_frames": 0.296,
+      "max_abs_frames": 1.453,
+      "int_mae_frames": 0.116,
+      "frac_mae_frames": 0.024,
+      "within_0p25_frame": 0.908,
+      "lost_after_shift": 0
+     },
+     "kind": "wrist"
+    }
+   },
+   "seconds": 252.4
+  },
+  {
+   "repo_id": "campa-rabb/so100_50ep",
+   "fps": 30.0,
+   "robot_type": "so100",
+   "version": "v2.1",
+   "episodes": 24,
+   "cmd_state": {
+    "episodes_used": 24,
+    "baseline_lag_frames_median": 3.754,
+    "by_shift": {
+     "-5": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": -0.017,
+      "mae_frames": 0.017,
+      "p95_abs_frames": 0.001,
+      "max_abs_frames": 0.417
+     },
+     "-3": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": -0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.002,
+      "max_abs_frames": 0.006
+     },
+     "-1": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": -0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.001,
+      "max_abs_frames": 0.003
+     },
+     "-0.5": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": -0.002,
+      "bias_frames": 0.003,
+      "mae_frames": 0.012,
+      "p95_abs_frames": 0.031,
+      "max_abs_frames": 0.041
+     },
+     "0.5": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": -0.002,
+      "bias_frames": 0.003,
+      "mae_frames": 0.012,
+      "p95_abs_frames": 0.031,
+      "max_abs_frames": 0.041
+     },
+     "1": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": -0.0,
+      "bias_frames": -0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.001
+     },
+     "1.5": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": -0.002,
+      "bias_frames": 0.003,
+      "mae_frames": 0.012,
+      "p95_abs_frames": 0.031,
+      "max_abs_frames": 0.041
+     },
+     "2.5": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": -0.002,
+      "bias_frames": 0.003,
+      "mae_frames": 0.012,
+      "p95_abs_frames": 0.031,
+      "max_abs_frames": 0.041
+     },
+     "3": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": -0.0,
+      "bias_frames": 0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.003,
+      "max_abs_frames": 0.005
+     },
+     "5": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": -0.0,
+      "bias_frames": 0.0,
+      "mae_frames": 0.001,
+      "p95_abs_frames": 0.005,
+      "max_abs_frames": 0.009
+     }
+    },
+    "dataset_median_level": {
+     "max_abs_frames": 0.002,
+     "mean_abs_frames": 0.001,
+     "max_abs_ms": 0.05
+    },
+    "overall": {
+     "mae_frames": 0.007,
+     "mae_ms": 0.22,
+     "p95_abs_frames": 0.023,
+     "max_abs_frames": 0.417,
+     "int_mae_frames": 0.003,
+     "frac_mae_frames": 0.012,
+     "within_0p25_frame": 0.996,
+     "lost_after_shift": 0
+    }
+   },
+   "video": {
+    "observation.images.laptop": {
+     "episodes_used": 8,
+     "baseline_lag_frames_median": 1.002,
+     "by_shift": {
+      "-5": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": 0.011,
+       "bias_frames": 0.033,
+       "mae_frames": 0.179,
+       "p95_abs_frames": 0.712,
+       "max_abs_frames": 0.781
+      },
+      "-3": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": 0.011,
+       "bias_frames": 0.019,
+       "mae_frames": 0.147,
+       "p95_abs_frames": 0.566,
+       "max_abs_frames": 0.594
+      },
+      "-1": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": 0.005,
+       "bias_frames": -0.021,
+       "mae_frames": 0.075,
+       "p95_abs_frames": 0.316,
+       "max_abs_frames": 0.385
+      },
+      "-0.5": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": 0.0,
+       "bias_frames": 0.006,
+       "mae_frames": 0.031,
+       "p95_abs_frames": 0.095,
+       "max_abs_frames": 0.114
+      },
+      "0.5": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": -0.001,
+       "bias_frames": -0.006,
+       "mae_frames": 0.016,
+       "p95_abs_frames": 0.037,
+       "max_abs_frames": 0.042
+      },
+      "1": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": -0.0,
+       "bias_frames": 0.001,
+       "mae_frames": 0.004,
+       "p95_abs_frames": 0.018,
+       "max_abs_frames": 0.02
+      },
+      "1.5": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": 0.0,
+       "bias_frames": 0.006,
+       "mae_frames": 0.02,
+       "p95_abs_frames": 0.053,
+       "max_abs_frames": 0.067
+      },
+      "2.5": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": 0.0,
+       "bias_frames": 0.032,
+       "mae_frames": 0.047,
+       "p95_abs_frames": 0.192,
+       "max_abs_frames": 0.28
+      },
+      "3": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": -0.0,
+       "bias_frames": 0.037,
+       "mae_frames": 0.043,
+       "p95_abs_frames": 0.216,
+       "max_abs_frames": 0.321
+      },
+      "5": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": -0.0,
+       "bias_frames": 0.038,
+       "mae_frames": 0.043,
+       "p95_abs_frames": 0.219,
+       "max_abs_frames": 0.326
+      }
+     },
+     "dataset_median_level": {
+      "max_abs_frames": 0.011,
+      "mean_abs_frames": 0.003,
+      "max_abs_ms": 0.36
+     },
+     "overall": {
+      "mae_frames": 0.061,
+      "mae_ms": 2.02,
+      "p95_abs_frames": 0.392,
+      "max_abs_frames": 0.781,
+      "int_mae_frames": 0.082,
+      "frac_mae_frames": 0.028,
+      "within_0p25_frame": 0.9,
+      "lost_after_shift": 0
+     },
+     "kind": "fixed"
+    },
+    "observation.images.phone": {
+     "episodes_used": 8,
+     "baseline_lag_frames_median": 1.462,
+     "by_shift": {
+      "-5": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": 0.007,
+       "bias_frames": 0.085,
+       "mae_frames": 0.147,
+       "p95_abs_frames": 0.66,
+       "max_abs_frames": 0.881
+      },
+      "-3": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": 0.006,
+       "bias_frames": 0.073,
+       "mae_frames": 0.13,
+       "p95_abs_frames": 0.581,
+       "max_abs_frames": 0.772
+      },
+      "-1": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": -0.001,
+       "bias_frames": -0.016,
+       "mae_frames": 0.031,
+       "p95_abs_frames": 0.137,
+       "max_abs_frames": 0.179
+      },
+      "-0.5": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": -0.007,
+       "bias_frames": -0.016,
+       "mae_frames": 0.018,
+       "p95_abs_frames": 0.067,
+       "max_abs_frames": 0.094
+      },
+      "0.5": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": -0.002,
+       "bias_frames": 0.002,
+       "mae_frames": 0.009,
+       "p95_abs_frames": 0.021,
+       "max_abs_frames": 0.027
+      },
+      "1": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": -0.001,
+       "bias_frames": 0.006,
+       "mae_frames": 0.008,
+       "p95_abs_frames": 0.03,
+       "max_abs_frames": 0.032
+      },
+      "1.5": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": -0.002,
+       "bias_frames": 0.011,
+       "mae_frames": 0.018,
+       "p95_abs_frames": 0.064,
+       "max_abs_frames": 0.085
+      },
+      "2.5": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": -0.002,
+       "bias_frames": 0.01,
+       "mae_frames": 0.017,
+       "p95_abs_frames": 0.059,
+       "max_abs_frames": 0.077
+      },
+      "3": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": -0.0,
+       "bias_frames": 0.011,
+       "mae_frames": 0.013,
+       "p95_abs_frames": 0.051,
+       "max_abs_frames": 0.061
+      },
+      "5": {
+       "n": 8,
+       "failed": 0,
+       "median_err_frames": -0.001,
+       "bias_frames": 0.012,
+       "mae_frames": 0.014,
+       "p95_abs_frames": 0.059,
+       "max_abs_frames": 0.072
+      }
+     },
+     "dataset_median_level": {
+      "max_abs_frames": 0.007,
+      "mean_abs_frames": 0.003,
+      "max_abs_ms": 0.24
+     },
+     "overall": {
+      "mae_frames": 0.04,
+      "mae_ms": 1.35,
+      "p95_abs_frames": 0.181,
+      "max_abs_frames": 0.881,
+      "int_mae_frames": 0.057,
+      "frac_mae_frames": 0.015,
+      "within_0p25_frame": 0.975,
+      "lost_after_shift": 0
+     },
+     "kind": "fixed"
+    }
+   },
+   "seconds": 410.9
+  },
+  {
+   "repo_id": "RoboCOIN/Agilex_Cobot_Magic_storage_towel",
+   "fps": 30.0,
+   "robot_type": "aloha",
+   "version": "v2.1",
+   "episodes": 24,
+   "cmd_state": {
+    "episodes_used": 24,
+    "baseline_lag_frames_median": 0.0,
+    "by_shift": {
+     "-5": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": 0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     },
+     "-3": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": 0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     },
+     "-1": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": 0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     },
+     "-0.5": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": 0.0,
+      "bias_frames": -0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     },
+     "0.5": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": -0.0,
+      "bias_frames": -0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     },
+     "1": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": -0.0,
+      "bias_frames": -0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     },
+     "1.5": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": -0.0,
+      "bias_frames": -0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     },
+     "2.5": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": -0.0,
+      "bias_frames": -0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     },
+     "3": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": -0.0,
+      "bias_frames": -0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     },
+     "5": {
+      "n": 24,
+      "failed": 0,
+      "median_err_frames": -0.0,
+      "bias_frames": -0.0,
+      "mae_frames": 0.0,
+      "p95_abs_frames": 0.0,
+      "max_abs_frames": 0.0
+     }
+    },
+    "dataset_median_level": {
+     "max_abs_frames": 0.0,
+     "mean_abs_frames": 0.0,
+     "max_abs_ms": 0.0
+    },
+    "overall": {
+     "mae_frames": 0.0,
+     "mae_ms": 0.0,
+     "p95_abs_frames": 0.0,
+     "max_abs_frames": 0.0,
+     "int_mae_frames": 0.0,
+     "frac_mae_frames": 0.0,
+     "within_0p25_frame": 1.0,
+     "lost_after_shift": 0
+    }
+   },
+   "video": {
+    "observation.images.cam_head_rgb": {
+     "episodes_used": 20,
+     "baseline_lag_frames_median": -0.454,
+     "by_shift": {
+      "-5": {
+       "n": 18,
+       "failed": 2,
+       "median_err_frames": 0.02,
+       "bias_frames": 1.296,
+       "mae_frames": 1.296,
+       "p95_abs_frames": 3.624,
+       "max_abs_frames": 22.854
+      },
+      "-3": {
+       "n": 19,
+       "failed": 1,
+       "median_err_frames": 0.016,
+       "bias_frames": 1.226,
+       "mae_frames": 1.227,
+       "p95_abs_frames": 2.477,
+       "max_abs_frames": 22.852
+      },
+      "-1": {
+       "n": 19,
+       "failed": 1,
+       "median_err_frames": 0.008,
+       "bias_frames": 1.212,
+       "mae_frames": 1.217,
+       "p95_abs_frames": 2.321,
+       "max_abs_frames": 22.852
+      },
+      "-0.5": {
+       "n": 19,
+       "failed": 1,
+       "median_err_frames": -0.031,
+       "bias_frames": -0.024,
+       "mae_frames": 0.067,
+       "p95_abs_frames": 0.146,
+       "max_abs_frames": 0.167
+      },
+      "0.5": {
+       "n": 19,
+       "failed": 1,
+       "median_err_frames": -0.054,
+       "bias_frames": -0.05,
+       "mae_frames": 0.078,
+       "p95_abs_frames": 0.189,
+       "max_abs_frames": 0.191
+      },
+      "1": {
+       "n": 19,
+       "failed": 1,
+       "median_err_frames": -0.015,
+       "bias_frames": -0.025,
+       "mae_frames": 0.035,
+       "p95_abs_frames": 0.104,
+       "max_abs_frames": 0.139
+      },
+      "1.5": {
+       "n": 18,
+       "failed": 2,
+       "median_err_frames": -0.054,
+       "bias_frames": -0.07,
+       "mae_frames": 0.094,
+       "p95_abs_frames": 0.247,
+       "max_abs_frames": 0.273
+      },
+      "2.5": {
+       "n": 18,
+       "failed": 2,
+       "median_err_frames": -0.079,
+       "bias_frames": -0.094,
+       "mae_frames": 0.108,
+       "p95_abs_frames": 0.243,
+       "max_abs_frames": 0.249
+      },
+      "3": {
+       "n": 19,
+       "failed": 1,
+       "median_err_frames": -0.033,
+       "bias_frames": -0.957,
+       "mae_frames": 0.978,
+       "p95_abs_frames": 2.134,
+       "max_abs_frames": 17.037
+      },
+      "5": {
+       "n": 19,
+       "failed": 1,
+       "median_err_frames": -0.048,
+       "bias_frames": -1.788,
+       "mae_frames": 1.879,
+       "p95_abs_frames": 16.438,
+       "max_abs_frames": 17.037
+      }
+     },
+     "dataset_median_level": {
+      "max_abs_frames": 0.079,
+      "mean_abs_frames": 0.036,
+      "max_abs_ms": 2.64
+     },
+     "overall": {
+      "mae_frames": 0.701,
+      "mae_ms": 23.37,
+      "p95_abs_frames": 0.27,
+      "max_abs_frames": 22.854,
+      "int_mae_frames": 1.104,
+      "frac_mae_frames": 0.086,
+      "within_0p25_frame": 0.941,
+      "lost_after_shift": 13
+     },
+     "kind": "fixed"
+    },
+    "observation.images.cam_right_wrist_rgb": {
+     "episodes_used": 24,
+     "baseline_lag_frames_median": 0.044,
+     "by_shift": {
+      "-5": {
+       "n": 24,
+       "failed": 0,
+       "median_err_frames": 0.036,
+       "bias_frames": 0.22,
+       "mae_frames": 0.22,
+       "p95_abs_frames": 0.285,
+       "max_abs_frames": 4.13
+      },
+      "-3": {
+       "n": 24,
+       "failed": 0,
+       "median_err_frames": 0.035,
+       "bias_frames": 0.22,
+       "mae_frames": 0.22,
+       "p95_abs_frames": 0.281,
+       "max_abs_frames": 4.125
+      },
+      "-1": {
+       "n": 24,
+       "failed": 0,
+       "median_err_frames": 0.033,
+       "bias_frames": 0.038,
+       "mae_frames": 0.038,
+       "p95_abs_frames": 0.083,
+       "max_abs_frames": 0.107
+      },
+      "-0.5": {
+       "n": 24,
+       "failed": 0,
+       "median_err_frames": 0.038,
+       "bias_frames": 0.03,
+       "mae_frames": 0.068,
+       "p95_abs_frames": 0.135,
+       "max_abs_frames": 0.138
+      },
+      "0.5": {
+       "n": 24,
+       "failed": 0,
+       "median_err_frames": -0.028,
+       "bias_frames": -0.019,
+       "mae_frames": 0.06,
+       "p95_abs_frames": 0.127,
+       "max_abs_frames": 0.168
+      },
+      "1": {
+       "n": 24,
+       "failed": 0,
+       "median_err_frames": -0.022,
+       "bias_frames": -0.026,
+       "mae_frames": 0.026,
+       "p95_abs_frames": 0.054,
+       "max_abs_frames": 0.113
+      },
+      "1.5": {
+       "n": 24,
+       "failed": 0,
+       "median_err_frames": -0.042,
+       "bias_frames": -0.029,
+       "mae_frames": 0.069,
+       "p95_abs_frames": 0.131,
+       "max_abs_frames": 0.205
+      },
+      "2.5": {
+       "n": 24,
+       "failed": 0,
+       "median_err_frames": -0.043,
+       "bias_frames": -0.029,
+       "mae_frames": 0.069,
+       "p95_abs_frames": 0.132,
+       "max_abs_frames": 0.205
+      },
+      "3": {
+       "n": 24,
+       "failed": 0,
+       "median_err_frames": -0.023,
+       "bias_frames": -0.03,
+       "mae_frames": 0.031,
+       "p95_abs_frames": 0.054,
+       "max_abs_frames": 0.203
+      },
+      "5": {
+       "n": 24,
+       "failed": 0,
+       "median_err_frames": -0.023,
+       "bias_frames": -0.017,
+       "mae_frames": 0.045,
+       "p95_abs_frames": 0.182,
+       "max_abs_frames": 0.325
+      }
+     },
+     "dataset_median_level": {
+      "max_abs_frames": 0.043,
+      "mean_abs_frames": 0.032,
+      "max_abs_ms": 1.43
+     },
+     "overall": {
+      "mae_frames": 0.085,
+      "mae_ms": 2.82,
+      "p95_abs_frames": 0.134,
+      "max_abs_frames": 4.13,
+      "int_mae_frames": 0.097,
+      "frac_mae_frames": 0.066,
+      "within_0p25_frame": 0.979,
+      "lost_after_shift": 0
+     },
+     "kind": "wrist"
+    }
+   },
+   "seconds": 162.2
+  }
+ ]
+}

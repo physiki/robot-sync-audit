@@ -1,0 +1,97 @@
+{
+ "repo_id": "kjh5678688/CK_handheld_demo_v18",
+ "auditor_version": "0.1.0",
+ "audited_at": "2026-12-29T03:57:19+0900",
+ "status": "failed",
+ "hub": {
+  "downloads": 77,
+  "likes": 0,
+  "gated": false,
+  "license": "apache-2.0",
+  "tags": [
+   "task_categories:robotics",
+   "license:apache-2.0",
+   "LeRobot"
+  ],
+  "n_files": 8,
+  "last_modified": "2026-03-03 15:21:31+00:00"
+ },
+ "meta": {
+  "codebase_version": "v3.0",
+  "robot_type": "ck_handheld_robot",
+  "fps": 30.0,
+  "total_episodes": 3,
+  "total_frames": 900,
+  "calibration_files": [],
+  "calibration_in_info": [],
+  "action_key": "action",
+  "state_key": "observation.state",
+  "cameras": {
+   "observation.images.front": {
+    "kind": "fixed",
+    "codec": "av1",
+    "height": 480,
+    "width": 640,
+    "fps": 30,
+    "pix_fmt": "yuv420p"
+   },
+   "observation.images.side": {
+    "kind": "fixed",
+    "codec": "av1",
+    "height": 480,
+    "width": 640,
+    "fps": 30,
+    "pix_fmt": "yuv420p"
+   }
+  },
+  "n_cameras": 2,
+  "image_features_in_parquet": [],
+  "action_dim": 9,
+  "state_dim": 2,
+  "action_names": [
+   "handheld.x",
+   "handheld.y",
+   "handheld.z",
+   "handheld.qw",
+   "handheld.qx",
+   "handheld.qy",
+   "handheld.qz",
+   "gripper.cmd",
+   "rotate.target_deg"
+  ],
+  "state_names": [
+   "gripper.pos",
+   "rotate.pos"
+  ],
+  "units_in_names": true,
+  "frame_in_names": false,
+  "action_kind": "cartesian",
+  "state_kind": "joint",
+  "sim_suspect": false,
+  "readme": {
+   "chars": 3514,
+   "template_only": true,
+   "units": false,
+   "frame": false,
+   "calibration": false,
+   "sim": false,
+   "human_video": false
+  },
+  "calibration_declared": false
+ },
+ "error": "RuntimeError: no meta/episodes files",
+ "traceback": "RuntimeError: no meta/episodes files",
+ "timing_s": {
+  "meta": 1.0,
+  "total": 1.3
+ },
+ "download": {
+  "bytes": 6807,
+  "requests": 2
+ },
+ "target": {
+  "group": "random",
+  "rank": 68106,
+  "downloads": 77
+ }
+}

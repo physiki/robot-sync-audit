@@ -1,0 +1,805 @@
+{
+ "repo_id": "lerobot/xarm_push_medium",
+ "auditor_version": "0.1.0",
+ "audited_at": "2026-12-29T03:43:39+0900",
+ "status": "ok",
+ "hub": {
+  "downloads": 3632,
+  "likes": 1,
+  "gated": false,
+  "license": "mit",
+  "tags": [
+   "task_categories:robotics",
+   "license:mit",
+   "size_categories:10K<n<100K",
+   "modality:tabular",
+   "modality:timeseries",
+   "modality:video",
+   "arxiv:2203.04955",
+   "LeRobot"
+  ],
+  "n_files": 8,
+  "last_modified": "2025-09-27 11:40:10+00:00"
+ },
+ "meta": {
+  "codebase_version": "v3.0",
+  "robot_type": "unknown",
+  "fps": 15.0,
+  "total_episodes": 800,
+  "total_frames": 20000,
+  "calibration_files": [],
+  "calibration_in_info": [],
+  "action_key": "action",
+  "state_key": "observation.state",
+  "cameras": {
+   "observation.image": {
+    "kind": "fixed",
+    "codec": "av1",
+    "height": 84,
+    "width": 84,
+    "fps": 15.0,
+    "pix_fmt": "yuv420p"
+   }
+  },
+  "n_cameras": 1,
+  "image_features_in_parquet": [],
+  "action_dim": 3,
+  "state_dim": 4,
+  "action_names": [
+   "motor_0",
+   "motor_1",
+   "motor_2"
+  ],
+  "state_names": [
+   "motor_0",
+   "motor_1",
+   "motor_2",
+   "motor_3"
+  ],
+  "units_in_names": false,
+  "frame_in_names": false,
+  "action_kind": "joint",
+  "state_kind": "joint",
+  "sim_suspect": false,
+  "readme": {
+   "chars": 3210,
+   "template_only": true,
+   "units": false,
+   "frame": false,
+   "calibration": false,
+   "sim": false,
+   "human_video": false
+  },
+  "calibration_declared": false
+ },
+ "sample": {
+  "data_files": [
+   "data/chunk-000/file-000.parquet"
+  ],
+  "video_files": {},
+  "skipped_cams": {},
+  "episodes": 50,
+  "frames": 1250,
+  "episode_ids": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49
+  ],
+  "cameras_measured": [
+   "observation.image"
+  ]
+ },
+ "time": {
+  "max_dev_from_index_over_fps_s": 1e-07,
+  "synthetic": true,
+  "dt_on_fps_grid_frac": 1.0,
+  "ts_class": "computed",
+  "starts_at_zero": true,
+  "dt": {
+   "median_ms": 66.667,
+   "mean_ms": 66.667,
+   "std_ms": 0.0,
+   "p1_ms": 66.667,
+   "p99_ms": 66.667,
+   "max_ms": 66.667,
+   "dropped_gt_1p5": 0,
+   "dup_lt_0p5": 0,
+   "n": 1200
+  },
+  "fps_mismatch": false,
+  "frame_index_gaps": 0,
+  "nonmonotonic": 0,
+  "episode_length_mismatch": 0,
+  "video": {
+   "observation.image": {
+    "episodes": 50,
+    "episodes_truncated": 0,
+    "frame_count_equal": 50,
+    "frame_count_diff_max": 0,
+    "rows_off_1e-4s": 0,
+    "rows_no_frame": 0,
+    "rows": 1250,
+    "pts_constant": true,
+    "pts_gaps": 0,
+    "pts_dups": 0,
+    "pts_std_ms_max": 0.0,
+    "pts_median_s": 0.066667,
+    "duration_mismatch_eps": []
+   }
+  }
+ },
+ "lag_cmd_state": {
+  "match": "partial name match (3)",
+  "joints_used": [
+   "motor_0",
+   "motor_1",
+   "motor_2"
+  ],
+  "n_episodes": 50,
+  "n_ok": 0,
+  "undetermined_reasons": {
+   "episode too short": 50
+  },
+  "status": "undetermined",
+  "reason": "determined episodes 0/50, main reason: episode too short",
+  "state_equals_action_frac": 0.0,
+  "state_equals_prev_action_frac": 0.0,
+  "state_equals_action_2back_frac": 0.0,
+  "copied_dims": {},
+  "per_episode": [
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 0
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 1
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 2
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 3
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 4
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 5
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 6
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 7
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 8
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 9
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 10
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 11
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 12
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 13
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 14
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 15
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 16
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 17
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 18
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 19
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 20
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 21
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 22
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 23
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 24
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 25
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 26
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 27
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 28
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 29
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 30
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 31
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 32
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 33
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 34
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 35
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 36
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 37
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 38
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 39
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 40
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 41
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 42
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 43
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 44
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 45
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 46
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 47
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 48
+   },
+   {
+    "status": "undetermined",
+    "reason": "episode too short",
+    "ep": 49
+   }
+  ]
+ },
+ "video_sync": {
+  "observation.image": {
+   "n_episodes": 50,
+   "n_ok": 0,
+   "undetermined_reasons": {
+    "episode too short / too few video frames": 50
+   },
+   "status": "undetermined",
+   "reason": "determined episodes 0/50, main reason: episode too short / too few video frames",
+   "kind": "fixed",
+   "codec": "libdav1d",
+   "resolution": "84x84",
+   "per_episode": [
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 0
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 1
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 2
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 3
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 4
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 5
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 6
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 7
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 8
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 9
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 10
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 11
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 12
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 13
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 14
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 15
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 16
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 17
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 18
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 19
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 20
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 21
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 22
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 23
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 24
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 25
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 26
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 27
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 28
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 29
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 30
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 31
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 32
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 33
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 34
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 35
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 36
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 37
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 38
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 39
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 40
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 41
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 42
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 43
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 44
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 45
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 46
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 47
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 48
+    },
+    {
+     "status": "undetermined",
+     "reason": "episode too short / too few video frames",
+     "ep": 49
+    }
+   ]
+  }
+ },
+ "anomalies": {
+  "nan_inf": {
+   "action": 0,
+   "state": 0
+  },
+  "state_repeat_frac": 0.0,
+  "state_repeat_runlen_hist": {},
+  "state_frozen_while_commanded": {
+   "runs": 0,
+   "frames": 0,
+   "episodes": 0,
+   "min_run_frames": 5
+  },
+  "state_dims_never_move": [],
+  "action_dims_never_move": [],
+  "state_spikes": 46,
+  "state_spikes_detail": {
+   "count": 46,
+   "by_dim": {
+    "motor_3": 45,
+    "motor_1": 1
+   },
+   "examples": {
+    "motor_3": {
+     "ep": 1,
+     "frame": 1,
+     "values": [
+      0.8514,
+      0.8384,
+      0.849
+     ],
+     "range_p1_p99": 0.0245,
+     "typical_step": 0.00021
+    },
+    "motor_1": {
+     "ep": 31,
+     "frame": 1,
+     "values": [
+      0.2776,
+      0.3297,
+      0.2657
+     ],
+     "range_p1_p99": 0.232,
+     "typical_step": 0.00489
+    }
+   },
+   "quat_flips": 0,
+   "dims_checked": 4,
+   "rule": "v3"
+  },
+  "outside_meta_minmax": {
+   "action": 0,
+   "observation.state": 0
+  },
+  "episode_stats_mismatch": {
+   "episodes_checked": 50,
+   "episodes_mismatch": 0,
+   "worst_rel": 0.0002
+  },
+  "video": {
+   "observation.image": {
+    "frames": 1252,
+    "dup_frames": 6,
+    "dup_frac": 0.0048,
+    "dup_while_moving": 0,
+    "moving_rows": 350,
+    "black_frames": 0
+   }
+  },
+  "flags": [
+   "one-frame state spikes"
+  ]
+ },
+ "timing_s": {
+  "meta": 1.0,
+  "data": 5.3,
+  "video": 3.2,
+  "lag": 0.0,
+  "analyze": 0.0,
+  "total": 9.5
+ },
+ "download": {
+  "bytes": 16315190,
+  "requests": 9
+ },
+ "target": {
+  "group": "random",
+  "rank": 382,
+  "downloads": 3632
+ }
+}

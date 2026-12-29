@@ -1,0 +1,454 @@
+{
+ "repo_id": "naosu00roboma/so101_pick_place",
+ "auditor_version": "0.1.0",
+ "audited_at": "2026-12-29T03:46:58+0900",
+ "status": "ok",
+ "hub": {
+  "downloads": 138,
+  "likes": 0,
+  "gated": false,
+  "license": "apache-2.0",
+  "tags": [
+   "task_categories:robotics",
+   "license:apache-2.0",
+   "size_categories:10K<n<100K",
+   "modality:tabular",
+   "modality:timeseries",
+   "modality:video",
+   "LeRobot"
+  ],
+  "n_files": 8,
+  "last_modified": "2026-10-24 08:10:50+00:00"
+ },
+ "meta": {
+  "codebase_version": "v3.0",
+  "robot_type": "so_follower",
+  "fps": 30.0,
+  "total_episodes": 10,
+  "total_frames": 17833,
+  "calibration_files": [],
+  "calibration_in_info": [],
+  "action_key": "action",
+  "state_key": "observation.state",
+  "cameras": {
+   "observation.images.front": {
+    "kind": "fixed",
+    "codec": "av1",
+    "height": 480,
+    "width": 640,
+    "fps": 30,
+    "pix_fmt": "yuv420p"
+   }
+  },
+  "n_cameras": 1,
+  "image_features_in_parquet": [],
+  "action_dim": 6,
+  "state_dim": 6,
+  "action_names": [
+   "shoulder_pan.pos",
+   "shoulder_lift.pos",
+   "elbow_flex.pos",
+   "wrist_flex.pos",
+   "wrist_roll.pos",
+   "gripper.pos"
+  ],
+  "state_names": [
+   "shoulder_pan.pos",
+   "shoulder_lift.pos",
+   "elbow_flex.pos",
+   "wrist_flex.pos",
+   "wrist_roll.pos",
+   "gripper.pos"
+  ],
+  "units_in_names": false,
+  "frame_in_names": false,
+  "action_kind": "joint",
+  "state_kind": "joint",
+  "sim_suspect": false,
+  "readme": {
+   "chars": 3566,
+   "template_only": true,
+   "units": false,
+   "frame": false,
+   "calibration": false,
+   "sim": false,
+   "human_video": false
+  },
+  "calibration_declared": false
+ },
+ "sample": {
+  "data_files": [
+   "data/chunk-000/file-000.parquet"
+  ],
+  "video_files": {},
+  "skipped_cams": {},
+  "episodes": 10,
+  "frames": 17833,
+  "episode_ids": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "cameras_measured": [
+   "observation.images.front"
+  ]
+ },
+ "time": {
+  "max_dev_from_index_over_fps_s": 1.8e-06,
+  "synthetic": true,
+  "dt_on_fps_grid_frac": 1.0,
+  "ts_class": "computed",
+  "starts_at_zero": true,
+  "dt": {
+   "median_ms": 33.333,
+   "mean_ms": 33.333,
+   "std_ms": 0.001,
+   "p1_ms": 33.333,
+   "p99_ms": 33.337,
+   "max_ms": 33.337,
+   "dropped_gt_1p5": 0,
+   "dup_lt_0p5": 0,
+   "n": 17823
+  },
+  "fps_mismatch": false,
+  "frame_index_gaps": 0,
+  "nonmonotonic": 0,
+  "episode_length_mismatch": 0,
+  "video": {
+   "observation.images.front": {
+    "episodes": 8,
+    "episodes_truncated": 0,
+    "frame_count_equal": 8,
+    "frame_count_diff_max": 0,
+    "rows_off_1e-4s": 0,
+    "rows_no_frame": 0,
+    "rows": 14250,
+    "pts_constant": true,
+    "pts_gaps": 0,
+    "pts_dups": 0,
+    "pts_std_ms_max": 0.0,
+    "pts_median_s": 0.033333,
+    "duration_mismatch_eps": []
+   }
+  }
+ },
+ "lag_cmd_state": {
+  "match": "same names",
+  "joints_used": [
+   "shoulder_pan.pos",
+   "shoulder_lift.pos",
+   "elbow_flex.pos",
+   "wrist_flex.pos",
+   "wrist_roll.pos"
+  ],
+  "n_episodes": 10,
+  "n_ok": 9,
+  "undetermined_reasons": {
+   "low correlation": 1
+  },
+  "pooled": {
+   "lag_frames": 2.734,
+   "lag_ms": 91.1,
+   "corr": 0.966,
+   "edge": false
+  },
+  "status": "ok",
+  "lag_frames": {
+   "n": 9,
+   "min": 2.596,
+   "p10": 2.637,
+   "p25": 2.658,
+   "median": 2.732,
+   "p75": 2.824,
+   "p90": 2.841,
+   "max": 2.872,
+   "mean": 2.742,
+   "std": 0.09
+  },
+  "lag_ms": {
+   "n": 9,
+   "min": 86.5,
+   "p10": 87.9,
+   "p25": 88.6,
+   "median": 91.1,
+   "p75": 94.1,
+   "p90": 94.7,
+   "max": 95.7,
+   "mean": 91.4,
+   "std": 3.0
+  },
+  "corr": {
+   "n": 9,
+   "min": 0.933,
+   "p10": 0.952,
+   "p25": 0.959,
+   "median": 0.969,
+   "p75": 0.98,
+   "p90": 0.981,
+   "max": 0.982,
+   "mean": 0.967,
+   "std": 0.015
+  },
+  "state_equals_action_frac": 0.0,
+  "state_equals_prev_action_frac": 0.0,
+  "state_equals_action_2back_frac": 0.0,
+  "copied_dims": {},
+  "per_episode": [
+   {
+    "status": "ok",
+    "lag": 2.658,
+    "corr": 0.961,
+    "joints": 5,
+    "ep": 0
+   },
+   {
+    "status": "ok",
+    "lag": 2.833,
+    "corr": 0.977,
+    "joints": 5,
+    "ep": 1
+   },
+   {
+    "status": "ok",
+    "lag": 2.72,
+    "corr": 0.98,
+    "joints": 4,
+    "ep": 2
+   },
+   {
+    "status": "undetermined",
+    "reason": "low correlation",
+    "corr": 0.067,
+    "lag": 22.0,
+    "ep": 3
+   },
+   {
+    "status": "ok",
+    "lag": 2.648,
+    "corr": 0.959,
+    "joints": 5,
+    "ep": 4
+   },
+   {
+    "status": "ok",
+    "lag": 2.798,
+    "corr": 0.981,
+    "joints": 5,
+    "ep": 5
+   },
+   {
+    "status": "ok",
+    "lag": 2.872,
+    "corr": 0.982,
+    "joints": 5,
+    "ep": 6
+   },
+   {
+    "status": "ok",
+    "lag": 2.824,
+    "corr": 0.933,
+    "joints": 5,
+    "ep": 7
+   },
+   {
+    "status": "ok",
+    "lag": 2.732,
+    "corr": 0.969,
+    "joints": 5,
+    "ep": 8
+   },
+   {
+    "status": "ok",
+    "lag": 2.596,
+    "corr": 0.956,
+    "joints": 5,
+    "ep": 9
+   }
+  ]
+ },
+ "video_sync": {
+  "observation.images.front": {
+   "n_episodes": 8,
+   "n_ok": 8,
+   "undetermined_reasons": {},
+   "pooled": {
+    "lag_frames": 2.139,
+    "lag_ms": 71.3,
+    "corr": 0.7,
+    "edge": false
+   },
+   "status": "ok",
+   "lag_frames": {
+    "n": 8,
+    "min": 1.287,
+    "p10": 1.526,
+    "p25": 1.679,
+    "median": 2.19,
+    "p75": 2.531,
+    "p90": 2.832,
+    "max": 3.065,
+    "mean": 2.157,
+    "std": 0.563
+   },
+   "lag_ms": {
+    "n": 8,
+    "min": 42.9,
+    "p10": 50.9,
+    "p25": 56.0,
+    "median": 73.0,
+    "p75": 84.4,
+    "p90": 94.4,
+    "max": 102.2,
+    "mean": 71.9,
+    "std": 18.8
+   },
+   "corr": {
+    "n": 8,
+    "min": 0.623,
+    "p10": 0.648,
+    "p25": 0.667,
+    "median": 0.7,
+    "p75": 0.741,
+    "p90": 0.751,
+    "max": 0.768,
+    "mean": 0.701,
+    "std": 0.046
+   },
+   "kind": "fixed",
+   "codec": "libdav1d",
+   "resolution": "640x480",
+   "per_episode": [
+    {
+     "status": "ok",
+     "lag": 1.696,
+     "corr": 0.744,
+     "ep": 0
+    },
+    {
+     "status": "ok",
+     "lag": 1.629,
+     "corr": 0.739,
+     "ep": 1
+    },
+    {
+     "status": "ok",
+     "lag": 2.058,
+     "corr": 0.67,
+     "ep": 2
+    },
+    {
+     "status": "ok",
+     "lag": 1.287,
+     "corr": 0.659,
+     "ep": 3
+    },
+    {
+     "status": "ok",
+     "lag": 3.065,
+     "corr": 0.623,
+     "ep": 4
+    },
+    {
+     "status": "ok",
+     "lag": 2.732,
+     "corr": 0.715,
+     "ep": 5
+    },
+    {
+     "status": "ok",
+     "lag": 2.322,
+     "corr": 0.768,
+     "ep": 6
+    },
+    {
+     "status": "ok",
+     "lag": 2.464,
+     "corr": 0.686,
+     "ep": 7
+    }
+   ]
+  }
+ },
+ "anomalies": {
+  "nan_inf": {
+   "action": 0,
+   "state": 0
+  },
+  "state_repeat_frac": 0.7356,
+  "state_repeat_runlen_hist": {
+   "1": 57,
+   "2": 27,
+   "3": 22,
+   "4": 14,
+   "5": 15,
+   "6": 7,
+   "7": 13,
+   "8": 8,
+   "9": 10,
+   "10": 86
+  },
+  "state_frozen_while_commanded": {
+   "runs": 0,
+   "frames": 0,
+   "episodes": 0,
+   "min_run_frames": 9
+  },
+  "state_dims_never_move": [],
+  "action_dims_never_move": [],
+  "state_spikes": 0,
+  "state_spikes_detail": {
+   "count": 0,
+   "by_dim": {},
+   "examples": {},
+   "quat_flips": 0,
+   "dims_checked": 6,
+   "rule": "v3"
+  },
+  "outside_meta_minmax": {
+   "action": 0,
+   "observation.state": 0
+  },
+  "episode_stats_mismatch": {
+   "episodes_checked": 10,
+   "episodes_mismatch": 0,
+   "worst_rel": 0.0143
+  },
+  "video": {
+   "observation.images.front": {
+    "frames": 14252,
+    "dup_frames": 1704,
+    "dup_frac": 0.1196,
+    "dup_while_moving": 335,
+    "moving_rows": 3755,
+    "black_frames": 0
+   }
+  },
+  "flags": [
+   "repeated video frames while moving (observation.images.front)"
+  ]
+ },
+ "timing_s": {
+  "meta": 1.0,
+  "data": 5.8,
+  "video": 43.0,
+  "lag": 0.1,
+  "analyze": 0.5,
+  "total": 50.4
+ },
+ "download": {
+  "bytes": 149034256,
+  "requests": 9
+ },
+ "target": {
+  "group": "random",
+  "rank": 27028,
+  "downloads": 138
+ }
+}

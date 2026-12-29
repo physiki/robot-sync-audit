@@ -1,0 +1,678 @@
+[
+ {
+  "ep": "ep00",
+  "uuid": "AUTOLab+5d05c5aa+2023-07-07-19h-00m-44s",
+  "n_steps": 443,
+  "lr": {
+   "episode_index": 55809,
+   "offset": 0,
+   "err": 0.0,
+   "len": 442,
+   "date": "5d05c5aa",
+   "collector_id": "5d05c5aa"
+  }
+ },
+ {
+  "ep": "ep01",
+  "uuid": "AUTOLab+9aed6d7a+2023-11-13-16h-39m-48s",
+  "n_steps": 725,
+  "lr": {
+   "episode_index": 52342,
+   "offset": 0,
+   "err": 0.0,
+   "len": 724,
+   "date": "9aed6d7a",
+   "collector_id": "9aed6d7a"
+  }
+ },
+ {
+  "ep": "ep02",
+  "uuid": "AUTOLab+0d4edc83+2023-12-02-17h-55m-36s",
+  "n_steps": 54,
+  "lr": {
+   "episode_index": 72257,
+   "offset": 0,
+   "err": 0.0,
+   "len": 53,
+   "date": "0d4edc83",
+   "collector_id": "0d4edc83"
+  }
+ },
+ {
+  "ep": "ep03",
+  "uuid": "AUTOLab+84bd5053+2023-09-12-12h-24m-36s",
+  "n_steps": 252,
+  "lr": {
+   "episode_index": 90029,
+   "offset": 0,
+   "err": 0.0,
+   "len": 251,
+   "date": "84bd5053",
+   "collector_id": "84bd5053"
+  }
+ },
+ {
+  "ep": "ep04",
+  "uuid": "CLVR+13759f6e+2023-05-15-23h-45m-24s",
+  "n_steps": 254,
+  "lr": {
+   "episode_index": 5473,
+   "offset": 0,
+   "err": 0.0,
+   "len": 253,
+   "date": "13759f6e",
+   "collector_id": "13759f6e"
+  }
+ },
+ {
+  "ep": "ep05",
+  "uuid": "CLVR+236539bc+2023-05-09-01h-39m-43s",
+  "n_steps": 181,
+  "lr": {
+   "episode_index": 69798,
+   "offset": 0,
+   "err": 0.0,
+   "len": 180,
+   "date": "236539bc",
+   "collector_id": "236539bc"
+  }
+ },
+ {
+  "ep": "ep06",
+  "uuid": "CLVR+13759f6e+2023-06-03-17h-32m-46s",
+  "n_steps": 297,
+  "lr": {
+   "episode_index": 53692,
+   "offset": 0,
+   "err": 0.0,
+   "len": 296,
+   "date": "13759f6e",
+   "collector_id": "13759f6e"
+  }
+ },
+ {
+  "ep": "ep07",
+  "uuid": "CLVR+13759f6e+2023-05-18-19h-31m-58s",
+  "n_steps": 85,
+  "lr": {
+   "episode_index": 60080,
+   "offset": 0,
+   "err": 0.0,
+   "len": 84,
+   "date": "13759f6e",
+   "collector_id": "13759f6e"
+  }
+ },
+ {
+  "ep": "ep08",
+  "uuid": "GuptaLab+553d1bd5+2023-07-09-18h-59m-44s",
+  "n_steps": 668,
+  "lr": {
+   "episode_index": 46259,
+   "offset": 0,
+   "err": 0.0,
+   "len": 667,
+   "date": "553d1bd5",
+   "collector_id": "553d1bd5"
+  }
+ },
+ {
+  "ep": "ep09",
+  "uuid": "GuptaLab+553d1bd5+2023-06-18-21h-34m-22s",
+  "n_steps": 90,
+  "lr": {
+   "episode_index": 63248,
+   "offset": 0,
+   "err": 0.0,
+   "len": 89,
+   "date": "553d1bd5",
+   "collector_id": "553d1bd5"
+  }
+ },
+ {
+  "ep": "ep10",
+  "uuid": "GuptaLab+553d1bd5+2023-05-28-17h-52m-23s",
+  "n_steps": 377,
+  "lr": {
+   "episode_index": 55153,
+   "offset": 0,
+   "err": 0.0,
+   "len": 376,
+   "date": "553d1bd5",
+   "collector_id": "553d1bd5"
+  }
+ },
+ {
+  "ep": "ep11",
+  "uuid": "GuptaLab+553d1bd5+2023-04-30-17h-46m-22s",
+  "n_steps": 90,
+  "lr": {
+   "episode_index": 32780,
+   "offset": 0,
+   "err": 0.0,
+   "len": 89,
+   "date": "553d1bd5",
+   "collector_id": "553d1bd5"
+  }
+ },
+ {
+  "ep": "ep12",
+  "uuid": "ILIAD+sbd7d2c6+2023-05-07-17h-20m-28s",
+  "n_steps": 323,
+  "lr": {
+   "episode_index": 39968,
+   "offset": 0,
+   "err": 0.0,
+   "len": 322,
+   "date": "sbd7d2c6",
+   "collector_id": "sbd7d2c6"
+  }
+ },
+ {
+  "ep": "ep13",
+  "uuid": "ILIAD+j807b3f8+2023-06-11-16h-19m-54s",
+  "n_steps": 367,
+  "lr": {
+   "episode_index": 59627,
+   "offset": 0,
+   "err": 0.0,
+   "len": 366,
+   "date": "j807b3f8",
+   "collector_id": "j807b3f8"
+  }
+ },
+ {
+  "ep": "ep14",
+  "uuid": "ILIAD+7e97d04f+2023-06-05-12h-37m-07s",
+  "n_steps": 268,
+  "lr": {
+   "episode_index": 25564,
+   "offset": 0,
+   "err": 0.0,
+   "len": 267,
+   "date": "7e97d04f",
+   "collector_id": "7e97d04f"
+  }
+ },
+ {
+  "ep": "ep15",
+  "uuid": "ILIAD+5e938e3b+2023-07-21-09h-19m-09s",
+  "n_steps": 323,
+  "lr": {
+   "episode_index": 84794,
+   "offset": 0,
+   "err": 0.0,
+   "len": 322,
+   "date": "5e938e3b",
+   "collector_id": "5e938e3b"
+  }
+ },
+ {
+  "ep": "ep16",
+  "uuid": "IPRL+5085c3ce+2023-10-09-21h-55m-18s",
+  "n_steps": 688,
+  "lr": {
+   "episode_index": 60343,
+   "offset": 0,
+   "err": 0.0,
+   "len": 687,
+   "date": "5085c3ce",
+   "collector_id": "5085c3ce"
+  }
+ },
+ {
+  "ep": "ep17",
+  "uuid": "IPRL+7790ec0a+2023-05-13-09h-40m-46s",
+  "n_steps": 265,
+  "lr": {
+   "episode_index": 43759,
+   "offset": 0,
+   "err": 0.0,
+   "len": 264,
+   "date": "7790ec0a",
+   "collector_id": "7790ec0a"
+  }
+ },
+ {
+  "ep": "ep18",
+  "uuid": "IPRL+7790ec0a+2023-04-21-21h-10m-16s",
+  "n_steps": 263,
+  "lr": {
+   "episode_index": 5208,
+   "offset": 0,
+   "err": 0.0,
+   "len": 262,
+   "date": "7790ec0a",
+   "collector_id": "7790ec0a"
+  }
+ },
+ {
+  "ep": "ep19",
+  "uuid": "IPRL+edf28ef3+2023-05-12-15h-30m-22s",
+  "n_steps": 222,
+  "lr": {
+   "episode_index": 29355,
+   "offset": 0,
+   "err": 0.0,
+   "len": 221,
+   "date": "edf28ef3",
+   "collector_id": "edf28ef3"
+  }
+ },
+ {
+  "ep": "ep20",
+  "uuid": "IRIS+7dfa2da3+2023-11-02-15h-37m-40s",
+  "n_steps": 194,
+  "lr": {
+   "episode_index": 50365,
+   "offset": 0,
+   "err": 0.0,
+   "len": 193,
+   "date": "7dfa2da3",
+   "collector_id": "7dfa2da3"
+  }
+ },
+ {
+  "ep": "ep21",
+  "uuid": "IRIS+y2a59979+2023-06-17-19h-55m-50s",
+  "n_steps": 225,
+  "lr": {
+   "episode_index": 76281,
+   "offset": 0,
+   "err": 0.0,
+   "len": 224,
+   "date": "y2a59979",
+   "collector_id": "y2a59979"
+  }
+ },
+ {
+  "ep": "ep22",
+  "uuid": "IRIS+7dfa2da3+2023-11-02-15h-42m-41s",
+  "n_steps": 122,
+  "lr": {
+   "episode_index": 21170,
+   "offset": 0,
+   "err": 0.0,
+   "len": 121,
+   "date": "7dfa2da3",
+   "collector_id": "7dfa2da3"
+  }
+ },
+ {
+  "ep": "ep23",
+  "uuid": "IRIS+226b9f35+2023-11-13-11h-56m-37s",
+  "n_steps": 15,
+  "lr": {
+   "episode_index": 66355,
+   "offset": 0,
+   "err": 0.0,
+   "len": 14,
+   "date": "226b9f35",
+   "collector_id": "226b9f35"
+  }
+ },
+ {
+  "ep": "ep24",
+  "uuid": "PennPAL+acda9df3+2023-06-15-17h-54m-14s",
+  "n_steps": 307,
+  "lr": {
+   "episode_index": 94328,
+   "offset": 0,
+   "err": 0.0,
+   "len": 306,
+   "date": "acda9df3",
+   "collector_id": "acda9df3"
+  }
+ },
+ {
+  "ep": "ep25",
+  "uuid": "PennPAL+c5f808b7+2023-06-16-15h-52m-23s",
+  "n_steps": 176,
+  "lr": {
+   "episode_index": 59905,
+   "offset": 0,
+   "err": 0.0,
+   "len": 175,
+   "date": "c5f808b7",
+   "collector_id": "c5f808b7"
+  }
+ },
+ {
+  "ep": "ep26",
+  "uuid": "PennPAL+c5f808b7+2023-10-24-23h-08m-26s",
+  "n_steps": 615,
+  "lr": {
+   "episode_index": 29204,
+   "offset": 0,
+   "err": 0.0,
+   "len": 614,
+   "date": "c5f808b7",
+   "collector_id": "c5f808b7"
+  }
+ },
+ {
+  "ep": "ep27",
+  "uuid": "PennPAL+c5f808b7+2023-10-09-20h-58m-48s",
+  "n_steps": 89,
+  "lr": {
+   "episode_index": 92058,
+   "offset": 0,
+   "err": 0.0,
+   "len": 88,
+   "date": "c5f808b7",
+   "collector_id": "c5f808b7"
+  }
+ },
+ {
+  "ep": "ep28",
+  "uuid": "RAD+c6cf6b42+2023-11-25-18h-15m-34s",
+  "n_steps": 800,
+  "lr": {
+   "episode_index": 94513,
+   "offset": 0,
+   "err": 0.0,
+   "len": 799,
+   "date": "c6cf6b42",
+   "collector_id": "c6cf6b42"
+  }
+ },
+ {
+  "ep": "ep29",
+  "uuid": "RAD+62828209+2023-12-21-10h-31m-48s",
+  "n_steps": 440,
+  "lr": {
+   "episode_index": 42154,
+   "offset": 0,
+   "err": 0.0,
+   "len": 439,
+   "date": "62828209",
+   "collector_id": "62828209"
+  }
+ },
+ {
+  "ep": "ep30",
+  "uuid": "RAD+62828209+2023-09-09-07h-51m-40s",
+  "n_steps": 143,
+  "lr": {
+   "episode_index": 28134,
+   "offset": 0,
+   "err": 0.0,
+   "len": 142,
+   "date": "62828209",
+   "collector_id": "62828209"
+  }
+ },
+ {
+  "ep": "ep31",
+  "uuid": "RAD+c6cf6b42+2023-12-16-16h-01m-13s",
+  "n_steps": 202,
+  "lr": {
+   "episode_index": 80808,
+   "offset": 0,
+   "err": 0.0,
+   "len": 201,
+   "date": "c6cf6b42",
+   "collector_id": "c6cf6b42"
+  }
+ },
+ {
+  "ep": "ep32",
+  "uuid": "RAIL+d027f2ae+2023-06-27-21h-03m-15s",
+  "n_steps": 6,
+  "lr": {
+   "episode_index": 51841,
+   "offset": 0,
+   "err": 0.0,
+   "len": 5,
+   "date": "d027f2ae",
+   "collector_id": "d027f2ae"
+  }
+ },
+ {
+  "ep": "ep33",
+  "uuid": "RAIL+d027f2ae+2023-11-03-10h-59m-21s",
+  "n_steps": 120,
+  "lr": {
+   "episode_index": 34038,
+   "offset": 0,
+   "err": 0.0,
+   "len": 119,
+   "date": "d027f2ae",
+   "collector_id": "d027f2ae"
+  }
+ },
+ {
+  "ep": "ep34",
+  "uuid": "RAIL+80edfcb1+2023-07-15-19h-18m-26s",
+  "n_steps": 12,
+  "lr": {
+   "episode_index": 34772,
+   "offset": 0,
+   "err": 0.0,
+   "len": 11,
+   "date": "80edfcb1",
+   "collector_id": "80edfcb1"
+  }
+ },
+ {
+  "ep": "ep35",
+  "uuid": "RAIL+d027f2ae+2023-10-03-11h-23m-45s",
+  "n_steps": 78,
+  "lr": {
+   "episode_index": 78221,
+   "offset": 0,
+   "err": 0.0,
+   "len": 78,
+   "date": "d027f2ae",
+   "collector_id": "d027f2ae"
+  }
+ },
+ {
+  "ep": "ep36",
+  "uuid": "REAL+4f8ca688+2023-05-27-11h-45m-42s",
+  "n_steps": 244,
+  "lr": {
+   "episode_index": 6634,
+   "offset": 0,
+   "err": 0.0,
+   "len": 243,
+   "date": "4f8ca688",
+   "collector_id": "4f8ca688"
+  }
+ },
+ {
+  "ep": "ep37",
+  "uuid": "REAL+75b7b0f9+2023-09-10-12h-12m-21s",
+  "n_steps": 141,
+  "lr": {
+   "episode_index": 26911,
+   "offset": 0,
+   "err": 0.0,
+   "len": 140,
+   "date": "75b7b0f9",
+   "collector_id": "75b7b0f9"
+  }
+ },
+ {
+  "ep": "ep38",
+  "uuid": "REAL+4f8ca688+2023-05-27-11h-15m-32s",
+  "n_steps": 401,
+  "lr": {
+   "episode_index": 45177,
+   "offset": 0,
+   "err": 0.0,
+   "len": 400,
+   "date": "4f8ca688",
+   "collector_id": "4f8ca688"
+  }
+ },
+ {
+  "ep": "ep39",
+  "uuid": "REAL+4dbb5646+2023-04-28-10h-34m-13s",
+  "n_steps": 2533,
+  "lr": {
+   "episode_index": 61550,
+   "offset": 0,
+   "err": 0.0,
+   "len": 2532,
+   "date": "4dbb5646",
+   "collector_id": "4dbb5646"
+  }
+ },
+ {
+  "ep": "ep40",
+  "uuid": "RPL+cb4f6842+2023-06-04-13h-15m-07s",
+  "n_steps": 284,
+  "lr": {
+   "episode_index": 40970,
+   "offset": 0,
+   "err": 0.0,
+   "len": 283,
+   "date": "cb4f6842",
+   "collector_id": "cb4f6842"
+  }
+ },
+ {
+  "ep": "ep41",
+  "uuid": "RPL+cb4f6842+2023-05-23-12h-10m-12s",
+  "n_steps": 402,
+  "lr": {
+   "episode_index": 55247,
+   "offset": 0,
+   "err": 0.0,
+   "len": 401,
+   "date": "cb4f6842",
+   "collector_id": "cb4f6842"
+  }
+ },
+ {
+  "ep": "ep42",
+  "uuid": "RPL+38ccaeb7+2023-04-23-17h-20m-16s",
+  "n_steps": 142,
+  "lr": {
+   "episode_index": 58546,
+   "offset": 0,
+   "err": 0.0,
+   "len": 141,
+   "date": "38ccaeb7",
+   "collector_id": "38ccaeb7"
+  }
+ },
+ {
+  "ep": "ep43",
+  "uuid": "RPL+cb4f6842+2023-06-04-13h-17m-43s",
+  "n_steps": 183,
+  "lr": {
+   "episode_index": 18180,
+   "offset": 0,
+   "err": 0.0,
+   "len": 182,
+   "date": "cb4f6842",
+   "collector_id": "cb4f6842"
+  }
+ },
+ {
+  "ep": "ep44",
+  "uuid": "TRI+52ca9b6a+2023-11-13-14h-04m-15s",
+  "n_steps": 435,
+  "lr": {
+   "episode_index": 71573,
+   "offset": 0,
+   "err": 0.0,
+   "len": 434,
+   "date": "52ca9b6a",
+   "collector_id": "52ca9b6a"
+  }
+ },
+ {
+  "ep": "ep45",
+  "uuid": "TRI+52ca9b6a+2024-01-17-11h-11m-18s",
+  "n_steps": 235,
+  "lr": {
+   "episode_index": 63789,
+   "offset": 0,
+   "err": 0.0,
+   "len": 234,
+   "date": "52ca9b6a",
+   "collector_id": "52ca9b6a"
+  }
+ },
+ {
+  "ep": "ep46",
+  "uuid": "TRI+52ca9b6a+2023-10-30-15h-18m-19s",
+  "n_steps": 241,
+  "lr": {
+   "episode_index": 93360,
+   "offset": 0,
+   "err": 0.0,
+   "len": 240,
+   "date": "52ca9b6a",
+   "collector_id": "52ca9b6a"
+  }
+ },
+ {
+  "ep": "ep47",
+  "uuid": "TRI+52ca9b6a+2023-11-07-14h-56m-17s",
+  "n_steps": 284,
+  "lr": {
+   "episode_index": 25317,
+   "offset": 0,
+   "err": 0.0,
+   "len": 283,
+   "date": "52ca9b6a",
+   "collector_id": "52ca9b6a"
+  }
+ },
+ {
+  "ep": "ep48",
+  "uuid": "WEIRD+30c3da59+2024-01-10-16h-08m-51s",
+  "n_steps": 471,
+  "lr": {
+   "episode_index": 74317,
+   "offset": 0,
+   "err": 0.0,
+   "len": 469,
+   "date": "30c3da59",
+   "collector_id": "30c3da59"
+  }
+ },
+ {
+  "ep": "ep49",
+  "uuid": "WEIRD+e604eeed+2023-11-28-19h-44m-20s",
+  "n_steps": 199,
+  "lr": {
+   "episode_index": 50232,
+   "offset": 0,
+   "err": 0.0,
+   "len": 198,
+   "date": "e604eeed",
+   "collector_id": "e604eeed"
+  }
+ },
+ {
+  "ep": "ep50",
+  "uuid": "WEIRD+30c3da59+2023-11-29-18h-33m-13s",
+  "n_steps": 216,
+  "lr": {
+   "episode_index": 41220,
+   "offset": 0,
+   "err": 0.0,
+   "len": 215,
+   "date": "30c3da59",
+   "collector_id": "30c3da59"
+  }
+ },
+ {
+  "ep": "ep51",
+  "uuid": "WEIRD+f1c42455+2023-12-20-05h-13m-53s",
+  "n_steps": 113,
+  "lr": {
+   "episode_index": 84241,
+   "offset": 0,
+   "err": 0.0,
+   "len": 112,
+   "date": "f1c42455",
+   "collector_id": "f1c42455"
+  }
+ }
+]
