@@ -6,6 +6,7 @@ authors:
   - family-names: "Um"
     given-names: "Hyungsik"
     alias: "physiki"
+    website: "https://physiki.github.io"
 repository-code: "https://github.com/physiki/robot-sync-audit"
 url: "https://huggingface.co/spaces/physiki/robot-sync-audit"
 license: Apache-2.0

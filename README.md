@@ -1,6 +1,6 @@
 # robot-sync-audit
 
-Measures how well camera images, robot state and actions line up in time in [LeRobot](https://github.com/huggingface/lerobot)-format robot datasets, from the parquet rows and the decoded video. On 197 public datasets, the image lagged `observation.state` in 82% of the 260 cameras we could measure (median 43 ms).
+robot-sync-audit measures how well camera images, robot state and actions line up in time in [LeRobot](https://github.com/huggingface/lerobot)-format robot datasets, from the parquet rows and the decoded video. On 197 public datasets (December 2026), the image lagged `observation.state` in 82% of the 260 cameras we could measure (median 43 ms).
 
 It reports these per dataset, all estimated from the data itself:
 
@@ -94,6 +94,40 @@ On fixed cameras the estimator reads 32 ms, inside the true range (16 to 57 ms);
 
 AI is moving so fast that I skipped studying the classic methods first and asked an AI coding agent to measure this. I handed it over at 1:40 am on 2026-12-29, and a little after 4 the results for 197 datasets were waiting. The code was written with that agent. Every number in this README comes from `report/summary.csv`, `report/stats.json` or `report/ground_truth_en.md`.
 
+## FAQ
+
+### Do LeRobot dataset timestamps reflect real capture time?
+
+In our sample, no. In 196 of 197 public LeRobot datasets the `timestamp` column equals `frame_index / fps` to within 0.5 ms, and the remaining one is the same computed grid with frames cut out, so jitter and dropped frames during recording leave no trace in the data.
+
+### How much does the camera image lag `observation.state` in LeRobot datasets?
+
+In 82% of the 260 cameras we could measure, the image was later than `observation.state` in the same row, with a median lag of 43 ms (1.1 frames). On SO-100/101 arms the median was 1.47 frames, about 49 ms, over 95 cameras.
+
+### Is `observation.state` sometimes just a copy of `action`?
+
+Yes. In 42 of 197 public LeRobot datasets (21%), `observation.state` equals `action` or `action` from one or two frames earlier, so a policy trained on them never sees a measured robot position. 33 of the 42 come from one organisation.
+
+### What is the command → state lag in LeRobot datasets?
+
+The median is 107 ms over the 101 datasets where it could be estimated (quartiles 94 to 151 ms). It is mostly not transport delay: in DROID, 67 ms of the 226 ms comes from recording order and about 160 ms from the servos following the target.
+
+### How accurate are these numbers?
+
+Injected delays of −5 to +5 frames on four datasets were recovered to within 0.25 frames (5 ms). Against DROID hardware timestamps (49 episodes, 13 labs) the true video lag is 16 to 57 ms, and the estimator read 32 ms on fixed cameras and −2 ms on wrist cameras, so the published lags are more likely too small than inflated.
+
+### Which datasets were audited?
+
+The 100 most downloaded and 100 random datasets tagged `LeRobot` on the Hugging Face Hub on 2026-12-29 (91,036 at the time), without gated, simulated or human-video datasets. 197 of the 200 could be measured, and every one has its own row on the [results page](https://huggingface.co/spaces/physiki/robot-sync-audit).
+
+### How do I check my own LeRobot dataset?
+
+Run `python audit.py <user>/<dataset> --out results/` after `pip install -r requirements.txt`. It works on public datasets without a token, took about 80 seconds per dataset (median) in our run, and reports the video lag per camera with a 90% range and a suggested frame shift.
+
+### Who made this?
+
+Hyungsik Um (엄형식), who goes by physiki: [GitHub](https://github.com/physiki), [Hugging Face](https://huggingface.co/physiki), [X @physiki_ai](https://x.com/physiki_ai), [LinkedIn](https://www.linkedin.com/in/physiki), [physiki.github.io](https://physiki.github.io). The measurement code was written with an AI coding agent.
+
 ## Citation
 
 ```bibtex
@@ -109,4 +143,4 @@ AI is moving so fast that I skipped studying the classic methods first and asked
 
 Apache-2.0 for the code. The per-dataset results describe public datasets under their own licenses; no dataset content is redistributed here.
 
-Hyungsik Um (physiki)
+Hyungsik Um (physiki) · https://physiki.github.io
