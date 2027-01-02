@@ -1,0 +1,250 @@
+{
+ "task": "G1_WBT_SMPL_Inspire_Towel_Wipe_Table_To_Basket",
+ "part": "first",
+ "total_episodes": 140,
+ "timestamp_is_frame_index_over_fps": true,
+ "cameras": {
+  "head_stereo_left": {
+   "n": 8,
+   "n_ok": 8,
+   "ms": 63.9,
+   "q25": 61.5,
+   "q75": 67.2,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 61.1,
+     "fit": 0.78
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 61.6,
+     "fit": 0.74
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 66.6,
+     "fit": 0.7
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 65.6,
+     "fit": 0.72
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 70.8,
+     "fit": 0.77
+    },
+    {
+     "episode": 5,
+     "status": "ok",
+     "lag_ms": 62.3,
+     "fit": 0.74
+    },
+    {
+     "episode": 6,
+     "status": "ok",
+     "lag_ms": 68.9,
+     "fit": 0.63
+    },
+    {
+     "episode": 7,
+     "status": "ok",
+     "lag_ms": 54.7,
+     "fit": 0.65
+    }
+   ]
+  },
+  "head_stereo_right": {
+   "n": 8,
+   "n_ok": 8,
+   "ms": 63.7,
+   "q25": 61.0,
+   "q75": 67.0,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 59.5,
+     "fit": 0.75
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 61.6,
+     "fit": 0.72
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 65.7,
+     "fit": 0.68
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 66.4,
+     "fit": 0.69
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 71.5,
+     "fit": 0.75
+    },
+    {
+     "episode": 5,
+     "status": "ok",
+     "lag_ms": 61.5,
+     "fit": 0.7
+    },
+    {
+     "episode": 6,
+     "status": "ok",
+     "lag_ms": 68.7,
+     "fit": 0.63
+    },
+    {
+     "episode": 7,
+     "status": "ok",
+     "lag_ms": 52.3,
+     "fit": 0.62
+    }
+   ]
+  },
+  "wrist_left": {
+   "n": 8,
+   "n_ok": 3,
+   "ms": 34.3,
+   "q25": 32.8,
+   "q75": 36.8,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 39.2,
+     "fit": 0.26
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 31.3,
+     "fit": 0.24
+    },
+    {
+     "episode": 2,
+     "status": "undetermined",
+     "lag_ms": 23.9,
+     "fit": 0.13
+    },
+    {
+     "episode": 3,
+     "status": "undetermined",
+     "lag_ms": 32.3,
+     "fit": 0.15
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 34.3,
+     "fit": 0.31
+    },
+    {
+     "episode": 5,
+     "status": "undetermined",
+     "lag_ms": 47.5,
+     "fit": 0.15
+    },
+    {
+     "episode": 6,
+     "status": "undetermined",
+     "lag_ms": 22.8,
+     "fit": 0.18
+    },
+    {
+     "episode": 7,
+     "status": "undetermined",
+     "lag_ms": 22.3,
+     "fit": 0.19
+    }
+   ]
+  },
+  "wrist_right": {
+   "n": 8,
+   "n_ok": 4,
+   "ms": 52.7,
+   "q25": 48.9,
+   "q75": 53.6,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 39.8,
+     "fit": 0.24
+    },
+    {
+     "episode": 1,
+     "status": "undetermined",
+     "lag_ms": 41.4,
+     "fit": 0.2
+    },
+    {
+     "episode": 2,
+     "status": "undetermined",
+     "lag_ms": 43.6,
+     "fit": 0.18
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 51.9,
+     "fit": 0.22
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 53.5,
+     "fit": 0.36
+    },
+    {
+     "episode": 5,
+     "status": "ok",
+     "lag_ms": 53.8,
+     "fit": 0.21
+    },
+    {
+     "episode": 6,
+     "status": "undetermined",
+     "lag_ms": 0.3,
+     "fit": 0.1
+    },
+    {
+     "episode": 7,
+     "status": "undetermined",
+     "lag_ms": 54.0,
+     "fit": 0.11
+    }
+   ]
+  }
+ },
+ "head_right_minus_left": {
+  "n": 8,
+  "n_ok": 8,
+  "ms": 0.1,
+  "q25": 0.1,
+  "q75": 0.1
+ },
+ "wrist_command_to_state": {
+  "n": 66,
+  "n_ok": 66,
+  "ms": 230.9,
+  "q25": 227.5,
+  "q75": 235.9
+ }
+}

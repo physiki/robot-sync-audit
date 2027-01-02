@@ -1,0 +1,250 @@
+{
+ "task": "G1_WBT_SMPL_Brainco_Tidy_Small_Sofa_Hang_Clothes_Pick_Cushion",
+ "part": "first",
+ "total_episodes": 140,
+ "timestamp_is_frame_index_over_fps": true,
+ "cameras": {
+  "head_stereo_left": {
+   "n": 8,
+   "n_ok": 8,
+   "ms": 108.6,
+   "q25": 105.1,
+   "q75": 109.7,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 109.5,
+     "fit": 0.75
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 107.9,
+     "fit": 0.64
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 97.6,
+     "fit": 0.65
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 99.9,
+     "fit": 0.53
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 106.8,
+     "fit": 0.69
+    },
+    {
+     "episode": 5,
+     "status": "ok",
+     "lag_ms": 110.3,
+     "fit": 0.65
+    },
+    {
+     "episode": 6,
+     "status": "ok",
+     "lag_ms": 115.7,
+     "fit": 0.7
+    },
+    {
+     "episode": 7,
+     "status": "ok",
+     "lag_ms": 109.3,
+     "fit": 0.72
+    }
+   ]
+  },
+  "head_stereo_right": {
+   "n": 8,
+   "n_ok": 8,
+   "ms": 107.1,
+   "q25": 103.5,
+   "q75": 108.2,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 108.8,
+     "fit": 0.73
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 105.6,
+     "fit": 0.61
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 93.7,
+     "fit": 0.63
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 97.2,
+     "fit": 0.53
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 106.5,
+     "fit": 0.69
+    },
+    {
+     "episode": 5,
+     "status": "ok",
+     "lag_ms": 107.7,
+     "fit": 0.61
+    },
+    {
+     "episode": 6,
+     "status": "ok",
+     "lag_ms": 114.4,
+     "fit": 0.71
+    },
+    {
+     "episode": 7,
+     "status": "ok",
+     "lag_ms": 108.0,
+     "fit": 0.72
+    }
+   ]
+  },
+  "wrist_left": {
+   "n": 8,
+   "n_ok": 4,
+   "ms": 85.2,
+   "q25": 79.3,
+   "q75": 88.9,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "undetermined",
+     "lag_ms": 86.2,
+     "fit": 0.19
+    },
+    {
+     "episode": 1,
+     "status": "undetermined",
+     "lag_ms": 99.6,
+     "fit": 0.14
+    },
+    {
+     "episode": 2,
+     "status": "undetermined",
+     "lag_ms": 92.3,
+     "fit": 0.19
+    },
+    {
+     "episode": 3,
+     "status": "undetermined",
+     "lag_ms": 75.9,
+     "fit": 0.11
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 88.9,
+     "fit": 0.21
+    },
+    {
+     "episode": 5,
+     "status": "ok",
+     "lag_ms": 88.9,
+     "fit": 0.24
+    },
+    {
+     "episode": 6,
+     "status": "ok",
+     "lag_ms": 72.8,
+     "fit": 0.3
+    },
+    {
+     "episode": 7,
+     "status": "ok",
+     "lag_ms": 81.5,
+     "fit": 0.29
+    }
+   ]
+  },
+  "wrist_right": {
+   "n": 8,
+   "n_ok": 6,
+   "ms": 77.4,
+   "q25": 59.1,
+   "q75": 82.2,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 53.1,
+     "fit": 0.21
+    },
+    {
+     "episode": 1,
+     "status": "undetermined",
+     "lag_ms": 88.0,
+     "fit": 0.16
+    },
+    {
+     "episode": 2,
+     "status": "undetermined",
+     "lag_ms": 86.7,
+     "fit": 0.16
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 54.5,
+     "fit": 0.21
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 82.0,
+     "fit": 0.27
+    },
+    {
+     "episode": 5,
+     "status": "ok",
+     "lag_ms": 82.3,
+     "fit": 0.31
+    },
+    {
+     "episode": 6,
+     "status": "ok",
+     "lag_ms": 87.6,
+     "fit": 0.36
+    },
+    {
+     "episode": 7,
+     "status": "ok",
+     "lag_ms": 72.8,
+     "fit": 0.4
+    }
+   ]
+  }
+ },
+ "head_right_minus_left": {
+  "n": 8,
+  "n_ok": 8,
+  "ms": -0.1,
+  "q25": -0.1,
+  "q75": -0.1
+ },
+ "wrist_command_to_state": {
+  "n": 63,
+  "n_ok": 63,
+  "ms": 235.7,
+  "q25": 228.1,
+  "q75": 239.7
+ }
+}

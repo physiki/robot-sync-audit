@@ -1,0 +1,250 @@
+{
+ "task": "G1_WBT_SMPL_Inspire_Place_Fruit_On_Plate_Then_Move_To_Coffee_Table",
+ "part": "first",
+ "total_episodes": 90,
+ "timestamp_is_frame_index_over_fps": true,
+ "cameras": {
+  "head_stereo_left": {
+   "n": 8,
+   "n_ok": 8,
+   "ms": 116.8,
+   "q25": 116.0,
+   "q75": 118.6,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 115.4,
+     "fit": 0.77
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 124.2,
+     "fit": 0.78
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 118.4,
+     "fit": 0.65
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 115.3,
+     "fit": 0.77
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 116.1,
+     "fit": 0.76
+    },
+    {
+     "episode": 5,
+     "status": "ok",
+     "lag_ms": 116.6,
+     "fit": 0.76
+    },
+    {
+     "episode": 6,
+     "status": "ok",
+     "lag_ms": 117.0,
+     "fit": 0.8
+    },
+    {
+     "episode": 7,
+     "status": "ok",
+     "lag_ms": 119.3,
+     "fit": 0.79
+    }
+   ]
+  },
+  "head_stereo_right": {
+   "n": 8,
+   "n_ok": 8,
+   "ms": 116.7,
+   "q25": 115.3,
+   "q75": 119.5,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 115.2,
+     "fit": 0.73
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 123.2,
+     "fit": 0.73
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 121.6,
+     "fit": 0.55
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 116.7,
+     "fit": 0.7
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 115.0,
+     "fit": 0.72
+    },
+    {
+     "episode": 5,
+     "status": "ok",
+     "lag_ms": 115.3,
+     "fit": 0.68
+    },
+    {
+     "episode": 6,
+     "status": "ok",
+     "lag_ms": 116.7,
+     "fit": 0.78
+    },
+    {
+     "episode": 7,
+     "status": "ok",
+     "lag_ms": 118.7,
+     "fit": 0.75
+    }
+   ]
+  },
+  "wrist_left": {
+   "n": 8,
+   "n_ok": 8,
+   "ms": 94.1,
+   "q25": 87.7,
+   "q75": 99.5,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 99.4,
+     "fit": 0.4
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 81.9,
+     "fit": 0.53
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 99.8,
+     "fit": 0.67
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 87.9,
+     "fit": 0.5
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 89.7,
+     "fit": 0.49
+    },
+    {
+     "episode": 5,
+     "status": "ok",
+     "lag_ms": 98.5,
+     "fit": 0.4
+    },
+    {
+     "episode": 6,
+     "status": "ok",
+     "lag_ms": 87.2,
+     "fit": 0.48
+    },
+    {
+     "episode": 7,
+     "status": "ok",
+     "lag_ms": 100.2,
+     "fit": 0.52
+    }
+   ]
+  },
+  "wrist_right": {
+   "n": 8,
+   "n_ok": 8,
+   "ms": 91.2,
+   "q25": 89.3,
+   "q75": 100.9,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 89.2,
+     "fit": 0.58
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 92.5,
+     "fit": 0.6
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 104.3,
+     "fit": 0.64
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 89.3,
+     "fit": 0.65
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 106.6,
+     "fit": 0.68
+    },
+    {
+     "episode": 5,
+     "status": "ok",
+     "lag_ms": 89.9,
+     "fit": 0.65
+    },
+    {
+     "episode": 6,
+     "status": "ok",
+     "lag_ms": 99.8,
+     "fit": 0.53
+    },
+    {
+     "episode": 7,
+     "status": "ok",
+     "lag_ms": 87.2,
+     "fit": 0.69
+    }
+   ]
+  }
+ },
+ "head_right_minus_left": {
+  "n": 8,
+  "n_ok": 8,
+  "ms": 0.0,
+  "q25": -0.0,
+  "q75": 0.1
+ },
+ "wrist_command_to_state": {
+  "n": 60,
+  "n_ok": 60,
+  "ms": 237.8,
+  "q25": 231.4,
+  "q75": 244.8
+ }
+}

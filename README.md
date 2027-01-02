@@ -28,6 +28,10 @@ Sample: the 100 most downloaded and 100 random datasets tagged `LeRobot` on the 
 
 Per-dataset numbers: `report/results_en.csv` (the table behind the Space) and `report/summary.csv` (every measured column). The full write-up with all tables is `report/summary_en.md`; the Korean original is in `report/ko/`. Raw per-dataset outputs are in `results/`.
 
+## Unitree UnifoLM-WBT-Dataset V3.0 (2027-01-02)
+
+[`wbt_v3/`](wbt_v3/) measures the same thing on Unitree's 213-task G1 teleoperation dataset, with a method made for a robot that walks. The image is late at every camera position measured, and in the Dex1 gripper tasks the head camera trails the robot state by about 177 ms.
+
 ## Install and run
 
 Python 3.10+.
@@ -77,6 +81,7 @@ On fixed cameras the estimator reads 32 ms, inside the true range (16 to 57 ms);
 
 ## Limitations
 
+- On robots whose body moves (humanoids, mobile bases), wrist-camera lag from this method can be tens of milliseconds off. It was roughly 25 to 75 ms off in a simulated G1. `wbt_v3/lag.py` handles that case for the G1.
 - Absolute video lag carries roughly ±30 ms of systematic error on fixed cameras (one frame at 30 fps). Wrist cameras can read 20 to 60 ms low. This was measured on one hardware setup (Franka, ZED cameras, 15 Hz teleoperation) and may differ elsewhere.
 - Camera-to-camera differences under about 40 ms are within the estimator's error.
 - Frame-difference energy picks up anything that moves: a teleoperator's hands or leader arm, other people, objects that keep sliding after a push, camera shake, auto-exposure.

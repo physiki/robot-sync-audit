@@ -1,0 +1,157 @@
+{
+ "task": "G1_WBT_SMPL_Brainco_Tidy_Desktop_Documents_To_Folder_Clean_Rubbish",
+ "part": "first",
+ "total_episodes": 50,
+ "timestamp_is_frame_index_over_fps": true,
+ "cameras": {
+  "head_stereo_left": {
+   "n": 4,
+   "n_ok": 4,
+   "ms": 96.7,
+   "q25": 96.3,
+   "q75": 97.5,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 99.6,
+     "fit": 0.81
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 96.8,
+     "fit": 0.81
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 95.0,
+     "fit": 0.75
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 96.7,
+     "fit": 0.65
+    }
+   ]
+  },
+  "head_stereo_right": {
+   "n": 4,
+   "n_ok": 4,
+   "ms": 96.6,
+   "q25": 96.1,
+   "q75": 97.4,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 99.2,
+     "fit": 0.84
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 96.3,
+     "fit": 0.79
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 95.4,
+     "fit": 0.64
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 96.8,
+     "fit": 0.69
+    }
+   ]
+  },
+  "wrist_left": {
+   "n": 4,
+   "n_ok": 2,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 77.0,
+     "fit": 0.26
+    },
+    {
+     "episode": 1,
+     "status": "undetermined",
+     "lag_ms": 102.4,
+     "fit": 0.1
+    },
+    {
+     "episode": 2,
+     "status": "undetermined",
+     "lag_ms": 99.2,
+     "fit": 0.09
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 89.6,
+     "fit": 0.5
+    }
+   ]
+  },
+  "wrist_right": {
+   "n": 5,
+   "n_ok": 5,
+   "ms": 78.3,
+   "q25": 72.5,
+   "q75": 78.5,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 72.5,
+     "fit": 0.53
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 78.5,
+     "fit": 0.52
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 79.3,
+     "fit": 0.46
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 78.3,
+     "fit": 0.72
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 70.1,
+     "fit": 0.53
+    }
+   ]
+  }
+ },
+ "head_right_minus_left": {
+  "n": 4,
+  "n_ok": 4,
+  "ms": -0.0,
+  "q25": -0.1,
+  "q75": -0.0
+ },
+ "wrist_command_to_state": {
+  "n": 16,
+  "n_ok": 16,
+  "ms": 191.4,
+  "q25": 188.6,
+  "q75": 196.0
+ }
+}

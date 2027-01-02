@@ -1,0 +1,142 @@
+{
+ "task": "G1_WBT_SMPL_Inspire_Put_The_Cushion_On_The_Chair_And_Straighten_It",
+ "part": "first",
+ "total_episodes": null,
+ "timestamp_is_frame_index_over_fps": true,
+ "cameras": {
+  "head_stereo_left": {
+   "n": 2,
+   "n_ok": 2,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 112.7,
+     "fit": 0.81
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 111.4,
+     "fit": 0.87
+    }
+   ]
+  },
+  "head_stereo_right": {
+   "n": 3,
+   "n_ok": 3,
+   "ms": 111.1,
+   "q25": 109.2,
+   "q75": 111.6,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 112.0,
+     "fit": 0.8
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 111.1,
+     "fit": 0.88
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 107.3,
+     "fit": 0.83
+    }
+   ]
+  },
+  "wrist_left": {
+   "n": 5,
+   "n_ok": 5,
+   "ms": 82.8,
+   "q25": 81.8,
+   "q75": 89.9,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 92.0,
+     "fit": 0.43
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 81.8,
+     "fit": 0.56
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 82.8,
+     "fit": 0.34
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 89.9,
+     "fit": 0.47
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 79.5,
+     "fit": 0.42
+    }
+   ]
+  },
+  "wrist_right": {
+   "n": 5,
+   "n_ok": 5,
+   "ms": 89.8,
+   "q25": 86.4,
+   "q75": 97.2,
+   "episodes": [
+    {
+     "episode": 0,
+     "status": "ok",
+     "lag_ms": 89.8,
+     "fit": 0.59
+    },
+    {
+     "episode": 1,
+     "status": "ok",
+     "lag_ms": 86.4,
+     "fit": 0.48
+    },
+    {
+     "episode": 2,
+     "status": "ok",
+     "lag_ms": 83.1,
+     "fit": 0.55
+    },
+    {
+     "episode": 3,
+     "status": "ok",
+     "lag_ms": 105.7,
+     "fit": 0.35
+    },
+    {
+     "episode": 4,
+     "status": "ok",
+     "lag_ms": 97.2,
+     "fit": 0.48
+    }
+   ]
+  }
+ },
+ "head_right_minus_left": {
+  "n": 2,
+  "n_ok": 2
+ },
+ "wrist_command_to_state": {
+  "n": 51,
+  "n_ok": 51,
+  "ms": 237.1,
+  "q25": 231.4,
+  "q75": 241.1
+ }
+}
