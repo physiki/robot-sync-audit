@@ -4,20 +4,20 @@ UnifoLM-WBT-Dataset V3.0 is 307 hours of whole-body teleoperation on a Unitree G
 
 ![Image lag per task and camera position](fig_wbt_lag.png)
 
-Measured 2027-01-02 on 210 of 213 tasks, 618 camera positions (head, left wrist, right wrist). The image is late in all of them, with a median of 75 ms. One frame is 33 ms.
+Measured 2027-01-02 on 213 of 213 tasks, 627 camera positions (head, left wrist, right wrist). The image is late in all of them, with a median of 75 ms. One frame is 33 ms.
 
 | End effector | Tasks | Head camera, median (range) | Wrist cameras, median (range) |
 |---|---|---|---|
 | Dex1 gripper | 12 | 177 ms (166 to 186) | 69 ms (53 to 115) |
-| BrainCo hand | 123 | 68 or 106 ms (59 to 136) | 49 or 85 ms (17 to 122) |
+| BrainCo hand | 126 | 68 or 106 ms (59 to 136) | 49 or 85 ms (17 to 122) |
 | Inspire hand | 75 | 67 or 111 ms (60 to 138) | 46 or 85 ms (23 to 112) |
 
 Two values mean two groups: BrainCo and Inspire tasks split by head lag below or above 85 ms.
 
 - In all 12 Dex1 tasks the head camera is 93 to 133 ms out of step with the wrist camera furthest from it, so no single shift lines up a whole row.
-- The other 198 tasks fall into two groups, with the head camera about 68 ms late in 96 tasks and about 108 ms late in 102. I don't know the cause.
+- The other 201 tasks fall into two groups, with the head camera about 68 ms late in 97 tasks and about 108 ms late in 104. I don't know the cause.
 - The left and right head cameras agree within 1 ms.
-- I measured the end of 28 tasks as well. In most, the head lag was close to the start (median difference 6.1 ms). In 3 it had moved by more than 20 ms (24, 38 and 44 ms).
+- I measured the end of 40 tasks as well. In most, the head lag was close to the start (median difference 4.7 ms). In 3 it had moved by more than 20 ms (24, 38 and 44 ms).
 - `timestamp` equals `frame_index / 30` in every task I read, so none of this shows in the metadata.
 - The wrist joints follow `action.robot_wrist_ref` by 190 to 257 ms (task medians).
 
@@ -39,7 +39,7 @@ On video rendered from recorded G1 motion with a known delay of 0 or 50 ms, the 
 
 I also gave the pelvis and the joints separate delays on two tasks, to see whether the state itself is skewed. They mostly agreed within about 12 ms. I would not read anything into head-to-wrist gaps under about 30 ms; the Dex1 gap is three times that.
 
-The lag is relative to the recorded state. If the state was logged late too, the true camera delay is larger. Apart from the 28 tasks above, only the first episodes of each task were measured.
+The lag is relative to the recorded state. If the state was logged late too, the true camera delay is larger. Apart from the 40 tasks above, only the first episodes of each task were measured.
 
 ## Run it
 

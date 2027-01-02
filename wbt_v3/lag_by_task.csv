@@ -92,6 +92,7 @@ G1_WBT_SMPL_Brainco_Supermarket_Shelf_Organizing,Brainco,70.6,48.0,47.2,14,7,8,-
 G1_WBT_SMPL_Brainco_Take_Goods_From_The_Turnover_Box_And_Place_Them_On_The_Shelf,Brainco,101.0,73.6,75.5,10,5,6,0.0,194.4,True
 G1_WBT_SMPL_Brainco_Take_Mineral_Water_And_Place_It_On_The_Table,Brainco,67.2,48.8,47.0,16,5,8,-0.0,226.4,True
 G1_WBT_SMPL_Brainco_Take_Out_The_Rubbish,Brainco,70.2,45.8,48.9,16,8,8,0.0,232.9,True
+G1_WBT_SMPL_Brainco_Take_Package_From_Conveyor_Put_Into_Tote,Brainco,65.8,47.8,57.5,16,8,8,-0.1,235.0,True
 G1_WBT_SMPL_Brainco_Tidy_Bed_And_Pillow,Brainco,110.9,91.7,85.2,12,5,6,-0.0,193.5,True
 G1_WBT_SMPL_Brainco_Tidy_Bed_Pick_Up_Clothes,Brainco,103.1,78.3,78.7,16,8,8,0.1,216.4,True
 G1_WBT_SMPL_Brainco_Tidy_Both_Corners_Of_The_Quilt,Brainco,64.8,46.8,46.2,16,8,8,-0.2,228.4,True
@@ -119,7 +120,9 @@ G1_WBT_SMPL_Brainco_Walk_To_Cabinet_Throw_Bottle_To_Trash_Close_Cabinet_Door,Bra
 G1_WBT_SMPL_Brainco_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher,Brainco,68.5,51.3,49.1,16,8,8,-0.0,225.5,True
 G1_WBT_SMPL_Brainco_Wipe_Away_The_Water_Stains_From_The_Table,Brainco,61.6,37.4,17.3,16,7,3,0.0,230.9,True
 G1_WBT_SMPL_Brainco_Wipe_Cabinet_Then_Bring_Water_To_Tea_Table,Brainco,109.3,86.6,67.2,16,8,8,0.1,232.0,True
+G1_WBT_SMPL_Brainco_Wipe_Cabinet_Then_Throw_Trash_Into_Big_Trash_Can,Brainco,109.5,88.2,78.8,16,8,8,-0.1,232.5,True
 G1_WBT_SMPL_Brainco_Wipe_Drawer_And_Tidy_Office_Items_Into_Drawer,Brainco,99.3,85.3,82.4,9,5,4,-0.0,193.3,True
+G1_WBT_SMPL_Brainco_Wipe_Screen_And_Stains,Brainco,105.9,97.4,85.9,14,7,7,0.1,196.3,True
 G1_WBT_SMPL_Brainco_Wipe_Stains_In_The_Scene,Brainco,100.8,81.7,76.9,16,7,6,0.1,193.7,True
 G1_WBT_SMPL_Brainco_Wipe_Water_Stains_With_Towel_And_Put_Folders_Away,Brainco,66.2,47.7,38.4,16,7,8,-0.0,223.9,True
 G1_WBT_SMPL_Dex1_Pick_Up_Bowl_And_Put_In_Another_Bowl,Dex1,185.6,86.7,52.8,16,8,8,0.1,233.1,True
